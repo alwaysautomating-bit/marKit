@@ -1,7 +1,7 @@
 # Brand Architecture
 
 Updated December 2026. Source sketch: [brand-architecture-sketch.png](brand-architecture-sketch.png).
-Full strategy: Blue Dot Dallas Marketing Strategy Brief, 2027 V1.0 (`blue-dot-technology/marketing-strategy-brief-2027.md`, kept out of the public repo pending a decision).
+Full strategy: [Blue Dot Dallas Marketing Strategy Brief, 2027 V1.0](blue-dot-technology/marketing-strategy-brief-2027.md).
 
 ```
                          BLUE DOT DALLAS
