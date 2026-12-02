@@ -10,7 +10,7 @@ Rules: `../README.md` (content fundamentals, voice by channel) and `../campaign-
 |---|---|---|---|---|
 | 01 | [The Future of Work Has a Texas Address (And It’s Not gonna get built with copilot.)](drafts/01-future-of-work-texas-address.md) | Company | Website, LinkedIn article | Draft: needs an ending |
 | 02 | [Setting a Higher Bar: Five Standards Every "AI-Enabled" Business Should Actually Meet](drafts/02-five-standards-ai-enabled.md) | Company | Website, LinkedIn article | Draft: CTA open |
-| 03 | [I Had to AI-Enable Myself. Most Companies Are Still Doing It Backward.](drafts/03-i-had-to-ai-enable-myself.md) | Founder | LinkedIn (founder), journal | Draft: confidentiality check |
+| 03 | [I Had to AI-Enable Myself. Most Companies Are Still Doing It Backward.](drafts/03-i-had-to-ai-enable-myself.md) | Founder | LinkedIn (founder), journal | Draft: confidentiality cleared |
 | 04 | [Why Operators Don't Trust "Transformation" (And How to Show Them the Magic Anyway)](drafts/04-why-operators-dont-trust-transformation.md) | Company | Website, LinkedIn article | Draft: claim framing |
 | J01 | [Journal Entry 01: AI Needs a PR Campaign. Here’s Why People Hate It.](drafts/journal-01-ai-needs-a-pr-campaign.md) | Founder | Journal | Draft: voice |
 
@@ -40,7 +40,7 @@ Rules: `../README.md` (content fundamentals, voice by channel) and `../campaign-
 ### 03. I Had to AI-Enable Myself
 
 - **Best founder-voice piece and the origin story** for the founder channels. "I felt the physical weight come off my chest" is exactly the register.
-- **Confidentiality check before publishing.** "$6 million twice a month in payroll", the SVB timing and "venture firm" together could identify a former employer and disclose its finances. Check any confidentiality obligations; if unsure, round it ("eight figures a month in payroll") and keep the $250,000 FDIC detail, which is public fact.
+- **Confidentiality: cleared by the author (December 2026).** The employer is not named, and the author's LinkedIn lists that role as confidential. The payroll figure and SVB timing stay as written.
 - **Consistency.** The opening says an ultra-high-net-worth environment; the SVB story says a venture firm. If those are two roles, say so ("Later, at a venture firm…"); if one, use one description. The brief says "approximately 75 entities"; this says "dozens". Both can stand, but pick one for public use.
 - Proof rule: everything here is first-person experience, so it fits the founder voice as written.
 
@@ -59,5 +59,4 @@ Rules: `../README.md` (content fundamentals, voice by channel) and `../campaign-
 
 1. Give 01 an ending with the 1958 line.
 2. Pick 02's call to action.
-3. Make the confidentiality call on 03's numbers.
-4. Add `PUT AI TO WORK.` to all five.
+3. Add `PUT AI TO WORK.` to all five.
