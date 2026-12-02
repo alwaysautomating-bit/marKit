@@ -577,9 +577,9 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-FND-005 | Positioning statement | ⬜ Not started | not applicable |  |  |
 | BD-FND-008 | Audience profiles | ⬜ Not started | not applicable |  |  |
 | BD-FND-009 | Cultural context | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md` | Dallas 1958 lineage; claims table with sources. |
-| BD-FND-011 | Messaging hierarchy | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md` | Open: pick the master line among web hero / action / philosophy. |
+| BD-FND-011 | Messaging hierarchy | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md` | Master line decided: The future of work has a Texas address. Action line PUT AI TO WORK. supports it. |
 | BD-FND-012 | Voice and tone guide | 🔵 In review | not applicable | `brands/blue-dot-technology/README.md` | Content fundamentals, Barstool Test. |
-| BD-FND-013 | Tagline library | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md` | PUT AI TO WORK. · Texas has range. · Less theater. More working technology. |
+| BD-FND-013 | Tagline library | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md` | Master: The future of work has a Texas address. · Action: PUT AI TO WORK. · Texas has range. · Less theater. More working technology. |
 | BD-FND-014 | Creative manifesto | 🔵 In review | not applicable | `brands/blue-dot-technology/story-as-marketing.md` | Story is the marketing. |
 | BD-FND-015 | Brand boundaries | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md`<br>`brands/blue-dot-technology/README.md` | Claims we can/can’t make; no third-party marks. |
 | BD-GFX-002 | Brand illustrations | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/KeepsakePoster`<br>`brands/blue-dot-technology/components/Chip3D` | Original object illustrations (chip, calculator, luggable, tower, Texas map). |

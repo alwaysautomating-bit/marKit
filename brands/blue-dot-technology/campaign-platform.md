@@ -6,13 +6,13 @@ The messaging stack, the claims we can stand behind, and the decisions still ope
 
 | Layer | Line | Job |
 | --- | --- | --- |
-| Action | PUT AI TO WORK. | The commercial offer. Ends every asset. |
+| **Master** | **The future of work has a Texas address.** | The master line. Leads the brand; every other line supports it. Also the website hero. |
+| Action | PUT AI TO WORK. | The commercial offer and sign-off. Supports the master line; ends every asset. |
 | Lineage | Enterprise tech has come home to grow. | Dallas, 1958, the first working integrated circuit. |
 | Provocation | All that intelligence. And you've got it taking messages. | The critique of AI as a 1950s secretary. |
 | Method | Less theater. More working technology. | The promise. Rejects hype. |
 | Philosophy | Texas has range. / The State of Everything | High precision meets high imagination. |
 | Category | APPLIED AI · DALLAS, TEXAS | Geographic authority. |
-| Web hero | The future of work has a Texas address. | From the master brand brief. |
 
 ## Claims we can stand behind
 
@@ -27,8 +27,11 @@ The messaging stack, the claims we can stand behind, and the decisions still ope
 | Compaq Portable: sketched on a House of Pies placemat in Houston, 28 pounds. | Weight confirmed. Sketch year is reported as 1981 and 1982. | "Houston, 1982" with the placemat, or leave the year out. |
 | Texas gave the world Wes Anderson, Willie Nelson, Beyoncé. | Fine as people. | Do not say Texas gave us the film: The Grand Budapest Hotel was made in Germany. |
 
+## Decisions made
+
+- **Master line:** "The future of work has a Texas address." It leads the brand. "PUT AI TO WORK." stays as the action line and sign-off on every asset; "Texas has range." supports it as the philosophy.
+
 ## Decisions open
 
-1. Three lines compete for the top spot: "The future of work has a Texas address." (web hero), "PUT AI TO WORK." (action), "Texas has range." (philosophy). Pick one as the master and make the others support it.
-2. The Mad Men secretary campaign is polished and industrial. The founder direction is feral and anti-marketing. Decide which voice leads the founder-facing journal.
-3. Photography. The 1958 lab scene needs licensed archive photos or illustration. TI imagery cannot be borrowed.
+1. The Mad Men secretary campaign is polished and industrial. The founder direction is feral and anti-marketing. Decide which voice leads the founder-facing journal.
+2. Photography. The 1958 lab scene needs licensed archive photos or illustration. TI imagery cannot be borrowed.

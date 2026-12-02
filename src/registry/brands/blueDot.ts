@@ -3,8 +3,8 @@
  * Source package: brands/blue-dot-technology/ (imported design-system export).
  *
  * Each entry maps a registry asset to the file(s) in the package that cover it.
- * Nothing is marked approved: the package records open decisions (master line,
- * founder voice, photography) and placeholder art/images, so foundations and
+ * Nothing is marked approved: the package records open decisions (founder
+ * voice, photography) and placeholder art/images, so foundations and
  * systems sit "in_review" and placeholder-based templates sit "concept".
  */
 import { createBrandRegistry, type BrandRef } from '../records';
@@ -25,9 +25,9 @@ interface Coverage {
 export const BLUE_DOT_COVERAGE: Record<string, Coverage> = {
   // 01 Brand foundations
   'FND-009': { sources: ['campaign-platform.md'], state: 'in_review', notes: 'Dallas 1958 lineage; claims table with sources.' },
-  'FND-011': { sources: ['campaign-platform.md'], state: 'in_review', notes: 'Open: pick the master line among web hero / action / philosophy.' },
+  'FND-011': { sources: ['campaign-platform.md'], state: 'in_review', notes: 'Master line decided: The future of work has a Texas address. Action line PUT AI TO WORK. supports it.' },
   'FND-012': { sources: ['README.md'], state: 'in_review', notes: 'Content fundamentals, Barstool Test.' },
-  'FND-013': { sources: ['campaign-platform.md'], state: 'in_review', notes: 'PUT AI TO WORK. · Texas has range. · Less theater. More working technology.' },
+  'FND-013': { sources: ['campaign-platform.md'], state: 'in_review', notes: 'Master: The future of work has a Texas address. · Action: PUT AI TO WORK. · Texas has range. · Less theater. More working technology.' },
   'FND-014': { sources: ['story-as-marketing.md'], state: 'in_review', notes: 'Story is the marketing.' },
   'FND-015': { sources: ['campaign-platform.md', 'README.md'], state: 'in_review', notes: 'Claims we can/can’t make; no third-party marks.' },
   // 02 Research & direction

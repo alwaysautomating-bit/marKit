@@ -1,11 +1,11 @@
-Blue Dot Technology is applied AI from Dallas, Texas. The brand is vintage Texas Americana with a modern editorial spine: warm paper, hard slate lines, one cobalt dot. The action line is **PUT AI TO WORK.** and it ends every asset.
+Blue Dot Technology is applied AI from Dallas, Texas. The brand is vintage Texas Americana with a modern editorial spine: warm paper, hard slate lines, one cobalt dot. The master line is **The future of work has a Texas address.** The action line, **PUT AI TO WORK.**, supports it and ends every asset.
 
 ## Content fundamentals
 
 - Write like an experienced operator leaning over a workbench: active verbs, concrete nouns, dry humour. Run the Barstool Test on every sentence; if it sounds like an enterprise SaaS pitch deck, strike it.
 - One idea per asset. Headlines are short, stacked, uppercase in `poster-l`, or sentence case with a full stop in `keepsake-headline`. Nothing is exclaimed.
 - Lead with the Dallas lineage and the work, never with "AI revolution" language. Say what the thing does, then stop.
-- Use the platform lines as written. Action: `PUT AI TO WORK.` Lineage: `Enterprise tech has come home to grow.` Method: `Less theater. More working technology.` Philosophy: `Texas has range.` Category line: `APPLIED AI · DALLAS, TEXAS`. Website hero: `The future of work has a Texas address.`
+- Use the platform lines as written. Master: `The future of work has a Texas address.` (also the website hero). Action: `PUT AI TO WORK.` Lineage: `Enterprise tech has come home to grow.` Method: `Less theater. More working technology.` Philosophy: `Texas has range.` Category line: `APPLIED AI · DALLAS, TEXAS`.
 - Never write that Dallas "invented the microchip" or that Silicon Valley "didn't". Write "the first working integrated circuit was demonstrated in Dallas on Sept. 12, 1958". See `campaign-platform.md` for the claims we can stand behind.
 - Say "Dallas" or "North Dallas" for the Kilby lab. Never "Forest Lane".
 
