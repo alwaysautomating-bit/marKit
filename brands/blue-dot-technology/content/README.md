@@ -8,7 +8,7 @@ Rules: `../README.md` (content fundamentals, voice by channel) and `../campaign-
 
 | # | Title | Voice | Channel | Status |
 |---|---|---|---|---|
-| 01 | [The Future of Work Has a Texas Address (And It’s Not gonna get built with copilot.)](drafts/01-future-of-work-texas-address.md) | Company | Website, LinkedIn article | Draft: needs an ending |
+| 01 | [The Future of Work Has a Texas Address (And It’s Not gonna get built with copilot.)](drafts/01-future-of-work-texas-address.md) | Company | Website, LinkedIn article | Draft: ending added in [v2](drafts/01-future-of-work-texas-address-v2.md) |
 | 02 | [Setting a Higher Bar: Five Standards Every "AI-Enabled" Business Should Actually Meet](drafts/02-five-standards-ai-enabled.md) | Company | Website, LinkedIn article | Draft: CTA open |
 | 03 | [I Had to AI-Enable Myself. Most Companies Are Still Doing It Backward.](drafts/03-i-had-to-ai-enable-myself.md) | Founder | LinkedIn (founder), journal | Draft: confidentiality cleared |
 | 04 | [Why Operators Don't Trust "Transformation" (And How to Show Them the Magic Anyway)](drafts/04-why-operators-dont-trust-transformation.md) | Company | Website, LinkedIn article | Draft: claim framing |
@@ -57,6 +57,12 @@ Rules: `../README.md` (content fundamentals, voice by channel) and `../campaign-
 
 ## Suggested next pass
 
-1. Give 01 an ending with the 1958 line.
+1. ~~Give 01 an ending with the 1958 line.~~ Done in v2.
 2. Pick 02's call to action.
-3. Add `PUT AI TO WORK.` to all five.
+3. Add `PUT AI TO WORK.` to the other four.
+
+### 01 v2 ending notes
+
+- Uses only claims from `../campaign-platform.md`: the Sept. 12, 1958 demonstration in Dallas, and the engineer being newly hired, not yet eligible for time off and nearly alone in the lab that summer. Kilby is not named; add him if you want the name recognition.
+- Shorter alternative: *Dallas has done this before. The first working integrated circuit was demonstrated here on Sept. 12, 1958. It didn't need a keynote. It needed to work. Same standard now. The future of work has a Texas address. PUT AI TO WORK.*
+- Headline and the "billions" line are unchanged from v1; see the review above.
