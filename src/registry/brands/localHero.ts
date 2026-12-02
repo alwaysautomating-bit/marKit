@@ -1,6 +1,10 @@
 /**
- * Local Hero — first brand in the registry (a Blue Dot brand).
- * Values here are illustrative and pending approval.
+ * Local Hero — the small-business and community-facing initiative by Blue Dot Dallas.
+ * The "get the work done for you" brand: practical AI services, reduced workload.
+ * Positioning: AI for small businesses. Line: Mind your business. We'll mind the technology.
+ * Supporting language: tech — for the rest of us. Action line (shared): PUT AI TO WORK.
+ * See brands/BRAND_ARCHITECTURE.md and brands/blue-dot-technology/marketing-strategy-brief-2027.md.
+ * Visual values here are illustrative and pending approval.
  */
 import { createBrandRegistry, type BrandRef } from '../records';
 import type { AssetRecord } from '../types';
@@ -37,6 +41,21 @@ export function createLocalHeroRegistry(): AssetRecord[] {
       usageRights: 'pending_verification',
     } satisfies Partial<AssetRecord>);
   }
+
+  const strategy = 'brands/blue-dot-technology/marketing-strategy-brief-2027.md';
+  const set = (code: string, notes: string, extra: string[] = []) => {
+    const r = records.find((x) => x.id === `LH-${code}`);
+    if (!r) return;
+    Object.assign(r, { active: true, version: '0.1', approvalState: 'in_review', notes,
+      sourceReferences: [strategy, 'brands/BRAND_ARCHITECTURE.md', ...extra] } satisfies Partial<AssetRecord>);
+  };
+  set('FND-005', 'AI for small businesses. Get work off my plate → reduced workload. Trusted technology provider.');
+  set('FND-008', 'Small & midsize business owners and operational leaders; priority industries in brief §04.');
+  set('FND-012', 'Approachable, independent, irreverent, locally grounded.');
+  set('FND-013', 'Mind your business. We\'ll mind the technology. · tech — for the rest of us. · PUT AI TO WORK.');
+  const glowUp = records.find((x) => x.id === 'LH-CMP-008');
+  if (glowUp) Object.assign(glowUp, { active: true, approvalState: 'concept', version: '0.1', sourceReferences: [strategy],
+    notes: 'The 2027 Business Glow-Up: New year. Fewer tabs. · Break up with busywork. · Less toxic tech. More Texas tech.' });
 
   const palette = records.find((r) => r.id === 'LH-CLR-001');
   if (palette) {

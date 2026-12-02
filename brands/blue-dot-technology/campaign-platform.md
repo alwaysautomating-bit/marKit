@@ -1,13 +1,14 @@
 # Campaign platform
 
-The messaging stack, the claims we can stand behind, and the decisions still open.
+The messaging stack, the claims we can stand behind, and the decisions still open. Strategy: `marketing-strategy-brief-2027.md`.
 
 ## The stack
 
 | Layer | Line | Job |
 | --- | --- | --- |
 | **Master** | **The future of work has a Texas address.** | The master line. Leads the brand; every other line supports it. Also the website hero. |
-| Action | PUT AI TO WORK. | The commercial offer and sign-off. Supports the master line; ends every asset. |
+| Brand line | Build the capability. | Blue Dot's promise: build the organization's capacity to work with AI. Local Hero's counterpart is "Mind your business. We'll mind the technology." See `../BRAND_ARCHITECTURE.md`. |
+| Action | PUT AI TO WORK. | The commercial offer and sign-off. Shared by Blue Dot and Local Hero; supports the master line; ends every asset. |
 | Lineage | Enterprise tech has come home to grow. | Dallas, 1958, the first working integrated circuit. |
 | Provocation | All that intelligence. And you've got it taking messages. | The critique of AI as a 1950s secretary. |
 | Method | Less theater. More working technology. | The promise. Rejects hype. |
@@ -33,5 +34,7 @@ The messaging stack, the claims we can stand behind, and the decisions still ope
 
 ## Decisions open
 
-1. The Mad Men secretary campaign is polished and industrial. The founder direction is feral and anti-marketing. Decide which voice leads the founder-facing journal.
-2. Photography. The 1958 lab scene needs licensed archive photos or illustration. TI imagery cannot be borrowed.
+1. Website "What we do" headline. Candidates: "BUILD AN AI-CAPABLE BUSINESS." (favorite website direction) or "AI STRATEGY WITH WORKING PARTS." (favored for distinguishing Blue Dot from strategy consultancies). Full list and copy in `../BRAND_ARCHITECTURE.md`.
+2. Name: "Blue Dot Dallas" (strategy brief) vs "Blue Dot Technology" (this package).
+3. The Mad Men secretary campaign is polished and industrial. The founder direction is feral and anti-marketing. Decide which voice leads the founder-facing journal.
+4. Photography. The 1958 lab scene needs licensed archive photos or illustration. TI imagery cannot be borrowed.

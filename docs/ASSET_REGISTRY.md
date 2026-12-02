@@ -554,7 +554,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 
 ### Blue Dot Technology
 
-65 active assets · 43 started · 0 approved
+68 active assets · 50 started · 0 approved
 
 | Record | Asset | State | Rights | Source | Notes |
 |---|---|---|---|---|---|
@@ -567,21 +567,23 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-CMP-001 | Campaign key visual | 🟠 Concept | pending verification | `brands/blue-dot-technology/components/HideCampaign` | Hide source needs print-res scan and licence. |
 | BD-CMP-002 | Campaign identity | 🔵 In review | not applicable | `brands/blue-dot-technology/material-campaigns.md`<br>`brands/blue-dot-technology/components/CropSheet` |  |
 | BD-CMP-004 | Campaign poster | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/KeepsakePoster` |  |
+| BD-CMP-008 | Launch assets | 🟠 Concept | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Launch campaign: The Future of Work Has a Texas Address (§13). |
 | BD-CMP-011 | Billboard artwork | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/Wheatpaste` |  |
 | BD-CMP-012 | Print advertisements | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/MainframeAd` |  |
 | BD-CMP-013 | Direct mail artwork | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/MatchbookTruck` |  |
 | BD-DSN-001 | Design tokens | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json`<br>`brands/blue-dot-technology/tokens.css` |  |
 | BD-EDT-007 | Field notes template | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/JournalCard` |  |
-| BD-FND-001 | Brand brief | ⬜ Not started | not applicable |  |  |
-| BD-FND-003 | Mission and vision | ⬜ Not started | not applicable |  |  |
-| BD-FND-005 | Positioning statement | ⬜ Not started | not applicable |  |  |
-| BD-FND-008 | Audience profiles | ⬜ Not started | not applicable |  |  |
+| BD-FND-001 | Brand brief | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Marketing Strategy Brief 2027 V1.0. |
+| BD-FND-003 | Mission and vision | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Strategic North Star (§17) and objectives (§02). |
+| BD-FND-004 | Brand values | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Brand principles (§14). |
+| BD-FND-005 | Positioning statement | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md`<br>`brands/blue-dot-technology/../BRAND_ARCHITECTURE.md` | Positioning statement (§05). Blue Dot = build AI capability; Local Hero = get the work done. |
+| BD-FND-008 | Audience profiles | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Primary SMB, strategic enterprise, educational audiences (§04). |
 | BD-FND-009 | Cultural context | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md` | Dallas 1958 lineage; claims table with sources. |
 | BD-FND-011 | Messaging hierarchy | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md` | Master line decided: The future of work has a Texas address. Action line PUT AI TO WORK. supports it. |
 | BD-FND-012 | Voice and tone guide | 🔵 In review | not applicable | `brands/blue-dot-technology/README.md` | Content fundamentals, Barstool Test. |
-| BD-FND-013 | Tagline library | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md` | Master: The future of work has a Texas address. · Action: PUT AI TO WORK. · Texas has range. · Less theater. More working technology. |
+| BD-FND-013 | Tagline library | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md` | Master: The future of work has a Texas address. · Brand line: Build the capability. · Action: PUT AI TO WORK. · Texas has range. · Less theater. More working technology. |
 | BD-FND-014 | Creative manifesto | 🔵 In review | not applicable | `brands/blue-dot-technology/story-as-marketing.md` | Story is the marketing. |
-| BD-FND-015 | Brand boundaries | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md`<br>`brands/blue-dot-technology/README.md` | Claims we can/can’t make; no third-party marks. |
+| BD-FND-015 | Brand boundaries | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md`<br>`brands/blue-dot-technology/README.md`<br>`brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Claims we can/can’t make; no third-party marks; strategic sacrifice (§06). |
 | BD-GFX-002 | Brand illustrations | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/KeepsakePoster`<br>`brands/blue-dot-technology/components/Chip3D` | Original object illustrations (chip, calculator, luggable, tower, Texas map). |
 | BD-GFX-008 | Repeating patterns | 🔵 In review | not applicable | `brands/blue-dot-technology/components/bundle.css` | Punch-card hole grid (.punch) |
 | BD-GFX-009 | Textures | 🔵 In review | not applicable | `brands/blue-dot-technology/components/bundle.css` | 2% grain overlay (.grain) |
@@ -607,6 +609,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-RES-009 | Material and texture board | 🟠 Concept | not applicable | `brands/blue-dot-technology/material-campaigns.md`<br>`brands/blue-dot-technology/assets/Materials/cowhide-source.png` |  |
 | BD-RES-016 | Creative direction statement | 🔵 In review | not applicable | `brands/blue-dot-technology/story-as-marketing.md`<br>`brands/blue-dot-technology/README.md` | Four visual reference directions. |
 | BD-SAL-001 | Company overview | ⬜ Not started | not applicable |  |  |
+| BD-SAL-002 | Capabilities deck | 🟠 Concept | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Offer architecture: Discover / Engineer / Implement / Enable / Sustain (§08); portfolio (§10). |
 | BD-SAL-004 | Service one-pagers | ⬜ Not started | not applicable |  |  |
 | BD-SOC-001 | Profile images | ⬜ Not started | not applicable |  |  |
 | BD-SOC-002 | Platform banners | ⬜ Not started | not applicable |  |  |
@@ -626,21 +629,22 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 
 ### Local Hero
 
-34 active assets · 2 started · 0 approved
+35 active assets · 7 started · 0 approved
 
 | Record | Asset | State | Rights | Source | Notes |
 |---|---|---|---|---|---|
 | LH-CLR-001 | Primary palette | 🟠 Concept | not applicable |  | Illustrative palette, pending approval — see LOCAL_HERO_PALETTE_DRAFT. |
 | LH-CLR-004 | Neutral palette | ⬜ Not started | not applicable |  |  |
 | LH-CLR-010 | Color tokens | ⬜ Not started | not applicable |  |  |
+| LH-CMP-008 | Launch assets | 🟠 Concept | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | The 2027 Business Glow-Up: New year. Fewer tabs. · Break up with busywork. · Less toxic tech. More Texas tech. |
 | LH-DSN-001 | Design tokens | ⬜ Not started | not applicable |  |  |
 | LH-FND-001 | Brand brief | ⬜ Not started | not applicable |  |  |
 | LH-FND-003 | Mission and vision | ⬜ Not started | not applicable |  |  |
-| LH-FND-005 | Positioning statement | ⬜ Not started | not applicable |  |  |
-| LH-FND-008 | Audience profiles | ⬜ Not started | not applicable |  |  |
+| LH-FND-005 | Positioning statement | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md`<br>`brands/BRAND_ARCHITECTURE.md` | AI for small businesses. Get work off my plate → reduced workload. Trusted technology provider. |
+| LH-FND-008 | Audience profiles | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md`<br>`brands/BRAND_ARCHITECTURE.md` | Small & midsize business owners and operational leaders; priority industries in brief §04. |
 | LH-FND-011 | Messaging hierarchy | ⬜ Not started | not applicable |  |  |
-| LH-FND-012 | Voice and tone guide | ⬜ Not started | not applicable |  |  |
-| LH-FND-013 | Tagline library | ⬜ Not started | not applicable |  |  |
+| LH-FND-012 | Voice and tone guide | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md`<br>`brands/BRAND_ARCHITECTURE.md` | Approachable, independent, irreverent, locally grounded. |
+| LH-FND-013 | Tagline library | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md`<br>`brands/BRAND_ARCHITECTURE.md` | Mind your business. We'll mind the technology. · tech — for the rest of us. · PUT AI TO WORK. |
 | LH-IDN-001 | Primary logo | ⬜ Not started | not applicable |  |  |
 | LH-IDN-003 | Horizontal lockup | ⬜ Not started | not applicable |  |  |
 | LH-IDN-005 | Wordmark | 🟠 Concept | pending verification | `Approved creative direction (LH-RES-016)` |  |

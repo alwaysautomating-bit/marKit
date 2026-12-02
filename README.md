@@ -32,4 +32,5 @@ The master inventory of brand and marketing assets markitABLE is working toward 
 
 ## Brands
 
+- `brands/BRAND_ARCHITECTURE.md` — Blue Dot Dallas / Local Hero split, shared infrastructure, headline candidates and open decisions.
 - `brands/blue-dot-technology/` — Blue Dot Technology design-system package (tokens, component previews, campaign docs, assets). Mapped into the registry by `src/registry/brands/blueDot.ts`.
