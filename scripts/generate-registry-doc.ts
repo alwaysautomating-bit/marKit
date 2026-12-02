@@ -5,7 +5,9 @@
 import { writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { ASSET_DEFINITIONS, CATEGORIES } from '../src/registry/catalog';
-import { appCapabilityProgress } from '../src/registry/records';
+import { appCapabilityProgress, brandApprovalProgress } from '../src/registry/records';
+import { createBlueDotRegistry } from '../src/registry/brands/blueDot';
+import { createLocalHeroRegistry } from '../src/registry/brands/localHero';
 import type { AppSupport, RegistryLayer } from '../src/registry/types';
 
 const SUPPORT_LABEL: Record<AppSupport, string> = {
@@ -115,6 +117,37 @@ out('### Added beyond the reference list');
 out();
 out('- `SOC-037` Profile bio and `SAL-016` Podcast guest pitch — markitABLE already generates these, so they are tracked here.');
 out();
+
+// ---- Brand status -------------------------------------------------------
+const STATE_LABEL: Record<string, string> = {
+  not_started: '⬜ Not started',
+  concept: '🟠 Concept',
+  in_review: '🔵 In review',
+  approved: '✅ Approved',
+  deprecated: '— Deprecated',
+};
+out('## Brand status');
+out();
+for (const [brandName, records] of [
+  ['Blue Dot Technology', createBlueDotRegistry()],
+  ['Local Hero', createLocalHeroRegistry()],
+] as const) {
+  const active = records.filter((r) => r.active);
+  const started = active.filter((r) => r.approvalState !== 'not_started');
+  const p = brandApprovalProgress(records);
+  out(`### ${brandName}`);
+  out();
+  out(`${active.length} active assets · ${started.length} started · ${p.approved} approved`);
+  out();
+  out('| Record | Asset | State | Rights | Source | Notes |');
+  out('|---|---|---|---|---|---|');
+  for (const r of active.sort((a, b) => a.id.localeCompare(b.id))) {
+    out(
+      `| ${r.id} | ${esc(r.name)} | ${STATE_LABEL[r.approvalState]} | ${r.usageRights.replace(/_/g, ' ')} | ${r.sourceReferences.map((s) => `\`${esc(s)}\``).join('<br>')} | ${esc(r.notes ?? '')} |`,
+    );
+  }
+  out();
+}
 
 writeFileSync(resolve(import.meta.dirname, '../docs/ASSET_REGISTRY.md'), lines.join('\n'));
 console.log(`Wrote docs/ASSET_REGISTRY.md (${total} assets)`);

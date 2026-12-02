@@ -1,0 +1,34 @@
+# Campaign platform
+
+The messaging stack, the claims we can stand behind, and the decisions still open.
+
+## The stack
+
+| Layer | Line | Job |
+| --- | --- | --- |
+| Action | PUT AI TO WORK. | The commercial offer. Ends every asset. |
+| Lineage | Enterprise tech has come home to grow. | Dallas, 1958, the first working integrated circuit. |
+| Provocation | All that intelligence. And you've got it taking messages. | The critique of AI as a 1950s secretary. |
+| Method | Less theater. More working technology. | The promise. Rejects hype. |
+| Philosophy | Texas has range. / The State of Everything | High precision meets high imagination. |
+| Category | APPLIED AI · DALLAS, TEXAS | Geographic authority. |
+| Web hero | The future of work has a Texas address. | From the master brand brief. |
+
+## Claims we can stand behind
+
+| Claim | Status | Say it this way |
+| --- | --- | --- |
+| Kilby demonstrated the first working integrated circuit on Sept. 12, 1958 at Texas Instruments, Dallas. | Confirmed by a Texas Historical Commission marker and an IEEE milestone. | "The first working integrated circuit was demonstrated in Dallas on Sept. 12, 1958." |
+| The site is on North Central Expressway. | Marker address is 13500 N. Central Expressway. | "Dallas" or "North Dallas". Not "Forest Lane". |
+| Dallas invented the microchip and Silicon Valley didn't. | Contested. Robert Noyce at Fairchild filed the monolithic silicon patent in 1959 and both men are credited as co-inventors. | Never write it. Credit Kilby with the first working circuit. |
+| Kilby was nearly alone in the lab that summer because he had no vacation yet. | Widely told. | "Newly hired and not yet eligible for time off." |
+| Kilby won the Nobel Prize in Physics in 2000. | Confirmed. | Fine to use. |
+| Kilby co-invented the handheld calculator. | Confirmed by Britannica and Wikipedia. | "Co-invented in a Dallas lab". |
+| Compaq Portable: sketched on a House of Pies placemat in Houston, 28 pounds. | Weight confirmed. Sketch year is reported as 1981 and 1982. | "Houston, 1982" with the placemat, or leave the year out. |
+| Texas gave the world Wes Anderson, Willie Nelson, Beyoncé. | Fine as people. | Do not say Texas gave us the film: The Grand Budapest Hotel was made in Germany. |
+
+## Decisions open
+
+1. Three lines compete for the top spot: "The future of work has a Texas address." (web hero), "PUT AI TO WORK." (action), "Texas has range." (philosophy). Pick one as the master and make the others support it.
+2. The Mad Men secretary campaign is polished and industrial. The founder direction is feral and anti-marketing. Decide which voice leads the founder-facing journal.
+3. Photography. The 1958 lab scene needs licensed archive photos or illustration. TI imagery cannot be borrowed.

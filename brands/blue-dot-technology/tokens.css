@@ -1,0 +1,124 @@
+/* Blue Dot Technology — generated from tokens.json */
+:root, [data-theme="paper"] {
+  --paper: #f4f1ea; /* Page, poster and print ground. Never pure white. Text on it: slate, slate-muted, cobalt, stamp-red. */
+  --paper-deep: #e7e1d3; /* Second paper tone for panels, hatching, punch-card ornament and object shadows. Decorative: carries no text except slate on it. */
+  --slate: #1c2321; /* Primary text, every rule and outline (1 to 2px), and the dark tile. Text on slate: paper or sky. Reads on paper, paper-deep, sky and sage. */
+  --slate-muted: #4a5450; /* Secondary text, captions and mono labels on paper and paper-deep (6.9:1 on paper). */
+  --cobalt: #0047ab; /* The action colour and the Blue Dot itself. Headlines, links and the big tile on paper (7.5:1). Text on cobalt: on-cobalt. */
+  --sky: #89cff0; /* Pale blue editorial accent. Fills and highlights only; text on sky is slate (9.3:1). Never sky text on paper. Sky text on slate is fine. */
+  --sage: #a3c1ad; /* Secondary editorial accent. Fills and tiles; text on sage is slate (8.2:1). */
+  --stamp-red: #c0392b; /* Stamps, tags, the second line of a headline pair. Text on paper (4.8:1) and paper text on a red tile (4.8:1). Never on paper-deep, sky or sage. */
+  --on-cobalt: var(--paper); /* Text and marks on a cobalt fill (7.5:1). */
+  --on-red: var(--paper); /* Text and marks on a stamp-red fill (4.8:1). */
+  --on-slate: var(--sky); /* Accent text on a slate fill (9.3:1). Use paper for body text on slate. */
+  --hide-shade: #1c2321c7; /* Slate at 78% over the hide material. Every line of type on a hide campaign sits on this shade or on a solid plate, never on bare hide. Measured over the lightest part of the hide: paper text 6.9:1, sky text 4.5:1 (sky for large or italic lines only). */
+  --shadow-none: none; /* Every surface. Soft or blurred shadows are off brand. */
+}
+:root {
+  --space-1: 4px; /* Hairline gaps, icon padding. */
+  --space-2: 8px; /* Inline gaps, label to value. */
+  --space-3: 12px; /* Tight stacks. */
+  --space-4: 16px; /* Card padding, grid gutters. */
+  --space-6: 24px; /* Pitch for dot patterns, tile gaps. */
+  --space-8: 32px; /* Section padding on tiles. */
+  --space-12: 48px; /* Wall padding around posters. */
+  --space-16: 64px; /* Section rhythm on the web. */
+  --radius-none: 0; /* Default. Cards, tiles, posters, buttons: square corners. */
+  --radius-sm: 2px; /* Tags and stamps only. */
+  --radius-dot: 50%; /* The Blue Dot: discs, bullets, avatars. The only round shape in the system. */
+  --rule: 1px; /* Dividers and card outlines, always solid slate. */
+  --rule-heavy: 2px; /* Poster edges, tile outlines, the service grid frame. */
+  --font-display: "Changa", "Arial Narrow", Impact, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-editorial: "Lora", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  --font-sans: "Public Sans", system-ui, sans-serif;
+  --text-poster-xl: 800 120px/0.9 var(--font-display); /* Wheatpaste and billboard words. Uppercase only. */
+  --text-poster-l: 800 64px/0.92 var(--font-display); /* Type tiles, social frames, campaign headlines. Uppercase, stacked one to three words a line. */
+  --text-poster-m: 800 36px/0.95 var(--font-display); /* Print-ad headline pairs. Line one slate, line two stamp-red. */
+  --text-serif-display: 400 56px/60px var(--font-serif); /* Hero statements and the editorial block. Italic for the wordmark. */
+  --text-keepsake-headline: 400 40px/1 var(--font-serif); /* Keepsake poster headline. Sentence case with a full stop. */
+  --text-lede: 400 18px/28px var(--font-editorial); /* Story ledes and ad body copy. */
+  --text-caption-serif: 400 11px/15px var(--font-editorial); /* Poster captions, two to three lines. */
+  --text-mono-label: 500 11px/16px var(--font-mono); /* Uppercase labels, dates, field-note numbers, sign-off lines. */
+  --text-mono-body: 400 14px/22px var(--font-mono); /* Specs, codes and table data. */
+  --text-body: 400 16px/26px var(--font-sans); /* General reading copy. */
+  --text-body-small: 400 14px/22px var(--font-sans); /* Notes, captions in UI, social captions. */
+}
+.poster-xl {
+  font-family: var(--font-display);
+  font-size: 120px;
+  line-height: 0.9;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.poster-l {
+  font-family: var(--font-display);
+  font-size: 64px;
+  line-height: 0.92;
+  font-weight: 800;
+  letter-spacing: -0.005em;
+}
+.poster-m {
+  font-family: var(--font-display);
+  font-size: 36px;
+  line-height: 0.95;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+.serif-display {
+  font-family: var(--font-serif);
+  font-size: 56px;
+  line-height: 60px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.keepsake-headline {
+  font-family: var(--font-serif);
+  font-size: 40px;
+  line-height: 1;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.lede {
+  font-family: var(--font-editorial);
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.caption-serif {
+  font-family: var(--font-editorial);
+  font-size: 11px;
+  line-height: 15px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.mono-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 16px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+}
+.mono-body {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 26px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body-small {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 400;
+  letter-spacing: 0;
+}

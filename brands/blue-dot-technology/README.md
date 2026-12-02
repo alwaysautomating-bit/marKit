@@ -1,0 +1,46 @@
+Blue Dot Technology is applied AI from Dallas, Texas. The brand is vintage Texas Americana with a modern editorial spine: warm paper, hard slate lines, one cobalt dot. The action line is **PUT AI TO WORK.** and it ends every asset.
+
+## Content fundamentals
+
+- Write like an experienced operator leaning over a workbench: active verbs, concrete nouns, dry humour. Run the Barstool Test on every sentence; if it sounds like an enterprise SaaS pitch deck, strike it.
+- One idea per asset. Headlines are short, stacked, uppercase in `poster-l`, or sentence case with a full stop in `keepsake-headline`. Nothing is exclaimed.
+- Lead with the Dallas lineage and the work, never with "AI revolution" language. Say what the thing does, then stop.
+- Use the platform lines as written. Action: `PUT AI TO WORK.` Lineage: `Enterprise tech has come home to grow.` Method: `Less theater. More working technology.` Philosophy: `Texas has range.` Category line: `APPLIED AI · DALLAS, TEXAS`. Website hero: `The future of work has a Texas address.`
+- Never write that Dallas "invented the microchip" or that Silicon Valley "didn't". Write "the first working integrated circuit was demonstrated in Dallas on Sept. 12, 1958". See `campaign-platform.md` for the claims we can stand behind.
+- Say "Dallas" or "North Dallas" for the Kilby lab. Never "Forest Lane".
+
+## Visual foundations
+
+- **Colour.** Ground is `paper`, never white. Text is `slate`; `slate-muted` for captions. `cobalt` is the Blue Dot and the loud tile. `sky` and `sage` are fills only. `stamp-red` is stamps, tags and the second line of a headline pair. Put `on-cobalt` text on cobalt, `on-red` on red, `slate` on sky and sage, `sky` accent text on slate. Never `sky` text or `stamp-red` text on `paper-deep`.
+- **Grain.** Lay a 2% noise overlay on every paper surface (`.grain` in `components/bundle.css`).
+- **Lines, not shadows.** Outlines are solid `slate` at `rule` (1px) or `rule-heavy` (2px). `shadow-none` everywhere. Depth in illustration is a flat offset shape in slate at 16% opacity.
+- **Corners.** `radius-none` by default. `radius-dot` is the only round shape: the Blue Dot, bullets, avatars, the pin-1 dot on a chip.
+- **Type roles.** `poster-xl`, `poster-l`, `poster-m` (Changa, uppercase) for loud words. `serif-display` and `keepsake-headline` (Instrument Serif) for narrative. `lede` and `caption-serif` (Lora) for reading. `mono-label` and `mono-body` (JetBrains Mono) for specs, dates, sign-offs. `body` (Public Sans) for UI copy. Poster display is the one face where a condensed substitute (Anton, Oswald) may be swapped in; change `type.families.display` and nothing else.
+- **Pattern.** The punch-card hole grid (`.punch`) is the one repeating ornament, drawn in `paper-deep`. Blueprint panels are `cobalt` with `paper` line art at 2px and a 20px grid at 16% opacity.
+- **Imagery.** Photography is duotone: greyscale over `cobalt` with multiply blending. Illustration is flat fills from the palette with `ln` 3px slate outlines. No gradients, no stock-photo offices.
+- **Spacing.** `space-6` (24px) is the working pitch for tile gaps and dot patterns; `space-12` pads posters on a wall.
+
+## Marketing assets
+
+Each has a live preview under Components. Build new work from these, not from scratch.
+
+- `KeepsakePoster`: serif headline, one old-school object with Texas roots, a two-line caption, the wordmark and `Put AI to work.` Series so far: the chip (Dallas), the luggable (Houston), the calculator (Dallas).
+- `MainframeAd`: full-page print ad. Headline pair (slate, then stamp-red), blueprint panel, two-column body, sign-off.
+- `TypeTile`: stacked-word tiles, one idea each, in cobalt, paper, sky, slate, red and sage.
+- `SocialFrames`: two feed posts and a story. Handle and copy are samples.
+- `Wheatpaste`: five-panel red and paper wall with the stacked-word panel, the Reunion Tower silhouette, the Texas map with the Blue Dot on Dallas.
+- `MatchbookTruck`: matchbook direct mail and a lettered box truck.
+- `JournalCard`: field note, origin story and manifesto card. The story is the marketing; every card links to a real note.
+- `PortraitPair`: photo plus type tile. Photo slots are placeholders until real photography exists.
+
+## Iconography and marks
+
+No logo was supplied. Set the wordmark in `keepsake-headline`'s family (Instrument Serif italic) as "Blue Dot" followed by a `radius-dot` disc in `cobalt` (`sky` on cobalt, `paper` on red, `sky` on slate). Replace it when a real mark exists. Objects (chip, calculator, luggable, tower, Texas map) are original illustrations drawn for this system. No emoji. UI icons are 1.8px line icons in `currentColor`.
+
+## Using other people's marks
+
+Texas Instruments, Compaq and other companies appear in copy as history only. Do not draw their logos, reproduce their ads or use their archive photographs without a licence.
+
+## Material campaigns
+
+One material per campaign, many crops, many compositions, one type system. Cowhide is first. See `material-campaigns.md` for the rules, the crop log and open items. Previews: `HideCampaign`, `CropSheet`.

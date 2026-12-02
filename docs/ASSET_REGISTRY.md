@@ -549,3 +549,118 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 ### Added beyond the reference list
 
 - `SOC-037` Profile bio and `SAL-016` Podcast guest pitch — markitABLE already generates these, so they are tracked here.
+
+## Brand status
+
+### Blue Dot Technology
+
+65 active assets · 43 started · 0 approved
+
+| Record | Asset | State | Rights | Source | Notes |
+|---|---|---|---|---|---|
+| BD-CLR-001 | Primary palette | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json`<br>`brands/blue-dot-technology/tokens.css` | cobalt, slate, paper |
+| BD-CLR-003 | Accent palette | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json` | sky, sage, stamp-red |
+| BD-CLR-004 | Neutral palette | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json` | paper, paper-deep, slate-muted |
+| BD-CLR-007 | Color pairing matrix | 🔵 In review | not applicable | `brands/blue-dot-technology/README.md`<br>`brands/blue-dot-technology/tokens.json` |  |
+| BD-CLR-009 | Accessibility matrix | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json`<br>`brands/blue-dot-technology/material-campaigns.md` | Contrast ratios recorded per pairing. |
+| BD-CLR-010 | Color tokens | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json`<br>`brands/blue-dot-technology/tokens.css` |  |
+| BD-CMP-001 | Campaign key visual | 🟠 Concept | pending verification | `brands/blue-dot-technology/components/HideCampaign` | Hide source needs print-res scan and licence. |
+| BD-CMP-002 | Campaign identity | 🔵 In review | not applicable | `brands/blue-dot-technology/material-campaigns.md`<br>`brands/blue-dot-technology/components/CropSheet` |  |
+| BD-CMP-004 | Campaign poster | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/KeepsakePoster` |  |
+| BD-CMP-011 | Billboard artwork | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/Wheatpaste` |  |
+| BD-CMP-012 | Print advertisements | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/MainframeAd` |  |
+| BD-CMP-013 | Direct mail artwork | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/MatchbookTruck` |  |
+| BD-DSN-001 | Design tokens | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json`<br>`brands/blue-dot-technology/tokens.css` |  |
+| BD-EDT-007 | Field notes template | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/JournalCard` |  |
+| BD-FND-001 | Brand brief | ⬜ Not started | not applicable |  |  |
+| BD-FND-003 | Mission and vision | ⬜ Not started | not applicable |  |  |
+| BD-FND-005 | Positioning statement | ⬜ Not started | not applicable |  |  |
+| BD-FND-008 | Audience profiles | ⬜ Not started | not applicable |  |  |
+| BD-FND-009 | Cultural context | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md` | Dallas 1958 lineage; claims table with sources. |
+| BD-FND-011 | Messaging hierarchy | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md` | Open: pick the master line among web hero / action / philosophy. |
+| BD-FND-012 | Voice and tone guide | 🔵 In review | not applicable | `brands/blue-dot-technology/README.md` | Content fundamentals, Barstool Test. |
+| BD-FND-013 | Tagline library | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md` | PUT AI TO WORK. · Texas has range. · Less theater. More working technology. |
+| BD-FND-014 | Creative manifesto | 🔵 In review | not applicable | `brands/blue-dot-technology/story-as-marketing.md` | Story is the marketing. |
+| BD-FND-015 | Brand boundaries | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md`<br>`brands/blue-dot-technology/README.md` | Claims we can/can’t make; no third-party marks. |
+| BD-GFX-002 | Brand illustrations | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/KeepsakePoster`<br>`brands/blue-dot-technology/components/Chip3D` | Original object illustrations (chip, calculator, luggable, tower, Texas map). |
+| BD-GFX-008 | Repeating patterns | 🔵 In review | not applicable | `brands/blue-dot-technology/components/bundle.css` | Punch-card hole grid (.punch) |
+| BD-GFX-009 | Textures | 🔵 In review | not applicable | `brands/blue-dot-technology/components/bundle.css` | 2% grain overlay (.grain) |
+| BD-GFX-010 | Stamps | 🟠 Concept | not applicable | `brands/blue-dot-technology/README.md` |  |
+| BD-IDN-001 | Primary logo | ⬜ Not started | not applicable |  |  |
+| BD-IDN-003 | Horizontal lockup | ⬜ Not started | not applicable |  |  |
+| BD-IDN-005 | Wordmark | 🟠 Concept | not applicable | `brands/blue-dot-technology/README.md` | Interim typeset wordmark (Instrument Serif italic + cobalt dot) until a real mark exists. |
+| BD-IDN-014 | Favicon | ⬜ Not started | not applicable |  |  |
+| BD-IDN-016 | Social avatar | ⬜ Not started | not applicable |  |  |
+| BD-LAY-001 | Master layout grid | ⬜ Not started | not applicable |  |  |
+| BD-LAY-004 | Social grid | ⬜ Not started | not applicable |  |  |
+| BD-LAY-007 | Image and text compositions | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/PortraitPair` |  |
+| BD-LAY-009 | Typography-only compositions | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/TypeTile` |  |
+| BD-LAY-013 | Spacing system | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.css` |  |
+| BD-PHO-003 | Place | 🟠 Concept | pending verification | `brands/blue-dot-technology/assets/Photography` | Placeholder Dallas views; provenance unrecorded. |
+| BD-PHO-013 | Atmosphere | 🟠 Concept | pending verification | `brands/blue-dot-technology/assets/Photography` |  |
+| BD-PHO-018 | Crop rules | 🔵 In review | not applicable | `brands/blue-dot-technology/material-campaigns.md` | Crop log as x/y/w fractions. |
+| BD-PHY-001 | Business cards | ⬜ Not started | not applicable |  |  |
+| BD-PHY-021 | Vehicle graphics | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/MatchbookTruck` |  |
+| BD-PRS-001 | Brand at a glance | ⬜ Not started | not applicable |  |  |
+| BD-PRS-013 | Brand guidelines | ⬜ Not started | not applicable |  |  |
+| BD-RES-001 | Master moodboard | ⬜ Not started | not applicable |  |  |
+| BD-RES-009 | Material and texture board | 🟠 Concept | not applicable | `brands/blue-dot-technology/material-campaigns.md`<br>`brands/blue-dot-technology/assets/Materials/cowhide-source.png` |  |
+| BD-RES-016 | Creative direction statement | 🔵 In review | not applicable | `brands/blue-dot-technology/story-as-marketing.md`<br>`brands/blue-dot-technology/README.md` | Four visual reference directions. |
+| BD-SAL-001 | Company overview | ⬜ Not started | not applicable |  |  |
+| BD-SAL-004 | Service one-pagers | ⬜ Not started | not applicable |  |  |
+| BD-SOC-001 | Profile images | ⬜ Not started | not applicable |  |  |
+| BD-SOC-002 | Platform banners | ⬜ Not started | not applicable |  |  |
+| BD-SOC-005 | Brand statement posts | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/TypeTile` |  |
+| BD-SOC-031 | Square posts · 1:1 | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/SocialFrames` |  |
+| BD-SOC-033 | Stories and vertical video · 9:16 | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/SocialFrames` |  |
+| BD-TYP-001 | Primary display typeface | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json` | Changa (poster display) |
+| BD-TYP-002 | Secondary display typeface | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json` | Instrument Serif |
+| BD-TYP-003 | Body typeface | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json` | Lora / Public Sans |
+| BD-TYP-005 | Monospace typeface | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json` | JetBrains Mono |
+| BD-TYP-008 | Type scale | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.css` |  |
+| BD-TYP-012 | Font licensing registry | ⬜ Not started | not applicable |  |  |
+| BD-TYP-013 | Responsive typography tokens | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.css` |  |
+| BD-WEB-001 | Homepage | ⬜ Not started | not applicable |  |  |
+| BD-WEB-012 | Contact page | ⬜ Not started | not applicable |  |  |
+| BD-WEB-017 | Open Graph images | ⬜ Not started | not applicable |  |  |
+
+### Local Hero
+
+34 active assets · 2 started · 0 approved
+
+| Record | Asset | State | Rights | Source | Notes |
+|---|---|---|---|---|---|
+| LH-CLR-001 | Primary palette | 🟠 Concept | not applicable |  | Illustrative palette, pending approval — see LOCAL_HERO_PALETTE_DRAFT. |
+| LH-CLR-004 | Neutral palette | ⬜ Not started | not applicable |  |  |
+| LH-CLR-010 | Color tokens | ⬜ Not started | not applicable |  |  |
+| LH-DSN-001 | Design tokens | ⬜ Not started | not applicable |  |  |
+| LH-FND-001 | Brand brief | ⬜ Not started | not applicable |  |  |
+| LH-FND-003 | Mission and vision | ⬜ Not started | not applicable |  |  |
+| LH-FND-005 | Positioning statement | ⬜ Not started | not applicable |  |  |
+| LH-FND-008 | Audience profiles | ⬜ Not started | not applicable |  |  |
+| LH-FND-011 | Messaging hierarchy | ⬜ Not started | not applicable |  |  |
+| LH-FND-012 | Voice and tone guide | ⬜ Not started | not applicable |  |  |
+| LH-FND-013 | Tagline library | ⬜ Not started | not applicable |  |  |
+| LH-IDN-001 | Primary logo | ⬜ Not started | not applicable |  |  |
+| LH-IDN-003 | Horizontal lockup | ⬜ Not started | not applicable |  |  |
+| LH-IDN-005 | Wordmark | 🟠 Concept | pending verification | `Approved creative direction (LH-RES-016)` |  |
+| LH-IDN-014 | Favicon | ⬜ Not started | not applicable |  |  |
+| LH-IDN-016 | Social avatar | ⬜ Not started | not applicable |  |  |
+| LH-LAY-001 | Master layout grid | ⬜ Not started | not applicable |  |  |
+| LH-LAY-004 | Social grid | ⬜ Not started | not applicable |  |  |
+| LH-PHY-001 | Business cards | ⬜ Not started | not applicable |  |  |
+| LH-PRS-001 | Brand at a glance | ⬜ Not started | not applicable |  |  |
+| LH-PRS-013 | Brand guidelines | ⬜ Not started | not applicable |  |  |
+| LH-RES-001 | Master moodboard | ⬜ Not started | not applicable |  |  |
+| LH-RES-016 | Creative direction statement | ⬜ Not started | not applicable |  |  |
+| LH-SAL-001 | Company overview | ⬜ Not started | not applicable |  |  |
+| LH-SAL-004 | Service one-pagers | ⬜ Not started | not applicable |  |  |
+| LH-SOC-001 | Profile images | ⬜ Not started | not applicable |  |  |
+| LH-SOC-002 | Platform banners | ⬜ Not started | not applicable |  |  |
+| LH-TYP-001 | Primary display typeface | ⬜ Not started | not applicable |  |  |
+| LH-TYP-003 | Body typeface | ⬜ Not started | not applicable |  |  |
+| LH-TYP-008 | Type scale | ⬜ Not started | not applicable |  |  |
+| LH-TYP-012 | Font licensing registry | ⬜ Not started | not applicable |  |  |
+| LH-WEB-001 | Homepage | ⬜ Not started | not applicable |  |  |
+| LH-WEB-012 | Contact page | ⬜ Not started | not applicable |  |  |
+| LH-WEB-017 | Open Graph images | ⬜ Not started | not applicable |  |  |
