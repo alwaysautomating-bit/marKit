@@ -31,10 +31,13 @@ The messaging stack, the claims we can stand behind, and the decisions still ope
 ## Decisions made
 
 - **Master line:** "The future of work has a Texas address." It leads the brand. "PUT AI TO WORK." stays as the action line and sign-off on every asset; "Texas has range." supports it as the philosophy.
+- **Website "What we do" headline:** "AI STRATEGY WITH WORKING PARTS." (Option B in `../BRAND_ARCHITECTURE.md`). It distinguishes Blue Dot from traditional strategy consultancies: advise leadership, engineer the systems, train the people, implement what we recommend.
+- **Name:** the company name is **Blue Dot Technology**. **Blue Dot Dallas** is the web address. The strategy brief uses "Blue Dot Dallas" throughout; read it as the company.
+
+## In progress
+
+- **Photography.** Lab-story pictures for the 1958 scene are being worked on. They must be licensed archive photos or original illustration; TI imagery cannot be borrowed.
 
 ## Decisions open
 
-1. Website "What we do" headline. Candidates: "BUILD AN AI-CAPABLE BUSINESS." (favorite website direction) or "AI STRATEGY WITH WORKING PARTS." (favored for distinguishing Blue Dot from strategy consultancies). Full list and copy in `../BRAND_ARCHITECTURE.md`.
-2. Name: "Blue Dot Dallas" (strategy brief) vs "Blue Dot Technology" (this package).
-3. The Mad Men secretary campaign is polished and industrial. The founder direction is feral and anti-marketing. Decide which voice leads the founder-facing journal.
-4. Photography. The 1958 lab scene needs licensed archive photos or illustration. TI imagery cannot be borrowed.
+1. The Mad Men secretary campaign is polished and industrial. The founder direction is feral and anti-marketing. Decide which voice leads the founder-facing journal.

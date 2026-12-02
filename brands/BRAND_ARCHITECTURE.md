@@ -1,6 +1,7 @@
 # Brand Architecture
 
 Updated December 2026. Source sketch: [brand-architecture-sketch.png](brand-architecture-sketch.png).
+Company name: **Blue Dot Technology**. Web address: **Blue Dot Dallas**.
 Full strategy: [Blue Dot Dallas Marketing Strategy Brief, 2027 V1.0](blue-dot-technology/marketing-strategy-brief-2027.md).
 
 ```
@@ -62,13 +63,15 @@ Candidates, not yet selected:
 - BUILD THE BUSINESS YOU WANT TO BECOME.
 - MAKE AI YOUR COMPETITIVE ADVANTAGE.
 - BETTER SYSTEMS. STRONGER TEAMS.
-- AI STRATEGY WITH WORKING PARTS. ← favored: distinguishes Blue Dot from traditional strategy consultancies. Blue Dot can advise leadership, engineer the systems, train the people and implement what it recommends.
+- AI STRATEGY WITH WORKING PARTS. ← **selected** for the website: distinguishes Blue Dot from traditional strategy consultancies. Blue Dot can advise leadership, engineer the systems, train the people and implement what it recommends.
 - FROM AI CURIOUS TO AI CAPABLE.
 - THE FUTURE OF WORK IS BUILT FROM WITHIN.
 
-## Website "What we do" section: two candidates
+## Website "What we do" section
 
-### Option A: capability-led (favorite direction)
+**Selected: Option B, AI STRATEGY WITH WORKING PARTS.** Option A is kept for reference.
+
+### Option A: capability-led (not selected)
 
 > 01 / WHAT WE DO
 >
@@ -82,7 +85,7 @@ Candidates, not yet selected:
 >
 > STRATEGY / ENGINEERING / ENABLEMENT
 
-### Option B: operator-turned-builder
+### Option B: operator-turned-builder (selected)
 
 > 01 / WHAT WE DO
 >
@@ -98,6 +101,4 @@ Candidates, not yet selected:
 
 ## Open decisions
 
-1. Pick the website "What we do" option (A or B) and its headline.
-2. Name: the strategy brief and sketch say **Blue Dot Dallas**; the design-system package says **Blue Dot Technology**. Decide whether these are one name, or parent company vs. trading name.
-3. The sketch places Blue Dot Dallas on enterprise & institutional, while the brief's near-term primary commercial audience is SMBs (served through Local Hero). Confirm that the SMB revenue runs through Local Hero.
+1. The sketch places Blue Dot Dallas on enterprise & institutional, while the brief's near-term primary commercial audience is SMBs (served through Local Hero). Confirm that the SMB revenue runs through Local Hero.

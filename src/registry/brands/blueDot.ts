@@ -4,7 +4,7 @@
  *
  * Each entry maps a registry asset to the file(s) in the package that cover it.
  * Nothing is marked approved: the package records open decisions (founder
- * voice, photography) and placeholder art/images, so foundations and
+ * journal voice) and photography in progress and placeholder art/images, so foundations and
  * systems sit "in_review" and placeholder-based templates sit "concept".
  */
 import { createBrandRegistry, type BrandRef } from '../records';
@@ -69,6 +69,8 @@ export const BLUE_DOT_COVERAGE: Record<string, Coverage> = {
   'LAY-013': { sources: ['tokens.css'], state: 'in_review' },
   // 09 Digital design system
   'DSN-001': { sources: ['tokens.json', 'tokens.css'], state: 'in_review' },
+  // 10 Website
+  'WEB-001': { sources: ['../BRAND_ARCHITECTURE.md'], state: 'concept', notes: 'What we do: AI STRATEGY WITH WORKING PARTS. (Option B selected). Company: Blue Dot Technology; web address: Blue Dot Dallas.' },
   // 11 Social
   'SOC-005': { sources: ['components/TypeTile'], state: 'concept' },
   'SOC-031': { sources: ['components/SocialFrames'], state: 'concept' },

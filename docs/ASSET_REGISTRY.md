@@ -554,7 +554,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 
 ### Blue Dot Technology
 
-68 active assets · 50 started · 0 approved
+68 active assets · 51 started · 0 approved
 
 | Record | Asset | State | Rights | Source | Notes |
 |---|---|---|---|---|---|
@@ -623,7 +623,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-TYP-008 | Type scale | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.css` |  |
 | BD-TYP-012 | Font licensing registry | ⬜ Not started | not applicable |  |  |
 | BD-TYP-013 | Responsive typography tokens | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.css` |  |
-| BD-WEB-001 | Homepage | ⬜ Not started | not applicable |  |  |
+| BD-WEB-001 | Homepage | 🟠 Concept | not applicable | `brands/blue-dot-technology/../BRAND_ARCHITECTURE.md` | What we do: AI STRATEGY WITH WORKING PARTS. (Option B selected). Company: Blue Dot Technology; web address: Blue Dot Dallas. |
 | BD-WEB-012 | Contact page | ⬜ Not started | not applicable |  |  |
 | BD-WEB-017 | Open Graph images | ⬜ Not started | not applicable |  |  |
 
