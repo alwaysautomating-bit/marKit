@@ -554,7 +554,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 
 ### Blue Dot Technology
 
-69 active assets · 52 started · 0 approved
+72 active assets · 55 started · 0 approved
 
 | Record | Asset | State | Rights | Source | Notes |
 |---|---|---|---|---|---|
@@ -572,9 +572,10 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-CMP-012 | Print advertisements | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/MainframeAd` |  |
 | BD-CMP-013 | Direct mail artwork | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/MatchbookTruck` |  |
 | BD-DSN-001 | Design tokens | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json`<br>`brands/blue-dot-technology/tokens.css` |  |
-| BD-EDT-007 | Field notes template | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/JournalCard` |  |
+| BD-EDT-003 | Article header | 🟠 Concept | not applicable | `brands/blue-dot-technology/content/drafts/01-future-of-work-texas-address.md`<br>`brands/blue-dot-technology/content/drafts/02-five-standards-ai-enabled.md`<br>`brands/blue-dot-technology/content/drafts/04-why-operators-dont-trust-transformation.md` | Company-voice articles 01, 02, 04 drafted; review in content/README.md. |
+| BD-EDT-007 | Field notes template | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/JournalCard`<br>`brands/blue-dot-technology/content/drafts/journal-01-ai-needs-a-pr-campaign.md` | Journal Entry 01 drafted. |
 | BD-FND-001 | Brand brief | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Marketing Strategy Brief 2027 V1.0. |
-| BD-FND-002 | Brand origin story | 🟠 Concept | not applicable | `brands/blue-dot-technology/README.md`<br>`brands/blue-dot-technology/campaign-platform.md` | Dallas 1958 lineage (first working integrated circuit). Lab-story photography in progress. |
+| BD-FND-002 | Brand origin story | 🟠 Concept | not applicable | `brands/blue-dot-technology/README.md`<br>`brands/blue-dot-technology/campaign-platform.md`<br>`brands/blue-dot-technology/content/drafts/03-i-had-to-ai-enable-myself.md` | Dallas 1958 lineage (first working integrated circuit); founder origin draft 03. Lab-story photography in progress. |
 | BD-FND-003 | Mission and vision | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Strategic North Star (§17) and objectives (§02). |
 | BD-FND-004 | Brand values | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Brand principles (§14). |
 | BD-FND-005 | Positioning statement | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md`<br>`brands/blue-dot-technology/../BRAND_ARCHITECTURE.md` | Positioning statement (§05). Blue Dot = build AI capability; Local Hero = get the work done. |
@@ -615,6 +616,8 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-SOC-001 | Profile images | ⬜ Not started | not applicable |  |  |
 | BD-SOC-002 | Platform banners | ⬜ Not started | not applicable |  |  |
 | BD-SOC-005 | Brand statement posts | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/TypeTile` |  |
+| BD-SOC-009 | Industry commentary | 🟠 Concept | not applicable | `brands/blue-dot-technology/content/drafts/01-future-of-work-texas-address.md`<br>`brands/blue-dot-technology/content/drafts/02-five-standards-ai-enabled.md`<br>`brands/blue-dot-technology/content/drafts/04-why-operators-dont-trust-transformation.md` | LinkedIn cuts of articles 01, 02, 04. |
+| BD-SOC-010 | Founder observations | 🟠 Concept | not applicable | `brands/blue-dot-technology/content/drafts/03-i-had-to-ai-enable-myself.md`<br>`brands/blue-dot-technology/content/drafts/journal-01-ai-needs-a-pr-campaign.md` | Founder voice: 03 and Journal 01. |
 | BD-SOC-031 | Square posts · 1:1 | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/SocialFrames` |  |
 | BD-SOC-033 | Stories and vertical video · 9:16 | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/SocialFrames` |  |
 | BD-TYP-001 | Primary display typeface | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json` | Changa (poster display) |

@@ -33,7 +33,7 @@ export const BLUE_DOT_COVERAGE: Record<string, Coverage> = {
   'FND-011': { sources: ['campaign-platform.md'], state: 'in_review', notes: 'Master line decided: The future of work has a Texas address. Action line PUT AI TO WORK. supports it.' },
   'FND-012': { sources: ['README.md'], state: 'in_review', notes: 'Content fundamentals, Barstool Test. Voice by channel decided: founder voice leads the journal; polished industrial voice for company materials.' },
   'FND-013': { sources: ['campaign-platform.md'], state: 'in_review', notes: 'Master: The future of work has a Texas address. · Brand line: Build the capability. · Action: PUT AI TO WORK. · Texas has range. · Less theater. More working technology.' },
-  'FND-002': { sources: ['README.md', 'campaign-platform.md'], state: 'concept', notes: 'Dallas 1958 lineage (first working integrated circuit). Lab-story photography in progress.' },
+  'FND-002': { sources: ['README.md', 'campaign-platform.md', 'content/drafts/03-i-had-to-ai-enable-myself.md'], state: 'concept', notes: 'Dallas 1958 lineage (first working integrated circuit); founder origin draft 03. Lab-story photography in progress.' },
   'FND-014': { sources: ['story-as-marketing.md'], state: 'in_review', notes: 'Story is the marketing.' },
   'FND-015': { sources: ['campaign-platform.md', 'README.md', 'marketing-strategy-brief-2027.md'], state: 'in_review', notes: 'Claims we can/can’t make; no third-party marks; strategic sacrifice (§06).' },
   // 02 Research & direction
@@ -74,6 +74,8 @@ export const BLUE_DOT_COVERAGE: Record<string, Coverage> = {
   'WEB-001': { sources: ['../BRAND_ARCHITECTURE.md'], state: 'concept', notes: 'What we do: AI STRATEGY WITH WORKING PARTS. (Option B selected). Common name Blue Dot Dallas; business name Blue Dot Technology.' },
   // 11 Social
   'SOC-005': { sources: ['components/TypeTile'], state: 'concept' },
+  'SOC-009': { sources: ['content/drafts/01-future-of-work-texas-address.md', 'content/drafts/02-five-standards-ai-enabled.md', 'content/drafts/04-why-operators-dont-trust-transformation.md'], state: 'concept', notes: 'LinkedIn cuts of articles 01, 02, 04.' },
+  'SOC-010': { sources: ['content/drafts/03-i-had-to-ai-enable-myself.md', 'content/drafts/journal-01-ai-needs-a-pr-campaign.md'], state: 'concept', notes: 'Founder voice: 03 and Journal 01.' },
   'SOC-031': { sources: ['components/SocialFrames'], state: 'concept' },
   'SOC-033': { sources: ['components/SocialFrames'], state: 'concept' },
   // 12 Campaigns
@@ -84,7 +86,8 @@ export const BLUE_DOT_COVERAGE: Record<string, Coverage> = {
   'CMP-012': { sources: ['components/MainframeAd'], state: 'concept' },
   'CMP-013': { sources: ['components/MatchbookTruck'], state: 'concept' },
   // 14 Editorial
-  'EDT-007': { sources: ['components/JournalCard'], state: 'concept' },
+  'EDT-007': { sources: ['components/JournalCard', 'content/drafts/journal-01-ai-needs-a-pr-campaign.md'], state: 'concept', notes: 'Journal Entry 01 drafted.' },
+  'EDT-003': { sources: ['content/drafts/01-future-of-work-texas-address.md', 'content/drafts/02-five-standards-ai-enabled.md', 'content/drafts/04-why-operators-dont-trust-transformation.md'], state: 'concept', notes: 'Company-voice articles 01, 02, 04 drafted; review in content/README.md.' },
   // 12 Campaigns (strategy)
   'CMP-008': { sources: ['marketing-strategy-brief-2027.md'], state: 'concept', notes: 'Launch campaign: The Future of Work Has a Texas Address (§13).' },
   // 13 Sales
