@@ -554,7 +554,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 
 ### Blue Dot Technology
 
-68 active assets · 51 started · 0 approved
+69 active assets · 52 started · 0 approved
 
 | Record | Asset | State | Rights | Source | Notes |
 |---|---|---|---|---|---|
@@ -574,13 +574,14 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-DSN-001 | Design tokens | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json`<br>`brands/blue-dot-technology/tokens.css` |  |
 | BD-EDT-007 | Field notes template | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/JournalCard` |  |
 | BD-FND-001 | Brand brief | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Marketing Strategy Brief 2027 V1.0. |
+| BD-FND-002 | Brand origin story | 🟠 Concept | not applicable | `brands/blue-dot-technology/README.md`<br>`brands/blue-dot-technology/campaign-platform.md` | Dallas 1958 lineage (first working integrated circuit). Lab-story photography in progress. |
 | BD-FND-003 | Mission and vision | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Strategic North Star (§17) and objectives (§02). |
 | BD-FND-004 | Brand values | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Brand principles (§14). |
 | BD-FND-005 | Positioning statement | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md`<br>`brands/blue-dot-technology/../BRAND_ARCHITECTURE.md` | Positioning statement (§05). Blue Dot = build AI capability; Local Hero = get the work done. |
 | BD-FND-008 | Audience profiles | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Primary SMB, strategic enterprise, educational audiences (§04). |
 | BD-FND-009 | Cultural context | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md` | Dallas 1958 lineage; claims table with sources. |
 | BD-FND-011 | Messaging hierarchy | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md` | Master line decided: The future of work has a Texas address. Action line PUT AI TO WORK. supports it. |
-| BD-FND-012 | Voice and tone guide | 🔵 In review | not applicable | `brands/blue-dot-technology/README.md` | Content fundamentals, Barstool Test. |
+| BD-FND-012 | Voice and tone guide | 🔵 In review | not applicable | `brands/blue-dot-technology/README.md` | Content fundamentals, Barstool Test. Voice by channel decided: founder voice leads the journal; polished industrial voice for company materials. |
 | BD-FND-013 | Tagline library | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md` | Master: The future of work has a Texas address. · Brand line: Build the capability. · Action: PUT AI TO WORK. · Texas has range. · Less theater. More working technology. |
 | BD-FND-014 | Creative manifesto | 🔵 In review | not applicable | `brands/blue-dot-technology/story-as-marketing.md` | Story is the marketing. |
 | BD-FND-015 | Brand boundaries | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md`<br>`brands/blue-dot-technology/README.md`<br>`brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Claims we can/can’t make; no third-party marks; strategic sacrifice (§06). |
@@ -623,7 +624,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-TYP-008 | Type scale | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.css` |  |
 | BD-TYP-012 | Font licensing registry | ⬜ Not started | not applicable |  |  |
 | BD-TYP-013 | Responsive typography tokens | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.css` |  |
-| BD-WEB-001 | Homepage | 🟠 Concept | not applicable | `brands/blue-dot-technology/../BRAND_ARCHITECTURE.md` | What we do: AI STRATEGY WITH WORKING PARTS. (Option B selected). Company: Blue Dot Technology; web address: Blue Dot Dallas. |
+| BD-WEB-001 | Homepage | 🟠 Concept | not applicable | `brands/blue-dot-technology/../BRAND_ARCHITECTURE.md` | What we do: AI STRATEGY WITH WORKING PARTS. (Option B selected). Common name Blue Dot Dallas; business name Blue Dot Technology. |
 | BD-WEB-012 | Contact page | ⬜ Not started | not applicable |  |  |
 | BD-WEB-017 | Open Graph images | ⬜ Not started | not applicable |  |  |
 

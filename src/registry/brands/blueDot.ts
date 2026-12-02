@@ -3,8 +3,8 @@
  * Source package: brands/blue-dot-technology/ (imported design-system export).
  *
  * Each entry maps a registry asset to the file(s) in the package that cover it.
- * Nothing is marked approved: the package records open decisions (founder
- * journal voice) and photography in progress and placeholder art/images, so foundations and
+ * Nothing is marked approved: decisions are recorded but not signed off,
+ * and photography is in progress and placeholder art/images, so foundations and
  * systems sit "in_review" and placeholder-based templates sit "concept".
  */
 import { createBrandRegistry, type BrandRef } from '../records';
@@ -31,8 +31,9 @@ export const BLUE_DOT_COVERAGE: Record<string, Coverage> = {
   'FND-008': { sources: ['marketing-strategy-brief-2027.md'], state: 'in_review', notes: 'Primary SMB, strategic enterprise, educational audiences (§04).' },
   'FND-009': { sources: ['campaign-platform.md'], state: 'in_review', notes: 'Dallas 1958 lineage; claims table with sources.' },
   'FND-011': { sources: ['campaign-platform.md'], state: 'in_review', notes: 'Master line decided: The future of work has a Texas address. Action line PUT AI TO WORK. supports it.' },
-  'FND-012': { sources: ['README.md'], state: 'in_review', notes: 'Content fundamentals, Barstool Test.' },
+  'FND-012': { sources: ['README.md'], state: 'in_review', notes: 'Content fundamentals, Barstool Test. Voice by channel decided: founder voice leads the journal; polished industrial voice for company materials.' },
   'FND-013': { sources: ['campaign-platform.md'], state: 'in_review', notes: 'Master: The future of work has a Texas address. · Brand line: Build the capability. · Action: PUT AI TO WORK. · Texas has range. · Less theater. More working technology.' },
+  'FND-002': { sources: ['README.md', 'campaign-platform.md'], state: 'concept', notes: 'Dallas 1958 lineage (first working integrated circuit). Lab-story photography in progress.' },
   'FND-014': { sources: ['story-as-marketing.md'], state: 'in_review', notes: 'Story is the marketing.' },
   'FND-015': { sources: ['campaign-platform.md', 'README.md', 'marketing-strategy-brief-2027.md'], state: 'in_review', notes: 'Claims we can/can’t make; no third-party marks; strategic sacrifice (§06).' },
   // 02 Research & direction
@@ -70,7 +71,7 @@ export const BLUE_DOT_COVERAGE: Record<string, Coverage> = {
   // 09 Digital design system
   'DSN-001': { sources: ['tokens.json', 'tokens.css'], state: 'in_review' },
   // 10 Website
-  'WEB-001': { sources: ['../BRAND_ARCHITECTURE.md'], state: 'concept', notes: 'What we do: AI STRATEGY WITH WORKING PARTS. (Option B selected). Company: Blue Dot Technology; web address: Blue Dot Dallas.' },
+  'WEB-001': { sources: ['../BRAND_ARCHITECTURE.md'], state: 'concept', notes: 'What we do: AI STRATEGY WITH WORKING PARTS. (Option B selected). Common name Blue Dot Dallas; business name Blue Dot Technology.' },
   // 11 Social
   'SOC-005': { sources: ['components/TypeTile'], state: 'concept' },
   'SOC-031': { sources: ['components/SocialFrames'], state: 'concept' },

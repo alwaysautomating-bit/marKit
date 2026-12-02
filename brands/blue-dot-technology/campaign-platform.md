@@ -32,7 +32,8 @@ The messaging stack, the claims we can stand behind, and the decisions still ope
 
 - **Master line:** "The future of work has a Texas address." It leads the brand. "PUT AI TO WORK." stays as the action line and sign-off on every asset; "Texas has range." supports it as the philosophy.
 - **Website "What we do" headline:** "AI STRATEGY WITH WORKING PARTS." (Option B in `../BRAND_ARCHITECTURE.md`). It distinguishes Blue Dot from traditional strategy consultancies: advise leadership, engineer the systems, train the people, implement what we recommend.
-- **Name:** the company name is **Blue Dot Technology**. **Blue Dot Dallas** is the web address. The strategy brief uses "Blue Dot Dallas" throughout; read it as the company.
+- **Name:** **Blue Dot Dallas** is the common name (web address, socials, content, public-facing). **Blue Dot Technology** is the business name (contracts, invoices, formal documents). The strategy brief's use of "Blue Dot Dallas" is correct.
+- **Voice:** split by channel. The founder voice (raw, first person, anti-marketing) leads the journal and founder channels; the polished industrial voice leads the website, print and enterprise materials. See "Voice by channel" in `README.md`.
 
 ## In progress
 
@@ -40,4 +41,4 @@ The messaging stack, the claims we can stand behind, and the decisions still ope
 
 ## Decisions open
 
-1. The Mad Men secretary campaign is polished and industrial. The founder direction is feral and anti-marketing. Decide which voice leads the founder-facing journal.
+None at the moment.

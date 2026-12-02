@@ -1,7 +1,7 @@
 # Brand Architecture
 
 Updated December 2026. Source sketch: [brand-architecture-sketch.png](brand-architecture-sketch.png).
-Company name: **Blue Dot Technology**. Web address: **Blue Dot Dallas**.
+Common name: **Blue Dot Dallas** (web address, socials, content). Business name: **Blue Dot Technology** (contracts, invoices, formal documents).
 Full strategy: [Blue Dot Dallas Marketing Strategy Brief, 2027 V1.0](blue-dot-technology/marketing-strategy-brief-2027.md).
 
 ```
@@ -48,7 +48,7 @@ Blue Dot's master line remains **The future of work has a Texas address.**
 | Local Hero | Small-business and community-facing initiative by Blue Dot Dallas. Positioning: *AI for small businesses.* Supporting language: *tech — for the rest of us.* Initial customer-acquisition vehicle and community-enablement platform. |
 | Research Hub | Research and IP infrastructure: industry research, documented operational failures, technical investigations, experiments. |
 | AI Hub (AI Learning Hub) | Public-facing education and enablement: resources, demonstrations, professional learning pathways. |
-| Founder / creator identity | Independent professional and creative identity; shares values with Blue Dot but keeps distinct editorial and commercial boundaries. |
+| Founder / creator identity | Independent professional and creative identity; shares values with Blue Dot but keeps distinct editorial and commercial boundaries. Leads the journal in the founder voice. Founder content doubles as Blue Dot Dallas marketing and builds the founder's standing in AI enablement and the Dallas tech scene. |
 
 ## Blue Dot headline exploration
 

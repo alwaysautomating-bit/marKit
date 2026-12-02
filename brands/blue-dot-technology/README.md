@@ -9,7 +9,25 @@ Blue Dot Technology is applied AI from Dallas, Texas. The brand is vintage Texas
 - Never write that Dallas "invented the microchip" or that Silicon Valley "didn't". Write "the first working integrated circuit was demonstrated in Dallas on Sept. 12, 1958". See `campaign-platform.md` for the claims we can stand behind.
 - Say "Dallas" or "North Dallas" for the Kilby lab. Never "Forest Lane".
 
-## Visual foundations
+## Names
+
+- **Blue Dot Dallas** is the common name: what people call us, the web address, social handles, content and anything public-facing.
+- **Blue Dot Technology** is the business name: contracts, invoices, proposals, legal and formal documents.
+- The Dallas tech-hub story runs through the common name. Every page and post that says "Blue Dot Dallas" is also making the case for Dallas as a place where applied AI gets built.
+
+## Voice by channel
+
+One personality, two registers. Every piece follows the Barstool Test and the claims table in `campaign-platform.md`, and ends with `PUT AI TO WORK.`
+
+| Register | Where | How it sounds |
+| --- | --- | --- |
+| **Founder voice** (leads the journal) | Journal and field notes, founder TikTok and personal channels, behind-the-scenes posts | First person, written the day it happened. Raw, specific, opinionated. Shows the mess, what worked and what didn't. Operator turned builder. |
+| **Company voice** | Website, posters, print ads, LinkedIn for executives, decks, proposals | Polished industrial. Confident, composed, dry wit. One precise claim per piece, mid-century technical-advertising confidence. |
+
+- The founder voice supplies the working parts (proof); the company voice makes the strategy claim.
+- Founder content doubles as marketing for Blue Dot Dallas and builds the founder's own standing in AI enablement and the Dallas tech scene. Keep the brief's line: personal experiments are not automatically Blue Dot products or services.
+- Founder voice can be rough; it cannot be unsupported. A result goes in a field note only if it happened, and in company copy only once it is documented.
+
 
 - **Colour.** Ground is `paper`, never white. Text is `slate`; `slate-muted` for captions. `cobalt` is the Blue Dot and the loud tile. `sky` and `sage` are fills only. `stamp-red` is stamps, tags and the second line of a headline pair. Put `on-cobalt` text on cobalt, `on-red` on red, `slate` on sky and sage, `sky` accent text on slate. Never `sky` text or `stamp-red` text on `paper-deep`.
 - **Grain.** Lay a 2% noise overlay on every paper surface (`.grain` in `components/bundle.css`).
