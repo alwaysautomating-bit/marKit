@@ -1,6 +1,6 @@
 # Plan: Org → Projects → Registry screens
 
-Status: agreed December 2026, not yet built.
+Status: phase 1 built December 2026 (org home, project overview, registry, workspace tab, migration, export/import).
 
 ## Decisions
 

@@ -30,6 +30,16 @@ markitABLE is a browser-local workspace for turning raw notes into marketing str
 
 The master inventory of brand and marketing assets markitABLE is working toward producing lives in `src/registry/` (typed definitions, per-brand records, dependency/impact helpers). The progress tracker is [docs/ASSET_REGISTRY.md](docs/ASSET_REGISTRY.md) — regenerate it with `npm run registry:doc` after editing `src/registry/catalog.ts`.
 
+## Org, projects and registry screens
+
+The app opens on the org (**Blue Dot Technology**). Each project (Blue Dot Dallas, Local Hero, or one you create) has three tabs:
+
+- **Overview**: positioning, lines, decisions, open items, registry progress by layer.
+- **Registry**: the project's own asset registry. Filter and search, then open an asset to change its approval state, activate it, set its version or add notes.
+- **Workspace**: the original notes → Gemini kit generator.
+
+Data stays in the browser (`localStorage`, key `markitable-org-v1`). Use Export/Import on the org page to back it up. Registry records come from the seed in `src/registry/brands/` plus your browser edits, so repo updates still flow in. Workspaces saved under the old `markitable-projects` key are migrated into projects on first load. Code: `src/org/` (data) and `src/screens/` (UI). URLs are hash routes, e.g. `#/p/blue-dot-dallas/registry/IDN-005`.
+
 ## Brands
 
 - `brands/BRAND_ARCHITECTURE.md` — Blue Dot Dallas / Local Hero split, shared infrastructure, headline candidates and open decisions.
