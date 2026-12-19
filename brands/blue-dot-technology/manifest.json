@@ -1,0 +1,162 @@
+{
+  "manifestVersion": 3,
+  "name": "Blue Dot Technology",
+  "namespace": "BlueDot",
+  "files": [
+    "assets/Materials/README.md",
+    "assets/Photography/README.md",
+    "campaign-platform.md",
+    "components/Chip3D/README.md",
+    "components/CropSheet/README.md",
+    "components/HideCampaign/README.md",
+    "components/JournalCard/README.md",
+    "components/KeepsakePoster/README.md",
+    "components/MainframeAd/README.md",
+    "components/MatchbookTruck/README.md",
+    "components/PhotoMockups/README.md",
+    "components/PortraitPair/README.md",
+    "components/SocialFrames/README.md",
+    "components/TypeTile/README.md",
+    "components/Wheatpaste/README.md",
+    "components/bundle.css",
+    "material-campaigns.md",
+    "story-as-marketing.md",
+    "tokens.css"
+  ],
+  "libraries": [],
+  "components": [
+    {
+      "name": "Chip3D",
+      "group": "Social",
+      "summary": "The BD-1958 chip as a 3D object, built from CSS-transformed faces (no images, no scripts)."
+    },
+    {
+      "name": "CropSheet",
+      "group": "Material campaigns",
+      "summary": "The crop sheet for a material campaign."
+    },
+    {
+      "name": "HideCampaign",
+      "group": "Material campaigns",
+      "summary": "The cowhide campaign: four portrait compositions and a bookmatched banner, all cut from one hide with one typographic system."
+    },
+    {
+      "name": "JournalCard",
+      "group": "Editorial",
+      "summary": "A story card for the journal."
+    },
+    {
+      "name": "KeepsakePoster",
+      "group": "Posters",
+      "summary": "The keepsake poster: one old-school object with Texas roots under a serif headline."
+    },
+    {
+      "name": "MainframeAd",
+      "group": "Print",
+      "summary": "The full-page print ad for the 1958 story."
+    },
+    {
+      "name": "MatchbookTruck",
+      "group": "Outdoor",
+      "summary": "Direct-mail matchbook and a box truck."
+    },
+    {
+      "name": "PhotoMockups",
+      "group": "Material campaigns",
+      "summary": "Placeholder mockups using three Dallas photographs (Reunion Tower views)."
+    },
+    {
+      "name": "PortraitPair",
+      "group": "Tiles",
+      "summary": "A photo beside a type tile."
+    },
+    {
+      "name": "SocialFrames",
+      "group": "Social",
+      "summary": "Feed posts (1:1) and a story (9:16) built from tiles and objects."
+    },
+    {
+      "name": "TypeTile",
+      "group": "Tiles",
+      "summary": "A solid tile with one stacked headline."
+    },
+    {
+      "name": "Wheatpaste",
+      "group": "Outdoor",
+      "summary": "A five-panel wall: crop, stacked word, action line, Texas map, crop."
+    }
+  ],
+  "assetGroups": [
+    {
+      "name": "Materials",
+      "files": [
+        {
+          "path": "assets/Materials/cowhide-source.png",
+          "id": "5b668b4e6b2f6d0ea6cb0a71b06cf1a5"
+        }
+      ]
+    },
+    {
+      "name": "Photography",
+      "files": [
+        {
+          "path": "assets/Photography/dallas-night-rail.jpg",
+          "id": "0843f6138604a311f627dcced8761743"
+        },
+        {
+          "path": "assets/Photography/dallas-dusk-skyline.jpg",
+          "id": "6807019ffb5a19a842adfd49af63aa1e"
+        },
+        {
+          "path": "assets/Photography/dallas-night-spokes.jpg",
+          "id": "33a3047a8e8e836d4e6032be73baf31e"
+        }
+      ]
+    },
+    {
+      "name": "Other",
+      "files": [
+        {
+          "path": "assets/reunion-tower-grid-nite-2.jpg",
+          "id": "fe4c4e8431399b71f8ccba19e4cfe212"
+        }
+      ]
+    }
+  ],
+  "storage": {
+    "files": {
+      "assets/Materials/cowhide-source.png": {
+        "store": "blob",
+        "id": "5b668b4e6b2f6d0ea6cb0a71b06cf1a5",
+        "bytes": 663143,
+        "type": "image/png"
+      },
+      "assets/Photography/dallas-dusk-skyline.jpg": {
+        "store": "blob",
+        "id": "6807019ffb5a19a842adfd49af63aa1e",
+        "bytes": 547975,
+        "type": "image/jpeg"
+      },
+      "assets/Photography/dallas-night-rail.jpg": {
+        "store": "blob",
+        "id": "0843f6138604a311f627dcced8761743",
+        "bytes": 384671,
+        "type": "image/jpeg"
+      },
+      "assets/Photography/dallas-night-spokes.jpg": {
+        "store": "blob",
+        "id": "33a3047a8e8e836d4e6032be73baf31e",
+        "bytes": 311357,
+        "type": "image/jpeg"
+      },
+      "assets/reunion-tower-grid-nite-2.jpg": {
+        "store": "blob",
+        "id": "fe4c4e8431399b71f8ccba19e4cfe212",
+        "sha256": "198e92018beb0c1c9efe2ec8b2c979c84fc891db7117816ab135a4414d4353bf",
+        "bytes": 384671,
+        "type": "image/jpeg"
+      }
+    },
+    "blobBytesUsed": 2291817
+  }
+}

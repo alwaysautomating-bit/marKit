@@ -1,0 +1,113 @@
+/**
+ * Blue Dot Technology — applied AI from Dallas, Texas.
+ * Source package: brands/blue-dot-technology/ (imported design-system export).
+ *
+ * Each entry maps a registry asset to the file(s) in the package that cover it.
+ * Nothing is marked approved: decisions are recorded but not signed off,
+ * and photography is in progress and placeholder art/images, so foundations and
+ * systems sit "in_review" and placeholder-based templates sit "concept".
+ */
+import { createBrandRegistry, type BrandRef } from '../records';
+import type { ApprovalState, AssetRecord, UsageRights } from '../types';
+
+export const BLUE_DOT: BrandRef = { id: 'blue-dot-technology', name: 'Blue Dot Technology', prefix: 'BD' };
+
+const PKG = 'brands/blue-dot-technology';
+
+interface Coverage {
+  sources: string[];
+  state: ApprovalState;
+  rights?: UsageRights;
+  notes?: string;
+}
+
+/** Registry code → what in the package covers it. */
+export const BLUE_DOT_COVERAGE: Record<string, Coverage> = {
+  // 01 Brand foundations
+  'FND-001': { sources: ['marketing-strategy-brief-2027.md'], state: 'in_review', notes: 'Marketing Strategy Brief 2027 V1.0.' },
+  'FND-003': { sources: ['marketing-strategy-brief-2027.md'], state: 'in_review', notes: 'Strategic North Star (§17) and objectives (§02).' },
+  'FND-004': { sources: ['marketing-strategy-brief-2027.md'], state: 'in_review', notes: 'Brand principles (§14).' },
+  'FND-005': { sources: ['marketing-strategy-brief-2027.md', '../BRAND_ARCHITECTURE.md'], state: 'in_review', notes: 'Positioning statement (§05). Blue Dot = build AI capability; Local Hero = get the work done.' },
+  'FND-008': { sources: ['marketing-strategy-brief-2027.md'], state: 'in_review', notes: 'Primary SMB, strategic enterprise, educational audiences (§04).' },
+  'FND-009': { sources: ['campaign-platform.md'], state: 'in_review', notes: 'Dallas 1958 lineage; claims table with sources.' },
+  'FND-011': { sources: ['campaign-platform.md'], state: 'in_review', notes: 'Master line decided: The future of work has a Texas address. Action line PUT AI TO WORK. supports it.' },
+  'FND-012': { sources: ['README.md'], state: 'in_review', notes: 'Content fundamentals, Barstool Test. Voice by channel decided: founder voice leads the journal; polished industrial voice for company materials.' },
+  'FND-013': { sources: ['campaign-platform.md'], state: 'in_review', notes: 'Master: The future of work has a Texas address. · Brand line: Build the capability. · Action: PUT AI TO WORK. · Texas has range. · Less theater. More working technology.' },
+  'FND-002': { sources: ['README.md', 'campaign-platform.md', 'content/drafts/03-i-had-to-ai-enable-myself.md'], state: 'concept', notes: 'Dallas 1958 lineage (first working integrated circuit); founder origin draft 03. Lab-story photography in progress.' },
+  'FND-014': { sources: ['story-as-marketing.md'], state: 'in_review', notes: 'Story is the marketing.' },
+  'FND-015': { sources: ['campaign-platform.md', 'README.md', 'marketing-strategy-brief-2027.md'], state: 'in_review', notes: 'Claims we can/can’t make; no third-party marks; strategic sacrifice (§06).' },
+  // 02 Research & direction
+  'RES-009': { sources: ['material-campaigns.md', 'assets/Materials/cowhide-source.png'], state: 'concept' },
+  'RES-016': { sources: ['story-as-marketing.md', 'README.md'], state: 'in_review', notes: 'Four visual reference directions.' },
+  // 03 Identity
+  'IDN-005': { sources: ['README.md'], state: 'concept', notes: 'Interim typeset wordmark (Instrument Serif italic + cobalt dot) until a real mark exists.' },
+  // 04 Color
+  'CLR-001': { sources: ['tokens.json', 'tokens.css'], state: 'in_review', notes: 'cobalt, slate, paper' },
+  'CLR-003': { sources: ['tokens.json'], state: 'in_review', notes: 'sky, sage, stamp-red' },
+  'CLR-004': { sources: ['tokens.json'], state: 'in_review', notes: 'paper, paper-deep, slate-muted' },
+  'CLR-007': { sources: ['README.md', 'tokens.json'], state: 'in_review' },
+  'CLR-009': { sources: ['tokens.json', 'material-campaigns.md'], state: 'in_review', notes: 'Contrast ratios recorded per pairing.' },
+  'CLR-010': { sources: ['tokens.json', 'tokens.css'], state: 'in_review' },
+  // 05 Typography
+  'TYP-001': { sources: ['tokens.json'], state: 'in_review', notes: 'Changa (poster display)' },
+  'TYP-002': { sources: ['tokens.json'], state: 'in_review', notes: 'Instrument Serif' },
+  'TYP-003': { sources: ['tokens.json'], state: 'in_review', notes: 'Lora / Public Sans' },
+  'TYP-005': { sources: ['tokens.json'], state: 'in_review', notes: 'JetBrains Mono' },
+  'TYP-008': { sources: ['tokens.css'], state: 'in_review' },
+  'TYP-013': { sources: ['tokens.css'], state: 'in_review' },
+  // 06 Graphic language
+  'GFX-002': { sources: ['components/KeepsakePoster', 'components/Chip3D'], state: 'concept', notes: 'Original object illustrations (chip, calculator, luggable, tower, Texas map).' },
+  'GFX-008': { sources: ['components/bundle.css'], state: 'in_review', notes: 'Punch-card hole grid (.punch)' },
+  'GFX-009': { sources: ['components/bundle.css'], state: 'in_review', notes: '2% grain overlay (.grain)' },
+  'GFX-010': { sources: ['README.md'], state: 'concept' },
+  // 07 Photography
+  'PHO-003': { sources: ['assets/Photography'], state: 'concept', rights: 'pending_verification', notes: 'Placeholder Dallas views; provenance unrecorded.' },
+  'PHO-013': { sources: ['assets/Photography'], state: 'concept', rights: 'pending_verification' },
+  'PHO-018': { sources: ['material-campaigns.md'], state: 'in_review', notes: 'Crop log as x/y/w fractions.' },
+  // 08 Layout
+  'LAY-007': { sources: ['components/PortraitPair'], state: 'concept' },
+  'LAY-009': { sources: ['components/TypeTile'], state: 'concept' },
+  'LAY-013': { sources: ['tokens.css'], state: 'in_review' },
+  // 09 Digital design system
+  'DSN-001': { sources: ['tokens.json', 'tokens.css'], state: 'in_review' },
+  // 10 Website
+  'WEB-001': { sources: ['../BRAND_ARCHITECTURE.md'], state: 'concept', notes: 'What we do: AI STRATEGY WITH WORKING PARTS. (Option B selected). Common name Blue Dot Dallas; business name Blue Dot Technology.' },
+  // 11 Social
+  'SOC-005': { sources: ['components/TypeTile'], state: 'concept' },
+  'SOC-009': { sources: ['content/drafts/01-future-of-work-texas-address.md', 'content/drafts/02-five-standards-ai-enabled.md', 'content/drafts/04-why-operators-dont-trust-transformation.md'], state: 'concept', notes: 'LinkedIn cuts of articles 01, 02, 04.' },
+  'SOC-010': { sources: ['content/drafts/03-i-had-to-ai-enable-myself.md', 'content/drafts/journal-01-ai-needs-a-pr-campaign.md'], state: 'concept', notes: 'Founder voice: 03 and Journal 01.' },
+  'SOC-031': { sources: ['components/SocialFrames'], state: 'concept' },
+  'SOC-033': { sources: ['components/SocialFrames'], state: 'concept' },
+  // 12 Campaigns
+  'CMP-001': { sources: ['components/HideCampaign'], state: 'concept', rights: 'pending_verification', notes: 'Hide source needs print-res scan and licence.' },
+  'CMP-002': { sources: ['material-campaigns.md', 'components/CropSheet'], state: 'in_review' },
+  'CMP-004': { sources: ['components/KeepsakePoster'], state: 'concept' },
+  'CMP-011': { sources: ['components/Wheatpaste'], state: 'concept' },
+  'CMP-012': { sources: ['components/MainframeAd'], state: 'concept' },
+  'CMP-013': { sources: ['components/MatchbookTruck'], state: 'concept' },
+  // 14 Editorial
+  'EDT-007': { sources: ['components/JournalCard', 'content/drafts/journal-01-ai-needs-a-pr-campaign.md'], state: 'concept', notes: 'Journal Entry 01 drafted.' },
+  'EDT-003': { sources: ['content/drafts/01-future-of-work-texas-address.md', 'content/drafts/02-five-standards-ai-enabled.md', 'content/drafts/04-why-operators-dont-trust-transformation.md'], state: 'concept', notes: 'Company-voice articles 01, 02, 04 drafted; review in content/README.md.' },
+  // 12 Campaigns (strategy)
+  'CMP-008': { sources: ['marketing-strategy-brief-2027.md'], state: 'concept', notes: 'Launch campaign: The Future of Work Has a Texas Address (§13).' },
+  // 13 Sales
+  'SAL-002': { sources: ['marketing-strategy-brief-2027.md'], state: 'concept', notes: 'Offer architecture: Discover / Engineer / Implement / Enable / Sustain (§08); portfolio (§10).' },
+  // 15 Physical
+  'PHY-021': { sources: ['components/MatchbookTruck'], state: 'concept' },
+};
+
+/** Blue Dot records: everything covered by the package is active and populated. */
+export function createBlueDotRegistry(): AssetRecord[] {
+  const records = createBrandRegistry(BLUE_DOT, { launchOnly: true });
+  for (const r of records) {
+    const c = BLUE_DOT_COVERAGE[r.definitionCode];
+    if (!c) continue;
+    r.active = true;
+    r.version = '1.0';
+    r.approvalState = c.state;
+    r.usageRights = c.rights ?? r.usageRights;
+    r.sourceReferences = c.sources.map((s) => `${PKG}/${s}`);
+    r.notes = c.notes;
+  }
+  return records;
+}
