@@ -57,6 +57,7 @@ export const BLUE_DOT_COVERAGE: Record<string, Coverage> = {
   'TYP-013': { sources: ['tokens.css'], state: 'in_review' },
   // 06 Graphic language
   'GFX-002': { sources: ['components/KeepsakePoster', 'components/Chip3D'], state: 'concept', notes: 'Original object illustrations (chip, calculator, luggable, tower, Texas map).' },
+  'GFX-003': { sources: ['campaigns/toxic-tech/campaign-bible.md', 'campaigns/toxic-tech/README.md'], state: 'concept', notes: 'Toxic Tech campaign (planning): the Healed Millennial Mom and the Oil Barons. Character bible not in the repo yet.' },
   'GFX-008': { sources: ['components/bundle.css'], state: 'in_review', notes: 'Punch-card hole grid (.punch)' },
   'GFX-009': { sources: ['components/bundle.css'], state: 'in_review', notes: '2% grain overlay (.grain)' },
   'GFX-010': { sources: ['README.md'], state: 'concept' },
@@ -76,6 +77,7 @@ export const BLUE_DOT_COVERAGE: Record<string, Coverage> = {
   'SOC-005': { sources: ['components/TypeTile'], state: 'concept' },
   'SOC-009': { sources: ['content/drafts/01-future-of-work-texas-address.md', 'content/drafts/02-five-standards-ai-enabled.md', 'content/drafts/04-why-operators-dont-trust-transformation.md'], state: 'concept', notes: 'LinkedIn cuts of articles 01, 02, 04.' },
   'SOC-010': { sources: ['content/drafts/03-i-had-to-ai-enable-myself.md', 'content/drafts/journal-01-ai-needs-a-pr-campaign.md'], state: 'concept', notes: 'Founder voice: 03 and Journal 01.' },
+  'SOC-035': { sources: ['campaigns/toxic-tech/carousel-posts-overview.png', 'campaigns/toxic-tech/README.md'], state: 'concept', notes: 'Four Toxic Tech carousels (19 slides). Source files not in the repo.' },
   'SOC-031': { sources: ['components/SocialFrames'], state: 'concept' },
   'SOC-033': { sources: ['components/SocialFrames'], state: 'concept' },
   // 12 Campaigns

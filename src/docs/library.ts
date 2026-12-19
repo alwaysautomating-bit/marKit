@@ -21,8 +21,8 @@ const lazyCss = import.meta.glob(['/brands/**/tokens.css', '/brands/**/component
 
 const strip = (key: string) => key.replace(/^\//, '');
 
-export type DocGroup = 'Strategy & brand' | 'Content drafts' | 'Components' | 'Assets' | 'Reference';
-export const DOC_GROUPS: DocGroup[] = ['Strategy & brand', 'Content drafts', 'Components', 'Assets', 'Reference'];
+export type DocGroup = 'Strategy & brand' | 'Campaigns' | 'Content drafts' | 'Components' | 'Assets' | 'Reference';
+export const DOC_GROUPS: DocGroup[] = ['Strategy & brand', 'Campaigns', 'Content drafts', 'Components', 'Assets', 'Reference'];
 
 export interface Doc {
   path: string;
@@ -51,6 +51,7 @@ function titleOf(path: string, body: string): string {
 
 function groupOf(path: string): DocGroup {
   if (path.includes('/api/')) return 'Reference';
+  if (path.includes('/campaigns/')) return 'Campaigns';
   if (path.includes('/content/drafts/')) return 'Content drafts';
   if (path.includes('/components/')) return 'Components';
   if (path.includes('/assets/')) return 'Assets';
@@ -88,7 +89,11 @@ export const DOCS: Doc[] = Object.entries(rawDocs)
       previewPath: path.includes('/components/') && lazyPreviews[previewKey] ? strip(previewKey) : undefined,
     };
   })
-  .sort((a, b) => rank(a.path) - rank(b.path) || a.path.localeCompare(b.path));
+  .sort((a, b) => {
+    const dir = (p: string) => p.slice(0, p.lastIndexOf('/'));
+    const readmeFirst = dir(a.path) === dir(b.path) ? Number(!a.path.endsWith('/README.md')) - Number(!b.path.endsWith('/README.md')) : 0;
+    return rank(a.path) - rank(b.path) || readmeFirst || a.path.localeCompare(b.path);
+  });
 
 export const DOCS_BY_PATH = new Map(DOCS.map((d) => [d.path, d]));
 

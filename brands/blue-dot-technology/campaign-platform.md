@@ -37,6 +37,7 @@ The messaging stack, the claims we can stand behind, and the decisions still ope
 
 ## In progress
 
+- **Break Up With Your Toxic Tech.** 2027 campaign in planning, launching end of 2026 (December): the Healed Millennial Mom, the Oil Barons, the healing-era progression and the technical arguments underneath. See `campaigns/toxic-tech/`.
 - **Photography.** Lab-story pictures for the 1958 scene are being worked on. They must be licensed archive photos or original illustration; TI imagery cannot be borrowed.
 
 ## Decisions open

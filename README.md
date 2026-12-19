@@ -45,6 +45,7 @@ Data stays in the browser (`localStorage`, key `markitable-org-v1`). Use Export/
 
 ## Brands
 
+- `brands/blue-dot-technology/campaigns/toxic-tech/`: Break Up With Your Toxic Tech, the 2027 campaign (planning, launching December 2026). Campaign bible, index, and the LinkedIn carousel overview.
 - `brands/BRAND_ARCHITECTURE.md` — Blue Dot Dallas / Local Hero split, shared infrastructure, headline candidates and open decisions.
 - `brands/blue-dot-technology/marketing-strategy-brief-2027.md` — Marketing Strategy Brief, 2027 V1.0.
 - `brands/blue-dot-technology/` — Blue Dot Technology design-system package (tokens, component previews, campaign docs, assets). Mapped into the registry by `src/registry/brands/blueDot.ts`.

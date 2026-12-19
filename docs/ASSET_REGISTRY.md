@@ -554,7 +554,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 
 ### Blue Dot Technology
 
-72 active assets · 55 started · 0 approved
+74 active assets · 57 started · 0 approved
 
 | Record | Asset | State | Rights | Source | Notes |
 |---|---|---|---|---|---|
@@ -587,6 +587,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-FND-014 | Creative manifesto | 🔵 In review | not applicable | `brands/blue-dot-technology/story-as-marketing.md` | Story is the marketing. |
 | BD-FND-015 | Brand boundaries | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md`<br>`brands/blue-dot-technology/README.md`<br>`brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Claims we can/can’t make; no third-party marks; strategic sacrifice (§06). |
 | BD-GFX-002 | Brand illustrations | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/KeepsakePoster`<br>`brands/blue-dot-technology/components/Chip3D` | Original object illustrations (chip, calculator, luggable, tower, Texas map). |
+| BD-GFX-003 | Mascots | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/toxic-tech/campaign-bible.md`<br>`brands/blue-dot-technology/campaigns/toxic-tech/README.md` | Toxic Tech campaign (planning): the Healed Millennial Mom and the Oil Barons. Character bible not in the repo yet. |
 | BD-GFX-008 | Repeating patterns | 🔵 In review | not applicable | `brands/blue-dot-technology/components/bundle.css` | Punch-card hole grid (.punch) |
 | BD-GFX-009 | Textures | 🔵 In review | not applicable | `brands/blue-dot-technology/components/bundle.css` | 2% grain overlay (.grain) |
 | BD-GFX-010 | Stamps | 🟠 Concept | not applicable | `brands/blue-dot-technology/README.md` |  |
@@ -620,6 +621,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-SOC-010 | Founder observations | 🟠 Concept | not applicable | `brands/blue-dot-technology/content/drafts/03-i-had-to-ai-enable-myself.md`<br>`brands/blue-dot-technology/content/drafts/journal-01-ai-needs-a-pr-campaign.md` | Founder voice: 03 and Journal 01. |
 | BD-SOC-031 | Square posts · 1:1 | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/SocialFrames` |  |
 | BD-SOC-033 | Stories and vertical video · 9:16 | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/SocialFrames` |  |
+| BD-SOC-035 | LinkedIn document carousels | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/toxic-tech/carousel-posts-overview.png`<br>`brands/blue-dot-technology/campaigns/toxic-tech/README.md` | Four Toxic Tech carousels (19 slides). Source files not in the repo. |
 | BD-TYP-001 | Primary display typeface | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json` | Changa (poster display) |
 | BD-TYP-002 | Secondary display typeface | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json` | Instrument Serif |
 | BD-TYP-003 | Body typeface | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json` | Lora / Public Sans |

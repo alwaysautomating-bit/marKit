@@ -77,7 +77,10 @@ export const SEEDS: Record<SeedKey, SeedMeta> = {
       'Names: Blue Dot Dallas is the common name (web, socials, content). Blue Dot Technology is the business name (contracts, invoices).',
       'Voice by channel: founder voice leads the journal; polished industrial voice leads website, print and enterprise.',
     ],
-    inProgress: ['Lab-story photography for the 1958 scene (licensed archive or original illustration only).'],
+    inProgress: [
+      'Lab-story photography for the 1958 scene (licensed archive or original illustration only).',
+      'Break Up With Your Toxic Tech: 2027 campaign in planning, launching end of 2026 (December). The Healed Millennial Mom as the recurring character.',
+    ],
     openItems: ['Confirm that SMB revenue runs through Local Hero.'],
     sourceRoot: 'brands/blue-dot-technology',
     build: createBlueDotRegistry,
