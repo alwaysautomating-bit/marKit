@@ -10,7 +10,7 @@ const rawImages = import.meta.glob('/brands/**/*.{png,jpg,jpeg,svg,webp,gif}', {
   import: 'default',
   eager: true,
 }) as Record<string, string>;
-const lazyPreviews = import.meta.glob('/brands/**/preview.html', { query: '?raw', import: 'default' }) as Record<
+const lazyPreviews = import.meta.glob('/brands/**/*.html', { query: '?raw', import: 'default' }) as Record<
   string,
   () => Promise<string>
 >;
@@ -86,7 +86,11 @@ export const DOCS: Doc[] = Object.entries(rawDocs)
       title: titleOf(path, body),
       group: groupOf(path),
       body,
-      previewPath: path.includes('/components/') && lazyPreviews[previewKey] ? strip(previewKey) : undefined,
+      // A component README shows its preview.html; any other doc shows a
+      // same-named .html artifact beside it (e.g. story/x.md + story/x.html).
+      previewPath: path.includes('/components/')
+        ? lazyPreviews[previewKey] ? strip(previewKey) : undefined
+        : lazyPreviews[key.replace(/\.md$/, '.html')] ? strip(key.replace(/\.md$/, '.html')) : undefined,
     };
   })
   .sort((a, b) => {
@@ -132,14 +136,17 @@ const BLOB_FILES: Record<string, string> = {
 
 export interface Preview {
   html: string;
-  width: number;
-  height: number;
+  /** Fixed canvas size for component previews; absent for full pages. */
+  width?: number;
+  height?: number;
 }
 
 /** Build a self-contained preview document: package tokens + bundle + preview. */
 export async function loadPreview(previewPath: string): Promise<Preview | null> {
   const load = lazyPreviews['/' + previewPath];
   if (!load) return null;
+  // Standalone artifacts are complete pages: show them as they are.
+  if (!previewPath.includes('/components/')) return { html: await load() };
   const pkg = '/' + previewPath.split('/components/')[0];
   const [html, tokens, bundle] = await Promise.all([
     load(),

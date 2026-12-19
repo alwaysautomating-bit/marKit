@@ -155,24 +155,31 @@ function PreviewFrame({ path, title }: { path: string; title: string }) {
     return () => ro.disconnect();
   }, []);
 
-  const scale = preview && width ? Math.min(1, width / preview.width) : 1;
+  const isPage = !!preview && !preview.width;
+  const scale = preview?.width && width ? Math.min(1, width / preview.width) : 1;
 
   return (
     <figure className="mt-8">
-      <div ref={boxRef} className="w-full overflow-hidden border border-ink/10 bg-white" style={{ height: preview ? preview.height * scale : 240 }}>
+      <div ref={boxRef} className="w-full overflow-hidden border border-ink/10 bg-white" style={{ height: preview ? (isPage ? 'min(80vh, 900px)' : (preview.height ?? 640) * scale) : 240 }}>
         {preview ? (
           <iframe
             title={`${title} preview`}
             srcDoc={preview.html}
             sandbox=""
             loading="lazy"
-            style={{ width: preview.width, height: preview.height, transform: `scale(${scale})`, transformOrigin: '0 0', border: 0 }}
+            style={
+              isPage
+                ? { width: '100%', height: '100%', border: 0 }
+                : { width: preview.width, height: preview.height, transform: `scale(${scale})`, transformOrigin: '0 0', border: 0 }
+            }
           />
         ) : (
           <div className="flex h-full items-center justify-center text-xs text-ink/40">{failed ? 'Preview unavailable.' : 'Loading preview…'}</div>
         )}
       </div>
-      <figcaption className="mt-2 text-[10px] font-bold uppercase tracking-widest text-ink/40">Preview from the design package</figcaption>
+      <figcaption className="mt-2 text-[10px] font-bold uppercase tracking-widest text-ink/40">
+        {isPage ? 'Original artifact · scroll inside the frame' : 'Preview from the design package'}
+      </figcaption>
     </figure>
   );
 }
