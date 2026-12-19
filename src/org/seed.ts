@@ -11,13 +11,37 @@ import {
 } from '../registry';
 import { BLUE_DOT, createBlueDotRegistry } from '../registry/brands/blueDot';
 import { LOCAL_HERO, createLocalHeroRegistry } from '../registry/brands/localHero';
+import { RANGE_MATERIAL, createRangeMaterialRegistry } from '../registry/brands/rangeMaterial';
 import type { BrandLine, OrgProject, RecordOverride, SeedKey, StarterSet } from './types';
 
 export const ORG_ID = 'blue-dot-technology';
 export const ORG_NAME = 'Blue Dot Technology';
 
+export interface EditorialPillar {
+  name: string;
+  purpose: string;
+}
+
+export interface JourneyStage {
+  name: string;
+  thought: string;
+  how: string;
+}
+
+export interface EditorialMeta {
+  northStar: string;
+  closingLine: string;
+  pillars: EditorialPillar[];
+  journey: JourneyStage[];
+}
+
 export interface SeedMeta {
   key: SeedKey;
+  kind: 'brand' | 'publication';
+  /** Repo docs shown in the Docs tab: whole folders and single files. */
+  docRoots: string[];
+  docFiles: string[];
+  editorial?: EditorialMeta;
   projectId: string;
   name: string;
   brand: BrandRef;
@@ -33,6 +57,9 @@ export interface SeedMeta {
 export const SEEDS: Record<SeedKey, SeedMeta> = {
   'blue-dot': {
     key: 'blue-dot',
+    kind: 'brand',
+    docRoots: ['brands/blue-dot-technology/'],
+    docFiles: ['brands/BRAND_ARCHITECTURE.md'],
     projectId: 'blue-dot-dallas',
     name: 'Blue Dot Dallas',
     brand: BLUE_DOT,
@@ -57,6 +84,9 @@ export const SEEDS: Record<SeedKey, SeedMeta> = {
   },
   'local-hero': {
     key: 'local-hero',
+    kind: 'brand',
+    docRoots: [],
+    docFiles: ['brands/BRAND_ARCHITECTURE.md', 'brands/blue-dot-technology/marketing-strategy-brief-2027.md'],
     projectId: 'local-hero',
     name: 'Local Hero',
     brand: LOCAL_HERO,
@@ -73,7 +103,53 @@ export const SEEDS: Record<SeedKey, SeedMeta> = {
     sourceRoot: 'brands',
     build: createLocalHeroRegistry,
   },
+  'range-material': {
+    key: 'range-material',
+    kind: 'publication',
+    docRoots: ['brands/range-and-material/'],
+    docFiles: ['brands/blue-dot-technology/material-campaigns.md', 'brands/BRAND_ARCHITECTURE.md'],
+    projectId: 'range-and-material',
+    name: 'Range & Material',
+    brand: RANGE_MATERIAL,
+    positioning:
+      'A publication exploring the intersection of technology, work, design, ingenuity and Texas. Creates demand through curiosity, credibility and possibility.',
+    lines: [
+      { label: 'North star', text: 'Make people curious about what’s possible, confident in our ability to build it, and interested in putting it to work in their own business.' },
+      { label: 'Closing line', text: 'PUT AI TO WORK.' },
+    ],
+    decisions: [
+      'Name: Range & Material.',
+      'Every story has a job: an intended effect on the reader, even without a sales pitch.',
+      'No piece is drafted without the five-field brief: audience, current belief, desired belief, desired action, commercial connection.',
+    ],
+    inProgress: ['Moodboard palette: charcoal, cream, caramel, sage, sky, navy; one thin red rule per piece. Hex values unverified.'],
+    openItems: ['Decide whether Range & Material primarily serves Blue Dot, Local Hero, or both.'],
+    sourceRoot: 'brands/range-and-material',
+    build: createRangeMaterialRegistry,
+    editorial: {
+      northStar: 'Make people curious about what’s possible, confident in our ability to build it, and interested in putting it to work in their own business.',
+      closingLine: 'PUT AI TO WORK.',
+      pillars: [
+        { name: 'Free Thinkers, Outlaws & Weirdos', purpose: 'Build brand affinity and attract unconventional business leaders.' },
+        { name: 'Texas innovation and history', purpose: 'Establish regional identity and authority.' },
+        { name: 'Experiments and builds', purpose: 'Demonstrate technical capability.' },
+        { name: 'Business and operational failures', purpose: 'Create problem awareness and demand for better systems.' },
+        { name: 'Practical AI applications', purpose: 'Help readers identify their own opportunities.' },
+        { name: 'Case studies', purpose: 'Establish proof and reduce purchasing uncertainty.' },
+        { name: 'Educational pieces', purpose: 'Generate demand for workshops and AI enablement.' },
+      ],
+      journey: [
+        { name: 'Attention', thought: 'That’s interesting.', how: 'Distinctive visuals, clever copy, unexpected subjects.' },
+        { name: 'Affinity', thought: 'I like how these people think.', how: 'Editorial voice, shared values, intellectual curiosity.' },
+        { name: 'Possibility', thought: 'What could I do with this?', how: 'Experiments, demonstrations, practical applications.' },
+        { name: 'Confidence', thought: 'They could actually pull this off.', how: 'Working products, case studies, operational expertise.' },
+        { name: 'Conversion', thought: 'I want to work with them.', how: 'Book a workshop, discuss a build, explore a product or engage Blue Dot.' },
+      ],
+    },
+  },
 };
+
+export const SEED_ORDER: SeedKey[] = ['blue-dot', 'local-hero', 'range-material'];
 
 export function brandRefFor(project: Pick<OrgProject, 'id' | 'name' | 'prefix'>): BrandRef {
   return { id: project.id, name: project.name, prefix: project.prefix };

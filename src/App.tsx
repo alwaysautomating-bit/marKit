@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { Suspense, lazy, useCallback, useEffect, useState } from 'react';
 import { exportState, loadState, newProject, parseImport, saveState } from './org/store';
 import { href, navigate, useHashRoute } from './org/router';
 import { withOverride, type OverridePatch } from './org/seed';
@@ -6,6 +6,8 @@ import type { OrgProject, OrgState, StarterSet } from './org/types';
 import { OrgHome } from './screens/OrgHome';
 import { ProjectShell } from './screens/ProjectShell';
 import { cn } from './lib/utils';
+import { DOCS } from './docs/library';
+const DocsView = lazy(() => import('./screens/DocsView').then((m) => ({ default: m.DocsView })));
 
 // Error Boundary Component
 class ErrorBoundary extends React.Component<{ children: React.ReactNode }, { hasError: boolean, error: any }> {
@@ -144,12 +146,27 @@ export default function App() {
               onImport={importFile}
             />
           )}
+          {route.name === 'doc' && (
+            <div>
+              <div className="mx-auto max-w-[1400px] px-4 pt-8 sm:px-8 md:px-16">
+                <nav aria-label="Breadcrumb" className="text-[10px] font-bold uppercase tracking-[0.3em] text-ink/40">
+                  <a href={href({ name: 'org' })} className="hover:text-accent">{state.org.name}</a>
+                  <span className="mx-2">/</span>
+                  <span className="text-ink">Library</span>
+                </nav>
+              </div>
+              <Suspense fallback={null}>
+                <DocsView docs={DOCS} currentPath={route.path} linkFor={(path) => href({ name: 'doc', path })} />
+              </Suspense>
+            </div>
+          )}
           {route.name === 'project' && project && (
             <ProjectShell
               orgName={state.org.name}
               project={project}
               tab={route.tab}
               assetCode={route.assetCode}
+              sub={route.sub}
               onUpdate={updateProject}
               onOverride={overrideRecord}
               onResetOverrides={resetOverrides}

@@ -3,7 +3,7 @@
  * `markitable-projects` key, export and import.
  */
 import type { Project as LegacyProject } from '../types';
-import { ORG_ID, ORG_NAME, SEEDS } from './seed';
+import { ORG_ID, ORG_NAME, SEED_ORDER, SEEDS } from './seed';
 import type { OrgProject, OrgState, SeedKey, StarterSet, Workspace } from './types';
 
 export const STORAGE_KEY = 'markitable-org-v1';
@@ -87,7 +87,7 @@ function readLegacy(storage: Storage): LegacyProject[] {
 
 /** Build the first org state: seeded brands plus any old workspaces. */
 export function migrate(legacy: LegacyProject[], now = Date.now()): OrgState {
-  const projects: OrgProject[] = [seededProject('blue-dot', now), seededProject('local-hero', now)];
+  const projects: OrgProject[] = SEED_ORDER.map((key) => seededProject(key, now));
   for (const old of legacy) {
     if (!old || typeof old.name !== 'string') continue;
     const taken = new Set(projects.map((p) => p.id));
@@ -114,6 +114,7 @@ export function migrate(legacy: LegacyProject[], now = Date.now()): OrgState {
     version: 1,
     org: { id: ORG_ID, name: ORG_NAME, projectIds: projects.map((p) => p.id), createdAt: now },
     projects,
+    seedsAdded: [...SEED_ORDER],
   };
 }
 
@@ -143,7 +144,7 @@ export function loadState(storage: Storage = window.localStorage): OrgState {
     const raw = storage.getItem(STORAGE_KEY);
     if (raw) {
       const parsed = JSON.parse(raw);
-      if (isOrgState(parsed)) return parsed;
+      if (isOrgState(parsed)) return addNewSeeds(parsed);
       console.error('Stored org data is not in the expected format; starting from migration.');
     }
   } catch (error) {
@@ -152,6 +153,25 @@ export function loadState(storage: Storage = window.localStorage): OrgState {
   const state = migrate(readLegacy(storage));
   saveState(state, storage);
   return state;
+}
+
+/**
+ * Add seed projects introduced in the repo since this browser's data was
+ * created. Seeds added before (even if later deleted) are not re-added.
+ */
+export function addNewSeeds(state: OrgState, now = Date.now()): OrgState {
+  // Data saved before seedsAdded existed had the first two seeds.
+  const added = new Set<SeedKey>(state.seedsAdded ?? ['blue-dot', 'local-hero']);
+  const missing = SEED_ORDER.filter((key) => !added.has(key));
+  if (!missing.length && state.seedsAdded) return state;
+  const taken = new Set(state.projects.map((p) => p.id));
+  const fresh = missing.map((key) => seededProject(key, now)).filter((p) => !taken.has(p.id));
+  return {
+    ...state,
+    org: { ...state.org, projectIds: [...state.org.projectIds, ...fresh.map((p) => p.id)] },
+    projects: [...state.projects, ...fresh],
+    seedsAdded: [...added, ...missing],
+  };
 }
 
 export function saveState(state: OrgState, storage: Storage = window.localStorage): void {
@@ -183,6 +203,6 @@ export function parseImport(text: string): OrgState {
     throw new Error('That file is not valid JSON.');
   }
   if (!isOrgState(parsed)) throw new Error('That file is not a markitABLE org export.');
-  const { version, org, projects } = parsed;
-  return { version, org: { ...org, projectIds: projects.map((p) => p.id) }, projects };
+  const { version, org, projects, seedsAdded } = parsed;
+  return addNewSeeds({ version, org: { ...org, projectIds: projects.map((p) => p.id) }, projects, seedsAdded });
 }

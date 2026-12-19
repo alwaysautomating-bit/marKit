@@ -1,6 +1,6 @@
 # Plan: Org → Projects → Registry screens
 
-Status: phase 1 built December 2026 (org home, project overview, registry, workspace tab, migration, export/import).
+Status: phases 1 and 2 built December 2026. Phase 1: org home, project overview, registry, workspace tab, migration, export/import. Phase 2: docs viewer and library, dependency map, Range & Material with the editorial brief.
 
 ## Decisions
 

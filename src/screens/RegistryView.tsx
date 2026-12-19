@@ -23,12 +23,14 @@ interface Props {
   records: AssetRecord[];
   assetCode?: string;
   onOverride: (projectId: string, code: string, patch: OverridePatch) => void;
+  /** Docs viewable in this project's Docs tab. */
+  docPaths: string[];
 }
 
 const selectClass =
   'w-full border-b border-ink/20 bg-transparent py-2 text-sm focus:border-accent focus:outline-none';
 
-export function RegistryView({ project, records, assetCode, onOverride }: Props) {
+export function RegistryView({ project, records, assetCode, onOverride, docPaths }: Props) {
   const [query, setQuery] = useState('');
   const [category, setCategory] = useState<CategoryCode | ''>('');
   const [layer, setLayer] = useState<RegistryLayer | ''>('');
@@ -202,6 +204,7 @@ export function RegistryView({ project, records, assetCode, onOverride }: Props)
             project={project}
             record={selected}
             records={records}
+            docPaths={docPaths}
             onClose={closeDetail}
             onOverride={(patch) => onOverride(project.id, selected.definitionCode, patch)}
           />

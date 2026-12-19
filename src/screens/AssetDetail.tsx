@@ -10,6 +10,7 @@ import {
   type AssetRecord,
 } from '../registry';
 import { href } from '../org/router';
+import { DOCS_BY_PATH, IMAGES, resolvePath } from '../docs/library';
 import { baseRecords, type OverridePatch } from '../org/seed';
 import type { OrgProject } from '../org/types';
 import { Kicker, STATE_FILL, STATE_LABELS, StateChip } from './shared';
@@ -27,11 +28,12 @@ interface Props {
   project: OrgProject;
   record: AssetRecord;
   records: AssetRecord[];
+  docPaths: string[];
   onClose: () => void;
   onOverride: (patch: OverridePatch) => void;
 }
 
-export function AssetDetail({ project, record, records, onClose, onOverride }: Props) {
+export function AssetDetail({ project, record, records, docPaths, onClose, onOverride }: Props) {
   const def = DEFINITIONS_BY_CODE.get(record.definitionCode);
   const category = CATEGORIES_BY_CODE.get(record.category);
   const seed = baseRecords(project).find((r) => r.definitionCode === record.definitionCode);
@@ -147,10 +149,31 @@ export function AssetDetail({ project, record, records, onClose, onOverride }: P
       {record.sourceReferences.length > 0 && (
         <section className="mt-6 border-t border-ink/10 pt-6">
           <Kicker>Source files</Kicker>
-          <ul className="mt-3 space-y-1">
-            {record.sourceReferences.map((s) => (
-              <li key={s} className="break-all font-mono text-[11px] text-ink/70">{s}</li>
-            ))}
+          <ul className="mt-3 space-y-2">
+            {record.sourceReferences.map((s) => {
+              const path = resolvePath('x', s); // normalise "a/../b"
+              const docHref = DOCS_BY_PATH.has(path)
+                ? docPaths.includes(path)
+                  ? href({ name: 'project', projectId: project.id, tab: 'docs', sub: path })
+                  : href({ name: 'doc', path })
+                : undefined;
+              const image = IMAGES.get(path);
+              const label = DOCS_BY_PATH.get(path)?.title;
+              return (
+                <li key={s} className="break-all text-[11px]">
+                  {docHref ? (
+                    <a href={docHref} className="group block hover:text-accent">
+                      <span className="block font-serif text-sm font-bold text-ink group-hover:text-accent">{label}</span>
+                      <span className="font-mono text-ink/50">{path}</span>
+                    </a>
+                  ) : image ? (
+                    <a href={image} target="_blank" rel="noreferrer" className="font-mono text-ink/70 underline decoration-ink/20 hover:text-accent">{path}</a>
+                  ) : (
+                    <span className="font-mono text-ink/70">{path}</span>
+                  )}
+                </li>
+              );
+            })}
           </ul>
         </section>
       )}

@@ -1,9 +1,18 @@
 import React, { useMemo, useRef, useState } from 'react';
-import { ArrowRight, Download, Plus, Trash2, Upload } from 'lucide-react';
+import { ArrowRight, Download, FileText, Plus, Trash2, Upload } from 'lucide-react';
+import { DOCS, DOCS_BY_PATH } from '../docs/library';
 import { projectRecords, SEEDS } from '../org/seed';
 import { href } from '../org/router';
 import type { OrgProject, OrgState, StarterSet } from '../org/types';
 import { countStates, Kicker, StateBar, StateLegend, startedCount } from './shared';
+
+/** Docs that span the whole org. */
+const SHARED_DOCS = [
+  'brands/BRAND_ARCHITECTURE.md',
+  'brands/blue-dot-technology/marketing-strategy-brief-2027.md',
+  'brands/blue-dot-technology/campaign-platform.md',
+  'brands/range-and-material/editorial-strategy.md',
+];
 
 const STARTER_LABELS: Record<StarterSet, string> = {
   launch: 'Launch-critical set',
@@ -121,6 +130,26 @@ export function OrgHome({ state, onCreate, onDelete, onExport, onImport }: Props
             </button>
           </form>
         </div>
+      </section>
+
+      <section className="mt-12" aria-label="Library">
+        <div className="flex flex-wrap items-end justify-between gap-4 pb-4">
+          <h2 className="font-serif text-2xl font-black uppercase tracking-tight md:text-3xl">Library</h2>
+          <a href={href({ name: 'doc', path: DOCS[0]?.path ?? '' })} className="text-[10px] font-bold uppercase tracking-widest text-ink/50 hover:text-accent">
+            All {DOCS.length} docs →
+          </a>
+        </div>
+        <ul className="grid border-l border-t border-ink/10 sm:grid-cols-2 lg:grid-cols-4">
+          {SHARED_DOCS.map((path) => DOCS_BY_PATH.get(path)).filter(Boolean).map((doc) => (
+            <li key={doc!.path} className="border-b border-r border-ink/10">
+              <a href={href({ name: 'doc', path: doc!.path })} className="flex h-full flex-col gap-2 p-5 hover:bg-white">
+                <FileText className="h-4 w-4 text-ink/30" />
+                <span className="font-serif text-lg font-bold leading-tight">{doc!.title}</span>
+                <span className="break-all font-mono text-[10px] text-ink/40">{doc!.path}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="mt-12 flex flex-col gap-4 border-t border-ink/10 pt-8 sm:flex-row sm:items-center sm:justify-between" aria-label="Backup">

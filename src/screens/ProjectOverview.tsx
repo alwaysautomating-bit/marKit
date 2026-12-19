@@ -3,6 +3,7 @@ import { ArrowRight } from 'lucide-react';
 import { CATEGORIES_BY_CODE, type AssetRecord, type RegistryLayer } from '../registry';
 import { href } from '../org/router';
 import { SEEDS } from '../org/seed';
+import { docsFor } from '../docs/library';
 import type { OrgProject } from '../org/types';
 import { countStates, Kicker, StateBar, StateLegend, startedCount } from './shared';
 
@@ -128,6 +129,24 @@ export function ProjectOverview({ project, records, onUpdate, onResetOverrides }
             );
           })}
         </section>
+
+        {seed && (
+          <section>
+            <Kicker>Key docs</Kicker>
+            <ul className="mt-3 divide-y divide-ink/10 border-y border-ink/10">
+              {docsFor(seed.docRoots, seed.docFiles)
+                .filter((d) => d.group === 'Strategy & brand')
+                .slice(0, 5)
+                .map((d) => (
+                  <li key={d.path}>
+                    <a href={href({ name: 'project', projectId: project.id, tab: 'docs', sub: d.path })} className="block py-2 text-sm hover:text-accent">
+                      {d.title}
+                    </a>
+                  </li>
+                ))}
+            </ul>
+          </section>
+        )}
 
         <a
           href={href({ name: 'project', projectId: project.id, tab: 'registry' })}

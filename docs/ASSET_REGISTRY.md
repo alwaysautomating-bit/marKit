@@ -672,3 +672,31 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | LH-WEB-001 | Homepage | ⬜ Not started | not applicable |  |  |
 | LH-WEB-012 | Contact page | ⬜ Not started | not applicable |  |  |
 | LH-WEB-017 | Open Graph images | ⬜ Not started | not applicable |  |  |
+
+### Range & Material
+
+21 active assets · 7 started · 0 approved
+
+| Record | Asset | State | Rights | Source | Notes |
+|---|---|---|---|---|---|
+| RM-EDT-001 | Publication masthead | 🟠 Concept | not applicable |  | Name decided: Range & Material. Masthead not designed. |
+| RM-EDT-002 | Issue cover | ⬜ Not started | not applicable |  |  |
+| RM-EDT-003 | Article header | ⬜ Not started | not applicable |  |  |
+| RM-EDT-004 | Editorial illustrations | ⬜ Not started | not applicable |  |  |
+| RM-EDT-005 | Pull quote treatments | ⬜ Not started | not applicable |  |  |
+| RM-EDT-006 | Research report template | ⬜ Not started | not applicable |  |  |
+| RM-EDT-007 | Field notes template | ⬜ Not started | not applicable |  |  |
+| RM-EDT-008 | Interview format | ⬜ Not started | not applicable |  |  |
+| RM-EDT-009 | Photo essay template | ⬜ Not started | not applicable |  |  |
+| RM-EDT-010 | Newsletter template | ⬜ Not started | not applicable |  |  |
+| RM-EDT-011 | Podcast artwork | ⬜ Not started | not applicable |  |  |
+| RM-EDT-012 | Episode artwork | ⬜ Not started | not applicable |  |  |
+| RM-EDT-013 | Credits and attribution | ⬜ Not started | not applicable |  |  |
+| RM-EDT-014 | Source and citation treatments | ⬜ Not started | not applicable |  |  |
+| RM-EDT-015 | Author profile | ⬜ Not started | not applicable |  |  |
+| RM-FND-001 | Brand brief | 🔵 In review | not applicable | `brands/range-and-material/editorial-strategy.md` | Working editorial strategy. |
+| RM-FND-003 | Mission and vision | 🔵 In review | not applicable | `brands/range-and-material/editorial-strategy.md` | North star: curious about what’s possible, confident in our ability to build it, interested in putting it to work. |
+| RM-FND-008 | Audience profiles | 🟠 Concept | not applicable | `brands/range-and-material/editorial-strategy.md` | Unconventional business leaders; operators who want to see what’s possible. Open: Blue Dot, Local Hero, or both. |
+| RM-FND-011 | Messaging hierarchy | 🔵 In review | not applicable | `brands/range-and-material/editorial-strategy.md` | Reader journey: attention → affinity → possibility → confidence → conversion. Every story has a job. |
+| RM-FND-012 | Voice and tone guide | 🟠 Concept | not applicable | `brands/range-and-material/editorial-strategy.md` | Editorial voice: curious, opinionated, more room to write about whatever. |
+| RM-RES-009 | Material and texture board | 🟠 Concept | not applicable | `brands/blue-dot-technology/material-campaigns.md` | Moodboard: charcoal, cream, caramel, sage, sky, navy; one thin red rule per piece. Hex values unverified. |

@@ -1,16 +1,27 @@
-import React, { useCallback, useMemo } from 'react';
+import React, { Suspense, lazy, useCallback, useMemo } from 'react';
 import { cn } from '../lib/utils';
 import { href, type ProjectTab } from '../org/router';
-import { projectRecords, type OverridePatch } from '../org/seed';
+import { projectRecords, SEEDS, type OverridePatch } from '../org/seed';
 import type { OrgProject, Workspace } from '../org/types';
+import { docsFor } from '../docs/library';
+import { DependencyMap } from './DependencyMap';
+import { EditorialView } from './EditorialView';
 import type { Project as LegacyProject } from '../types';
 import { ProjectOverview } from './ProjectOverview';
 import { RegistryView } from './RegistryView';
-import { ProjectView } from './Workspace';
+const DocsView = lazy(() => import('./DocsView').then((m) => ({ default: m.DocsView })));
+const ProjectView = lazy(() => import('./Workspace').then((m) => ({ default: m.ProjectView })));
 
-const TABS: { tab: ProjectTab; label: string }[] = [
+function Loading() {
+  return <p className="mx-auto max-w-[1400px] px-4 py-16 text-[10px] font-bold uppercase tracking-widest text-ink/40 sm:px-8 md:px-16">Loading…</p>;
+}
+
+const ALL_TABS: { tab: ProjectTab; label: string }[] = [
   { tab: 'overview', label: 'Overview' },
+  { tab: 'editorial', label: 'Editorial' },
   { tab: 'registry', label: 'Registry' },
+  { tab: 'map', label: 'Map' },
+  { tab: 'docs', label: 'Docs' },
   { tab: 'workspace', label: 'Workspace' },
 ];
 
@@ -19,13 +30,19 @@ interface Props {
   project: OrgProject;
   tab: ProjectTab;
   assetCode?: string;
+  sub?: string;
   onUpdate: (projectId: string, updates: Partial<OrgProject>) => void;
   onOverride: (projectId: string, code: string, patch: OverridePatch) => void;
   onResetOverrides: (projectId: string) => void;
 }
 
-export function ProjectShell({ orgName, project, tab, assetCode, onUpdate, onOverride, onResetOverrides }: Props) {
+export function ProjectShell({ orgName, project, tab: requestedTab, assetCode, sub, onUpdate, onOverride, onResetOverrides }: Props) {
   const records = useMemo(() => projectRecords(project), [project]);
+  const seed = project.seed ? SEEDS[project.seed] : undefined;
+  const editorialMeta = seed?.editorial;
+  const docs = useMemo(() => (seed ? docsFor(seed.docRoots, seed.docFiles) : []), [seed]);
+  const tabs = ALL_TABS.filter((t) => t.tab !== 'editorial' || editorialMeta);
+  const tab = tabs.some((t) => t.tab === requestedTab) ? requestedTab : 'overview';
 
   // The workspace keeps the original Project shape so its behavior is unchanged.
   const legacyProject: LegacyProject = useMemo(
@@ -55,8 +72,8 @@ export function ProjectShell({ orgName, project, tab, assetCode, onUpdate, onOve
           <h1 className="mt-3 font-serif text-[clamp(2.25rem,7vw,5rem)] font-black uppercase leading-[0.9] tracking-tighter">
             {project.name}
           </h1>
-          <div role="tablist" className="mt-6 flex gap-6 overflow-x-auto md:gap-10">
-            {TABS.map((t) => (
+          <div role="tablist" className="-mx-4 mt-6 flex gap-6 overflow-x-auto px-4 sm:mx-0 sm:px-0 md:gap-10">
+            {tabs.map((t) => (
               <a
                 key={t.tab}
                 role="tab"
@@ -78,9 +95,24 @@ export function ProjectShell({ orgName, project, tab, assetCode, onUpdate, onOve
         <ProjectOverview project={project} records={records} onUpdate={onUpdate} onResetOverrides={onResetOverrides} />
       )}
       {tab === 'registry' && (
-        <RegistryView project={project} records={records} assetCode={assetCode} onOverride={onOverride} />
+        <RegistryView project={project} records={records} assetCode={assetCode} onOverride={onOverride} docPaths={docs.map((d) => d.path)} />
+      )}
+      {tab === 'map' && <DependencyMap project={project} records={records} selected={sub} />}
+      <Suspense fallback={<Loading />}>
+      {tab === 'docs' && (
+        <DocsView
+          docs={docs}
+          currentPath={sub}
+          linkFor={(path) => href({ name: 'project', projectId: project.id, tab: 'docs', sub: path })}
+          externalLinkFor={(path) => href({ name: 'doc', path })}
+          emptyMessage="No repo docs for this project yet. Docs come from the brand folders in the repo; the org page links the shared library."
+        />
+      )}
+      {tab === 'editorial' && editorialMeta && (
+        <EditorialView project={project} meta={editorialMeta} storyId={sub} onChange={(editorial) => onUpdate(project.id, { editorial })} />
       )}
       {tab === 'workspace' && <ProjectView project={legacyProject} updateProject={updateLegacy} />}
+      </Suspense>
     </div>
   );
 }

@@ -32,13 +32,16 @@ The master inventory of brand and marketing assets markitABLE is working toward 
 
 ## Org, projects and registry screens
 
-The app opens on the org (**Blue Dot Technology**). Each project (Blue Dot Dallas, Local Hero, or one you create) has three tabs:
+The app opens on the org (**Blue Dot Technology**): project cards, totals, and a **Library** of every Markdown doc under `brands/`. Each project (Blue Dot Dallas, Local Hero, Range & Material, or one you create) has these tabs:
 
-- **Overview**: positioning, lines, decisions, open items, registry progress by layer.
-- **Registry**: the project's own asset registry. Filter and search, then open an asset to change its approval state, activate it, set its version or add notes.
+- **Overview**: positioning, lines, decisions, open items, key docs, registry progress by layer.
+- **Editorial** (Range & Material): north star, reader journey, pillars, and story briefs. A story can't move past Idea until its five-field brief (audience, current belief, desired belief, desired action, commercial connection) is complete.
+- **Registry**: the project's own asset registry. Filter and search, then open an asset to change its approval state, activate it, set its version or add notes. Source files link to the Docs tab.
+- **Map**: the category dependency map. Pick a category to see what it relies on and what it affects.
+- **Docs**: the project's repo docs (strategy, content drafts, component READMEs with live previews from the design package), rendered from Markdown at build time.
 - **Workspace**: the original notes → Gemini kit generator.
 
-Data stays in the browser (`localStorage`, key `markitable-org-v1`). Use Export/Import on the org page to back it up. Registry records come from the seed in `src/registry/brands/` plus your browser edits, so repo updates still flow in. Workspaces saved under the old `markitable-projects` key are migrated into projects on first load. Code: `src/org/` (data) and `src/screens/` (UI). URLs are hash routes, e.g. `#/p/blue-dot-dallas/registry/IDN-005`.
+Data stays in the browser (`localStorage`, key `markitable-org-v1`). Use Export/Import on the org page to back it up. Registry records come from the seed in `src/registry/brands/` plus your browser edits, so repo updates still flow in. Workspaces saved under the old `markitable-projects` key are migrated into projects on first load. Code: `src/org/` (data), `src/docs/` (bundled docs) and `src/screens/` (UI). New repo seeds (like Range & Material) are added to existing browsers once; deleting one keeps it deleted. URLs are hash routes, e.g. `#/p/blue-dot-dallas/registry/IDN-005`.
 
 ## Brands
 

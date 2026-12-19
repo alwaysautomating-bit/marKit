@@ -21,6 +21,15 @@ export const STATE_FILL: Record<ApprovalState, string> = {
   deprecated: 'bg-ink/30',
 };
 
+/** The same scale for SVG fills. */
+export const STATE_SVG_FILL: Record<ApprovalState, string> = {
+  approved: 'fill-ink',
+  in_review: 'fill-accent',
+  concept: 'fill-accent/35',
+  not_started: 'fill-ink/10',
+  deprecated: 'fill-ink/30',
+};
+
 export type StateCounts = Record<ApprovalState, number>;
 
 export function countStates(records: AssetRecord[]): StateCounts {

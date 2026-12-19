@@ -2,7 +2,7 @@ import type { MarketType, MarketingKit, Note } from '../types';
 import type { ApprovalState } from '../registry';
 
 /** Which repo seed a project's registry comes from. */
-export type SeedKey = 'blue-dot' | 'local-hero';
+export type SeedKey = 'blue-dot' | 'local-hero' | 'range-material';
 
 /** Starter set for projects without a repo seed. */
 export type StarterSet = 'launch' | 'all' | 'empty';
@@ -47,6 +47,8 @@ export interface OrgProject {
   lines?: BrandLine[];
   registryOverrides: Record<string, RecordOverride>;
   workspace: Workspace;
+  /** Story briefs, for publication projects. */
+  editorial?: Story[];
   createdAt: number;
   updatedAt: number;
 }
@@ -62,4 +64,29 @@ export interface OrgState {
   version: 1;
   org: Org;
   projects: OrgProject[];
+  /** Repo seeds already added once; a deleted seed project isn't re-added. */
+  seedsAdded?: SeedKey[];
+}
+
+export type StoryStatus = 'idea' | 'briefed' | 'drafting' | 'published';
+
+/** The five fields required before an editorial piece is generated. */
+export interface StoryBrief {
+  audience: string;
+  currentBelief: string;
+  desiredBelief: string;
+  desiredAction: string;
+  commercialConnection: string;
+}
+
+export interface Story {
+  id: string;
+  title: string;
+  pillar: string;
+  stage: string;
+  brief: StoryBrief;
+  status: StoryStatus;
+  notes?: string;
+  createdAt: number;
+  updatedAt: number;
 }

@@ -8,6 +8,7 @@ import { ASSET_DEFINITIONS, CATEGORIES } from '../src/registry/catalog';
 import { appCapabilityProgress, brandApprovalProgress } from '../src/registry/records';
 import { createBlueDotRegistry } from '../src/registry/brands/blueDot';
 import { createLocalHeroRegistry } from '../src/registry/brands/localHero';
+import { createRangeMaterialRegistry } from '../src/registry/brands/rangeMaterial';
 import type { AppSupport, RegistryLayer } from '../src/registry/types';
 
 const SUPPORT_LABEL: Record<AppSupport, string> = {
@@ -131,6 +132,7 @@ out();
 for (const [brandName, records] of [
   ['Blue Dot Technology', createBlueDotRegistry()],
   ['Local Hero', createLocalHeroRegistry()],
+  ['Range & Material', createRangeMaterialRegistry()],
 ] as const) {
   const active = records.filter((r) => r.active);
   const started = active.filter((r) => r.approvalState !== 'not_started');
