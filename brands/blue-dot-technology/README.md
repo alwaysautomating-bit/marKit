@@ -13,6 +13,7 @@ Blue Dot Technology is applied AI from Dallas, Texas. The brand is vintage Texas
 
 - **Blue Dot Dallas** is the common name: what people call us, the web address, social handles, content and anything public-facing.
 - **Blue Dot Technology** is the business name: contracts, invoices, proposals, legal and formal documents.
+- The name is connected to the Pale Blue Dot: Earth from Voyager 1, "precious because it is fragile." See section eight of `story/cosmos-and-me.md` and the founder journey in `story/`.
 - The Dallas tech-hub story runs through the common name. Every page and post that says "Blue Dot Dallas" is also making the case for Dallas as a place where applied AI gets built.
 
 ## Voice by channel

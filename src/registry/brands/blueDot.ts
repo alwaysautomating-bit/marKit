@@ -33,7 +33,7 @@ export const BLUE_DOT_COVERAGE: Record<string, Coverage> = {
   'FND-011': { sources: ['campaign-platform.md'], state: 'in_review', notes: 'Master line decided: The future of work has a Texas address. Action line PUT AI TO WORK. supports it.' },
   'FND-012': { sources: ['README.md'], state: 'in_review', notes: 'Content fundamentals, Barstool Test. Voice by channel decided: founder voice leads the journal; polished industrial voice for company materials.' },
   'FND-013': { sources: ['campaign-platform.md'], state: 'in_review', notes: 'Master: The future of work has a Texas address. · Brand line: Build the capability. · Action: PUT AI TO WORK. · Texas has range. · Less theater. More working technology.' },
-  'FND-002': { sources: ['README.md', 'campaign-platform.md', 'content/drafts/03-i-had-to-ai-enable-myself.md'], state: 'concept', notes: 'Dallas 1958 lineage (first working integrated circuit); founder origin draft 03. Lab-story photography in progress.' },
+  'FND-002': { sources: ['README.md', 'campaign-platform.md', 'content/drafts/03-i-had-to-ai-enable-myself.md', 'story/README.md', 'story/cosmos-and-me.md'], state: 'concept', notes: 'Dallas 1958 lineage (first working integrated circuit); founder origin draft 03; founder journey (The Cosmos and Me, March 2026, where the Pale Blue Dot connects to the name). Lab-story photography in progress.' },
   'FND-014': { sources: ['story-as-marketing.md'], state: 'in_review', notes: 'Story is the marketing.' },
   'FND-015': { sources: ['campaign-platform.md', 'README.md', 'marketing-strategy-brief-2027.md'], state: 'in_review', notes: 'Claims we can/can’t make; no third-party marks; strategic sacrifice (§06).' },
   // 02 Research & direction

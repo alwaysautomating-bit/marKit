@@ -45,6 +45,7 @@ Data stays in the browser (`localStorage`, key `markitable-org-v1`). Use Export/
 
 ## Brands
 
+- `brands/blue-dot-technology/story/`: the founder journey (Laura Smiddy), starting with The Cosmos and Me (March 2026), the source of the Pale Blue Dot connection to the name.
 - `brands/blue-dot-technology/campaigns/toxic-tech/`: Break Up With Your Toxic Tech, the 2027 campaign (planning, launching December 2026). Campaign bible, index, and the LinkedIn carousel overview.
 - `brands/BRAND_ARCHITECTURE.md` — Blue Dot Dallas / Local Hero split, shared infrastructure, headline candidates and open decisions.
 - `brands/blue-dot-technology/marketing-strategy-brief-2027.md` — Marketing Strategy Brief, 2027 V1.0.
