@@ -18,7 +18,7 @@ But the pattern isn't inevitable…
 
 ## The First Bow
 
-I was recently listening to a podcast called How to Change the World hosted by Sam Webster Harris. This episode discussed the history of Stone Age weapons and how those innovations impacted us as a species. More specifically, the invention of the bow and arrow around 64,000 BCE. Harris described this moment as the turning point where humanity began
+I was recently listening to a podcast called How to Change the World hosted by Sam Webster Harris. This episode discussed the history of Stone Age weapons and how those innovations impacted us as a species. More specifically, the invention of the bow and arrow around 64,000 years ago. Harris described this moment as the turning point where humanity began
 "outsourcing biology to technology, trading muscle for tools, brute force for precision."
 
 Before the bow, survival required being close, loud, and lucky.
@@ -49,11 +49,11 @@ Volume won.
 Brute force won.
 The philosophy lost.
 
-## The 70,000-Prompt Christmas Ad
+## The 70,000-Clip Christmas Ad
 
 Now we have AI.
 
-Coca-Cola recently created an AI-generated Christmas commercial. Reports say they used tens of thousands of prompts to produce something uncanny and hollow.
+Coca-Cola recently created an AI-generated Christmas commercial. Reports say they generated about 70,000 video clips to produce something uncanny and hollow.
 
 This is area bombing again—throwing compute, energy, and noise at a problem and hoping something worthwhile shakes out. Carpet bombing in the cloud.
 
@@ -179,7 +179,7 @@ Can we build systems that favor precision over carpet bombing?
 We don't need perfection.
 We need intention.
 
-At 64,000 BCE, the bow made us apex predators.
+64,000 years ago, the bow made us apex predators.
 Then we overhunted.
 
 In WWII, the bombsight promised accuracy.
@@ -205,4 +205,4 @@ If this resonated with you, I'd genuinely love to hear your thoughts:
 
 Let's figure it out together.
 
-*thanks to Malcolm Gladwell and to Sam Webster Harris, host of How to Change the World, for their inspiring and unique perspectives on how we got here; and for the metaphors that make our patterns impossible to ignore. While history tends to repeats itself, it doesn't have to.*
+*thanks to Malcolm Gladwell and to Sam Webster Harris, host of How to Change the World, for their inspiring and unique perspectives on how we got here; and for the metaphors that make our patterns impossible to ignore. While history tends to repeat itself, it doesn't have to.*

@@ -37,11 +37,12 @@ The science runs as metaphor, which is the point. Two lines read as literal astr
 
 Both are fine as written in the personal essay. They matter only if a line is lifted into Blue Dot's technical or company materials, where the claims table applies.
 
-## Before quoting The Digital Bow publicly
+## The Digital Bow: corrections and checks
 
-Check these before the piece goes out again or gets lifted into company materials:
+Fixed in the repo copy (December 2026):
 
-- **The Coca-Cola number.** The heading says "70,000-Prompt" and the body says "tens of thousands of prompts", but the cost section says "70,000 bad video clips." The coverage I know of reported about 70,000 generated *clips* for the 2025 ad, not prompts. Pick one, and "clips" is the safer one.
-- **The bow's date.** The earliest evidence (Sibudu Cave, South Africa) is about 64,000 years *ago*, which is around 62,000 BCE, not 64,000 BCE. "64,000 years ago" fixes it in both places.
-- **The podcast host's name.** Check the spelling of "Sam Webster Harris" against the show's own listing before it's published again. It's a credit line, so it has to be exact.
-- **Typo in the thanks line:** "tends to repeats itself" should be "tends to repeat itself."
+- **The Coca-Cola number:** now "70,000 clips" throughout (heading, body and cost section). Coverage reported about 70,000 generated video clips, not prompts.
+- **The bow's date:** "64,000 BCE" became "64,000 years ago" in both places. The earliest evidence (Sibudu Cave, South Africa) is about 64,000 years old.
+- **Typo:** "tends to repeats itself" became "tends to repeat itself."
+
+Still to check: the spelling of the podcast host's name, "Sam Webster Harris," against the show's own listing. It's a credit, so it has to be exact.
