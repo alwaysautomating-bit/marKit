@@ -79,6 +79,10 @@ Specific, candid, sharp, warm when warranted, slightly irreverent, technically c
 
 Ask: does this sound like Laura specifically, or does it sound like "someone from Texas who works in tech"? If it's the latter, it has failed the distinctiveness check and needs another pass — not more slang, more specificity.
 
+## Names
+
+- **Claw'd Code** always has the apostrophe. Never "Clawd Code" or "Clawed Code." It's Claude the code, and claws (nails) with the e skipped. Fix it on sight in any draft.
+
 ## Authentic samples in this repo
 
 For the voice-distance check, compare against her own writing: `brands/blue-dot-technology/story/cosmos-and-me.md` and `brands/blue-dot-technology/story/the-digital-bow.md`. For Blue Dot company copy, use `brands/blue-dot-technology/brand-voice.md` instead; this skill covers her founder and personal channels.
