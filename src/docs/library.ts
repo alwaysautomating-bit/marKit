@@ -61,6 +61,7 @@ function groupOf(path: string): DocGroup {
 /** Docs a reader should meet first, in this order. */
 const PRIORITY = [
   '*/README.md',
+  'brand-voice.md',
   'campaign-platform.md',
   'marketing-strategy-brief-2027.md',
   'BRAND_ARCHITECTURE.md',

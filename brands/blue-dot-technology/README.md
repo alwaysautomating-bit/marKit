@@ -18,6 +18,14 @@ Blue Dot Technology is applied AI from Dallas, Texas. The brand is vintage Texas
 
 ## Voice by channel
 
+The full verbal identity is in [`brand-voice.md`](brand-voice.md) (v1.0.0, proposed for approval): beliefs, the five pillars, the humor system, channel architecture, the approved copy library and the calibration tests. Until it's approved, the rules on this page stand where the two differ:
+
+- **Sign-off.** This page ends every asset with `PUT AI TO WORK.` The voice doc picks the signature by subject and says no piece needs one.
+- **Lines.** The voice doc adds a primary tagline (`Less hype. More horsepower.`) and an essence (`Good work. Better tools.`). This page's method line is `Less theater. More working technology.` and the brand line is `Build the capability.`
+- **Channels.** This page has two registers. The voice doc has three: the shop, founder-led editorial (marked proposed), and a creator and satire channel.
+- **Companion documents.** The voice doc points to a Communication & Pushback Guide v1.1, a Messaging Library and a Brand Brief that aren't in this repo yet.
+
+
 One personality, two registers. Every piece follows the Barstool Test and the claims table in `campaign-platform.md`, and ends with `PUT AI TO WORK.`
 
 | Register | Where | How it sounds |
