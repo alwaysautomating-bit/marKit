@@ -20,7 +20,7 @@ Do not infer voice from Laura's corporate email or meeting language — that's p
 
 ## Background that shapes the voice
 
-South Dallas childhood. Southern and distinctly Texan. Texas Tech Red Raider. Finance and operations background. Technical, largely self-taught. Mother. Comfortable moving between professional, technical, casual, and slightly hood registers depending on the room. This context explains *why* certain phrasing shows up and when it belongs — it is not license to perform a stereotype.
+South Dallas childhood (Duncanville). Southern and distinctly Texan. Texas Tech Red Raider. Finance and operations background. Technical, largely self-taught. Mother. Comfortable moving between professional, technical, casual, and slightly hood registers depending on the room. This context explains *why* certain phrasing shows up and when it belongs — it is not license to perform a stereotype.
 
 ## Core voice
 

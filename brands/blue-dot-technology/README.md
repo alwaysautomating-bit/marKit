@@ -15,6 +15,7 @@ Blue Dot Technology is applied AI from Dallas, Texas. The brand is vintage Texas
 - **Blue Dot Technology** is the business name: contracts, invoices, proposals, legal and formal documents.
 - The name is connected to the Pale Blue Dot: Earth from Voyager 1, "precious because it is fragile." See section eight of `story/cosmos-and-me.md` and the founder journey in `story/`.
 - **Claw'd Code** (Laura's Substack and creator persona) always keeps the apostrophe: `Claw'd Code`, never "Clawd Code" or "Clawed Code". It reads as Claude the code, and as claws (nails) with the e skipped. Use the straight apostrophe in plain text and handles where curly ones break; never drop it.
+- **Where Laura's from:** South Dallas, specifically Duncanville. Say "South Dallas" or "Duncanville", not "Southwest Dallas". Duncanville is its own city in southern Dallas County, so don't call it a Dallas neighborhood.
 - The Dallas tech-hub story runs through the common name. Every page and post that says "Blue Dot Dallas" is also making the case for Dallas as a place where applied AI gets built.
 
 ## Voice by channel

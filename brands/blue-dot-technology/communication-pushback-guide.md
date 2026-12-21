@@ -43,7 +43,7 @@ Helping a 10-person shop or contractor organize evidence, spot operational gaps,
 
 ## North Texas & Cultural Reality
 
-Rooted in Southwest Dallas: diverse, practical, funny, and welcoming. Never argue with lazy outsider caricatures about Texas. Let real work, real hospitality, and dry humor speak for themselves.
+Rooted in South Dallas (Duncanville): diverse, practical, funny, and welcoming. Never argue with lazy outsider caricatures about Texas. Let real work, real hospitality, and dry humor speak for themselves.
 
 # Section 4: The 5-Mode Comment & Pushback Matrix
 
@@ -77,7 +77,7 @@ Use this matrix to identify incoming comment types and select the precise respon
 
 - **Pattern A2: Prompt vs. Hard Control** "Awkshually, telling a system prompt to 'be secure' isn't an authorization layer. Data boundaries happen at the database query and API policy level, not in the polite instructions you give the text box."
 
-- **Pattern A3: Adoption vs. Workflow Reality** "Awkshually, exporting a CSV to a chat interface isn't a automated pipeline. If a human has to clean headers by hand every Tuesday morning, you didn't automate a workflow—you just gave an employee a extra step."
+- **Pattern A3: Adoption vs. Workflow Reality** "Awkshually, exporting a CSV to a chat interface isn't an automated pipeline. If a human has to clean headers by hand every Tuesday morning, you didn't automate a workflow—you just gave an employee an extra step."
 
 ## B. Curious Nuance Templates (AI Pushback)
 
@@ -112,11 +112,11 @@ Men write three-paragraph lectures explaining why "Disrupting via Menses" isn't 
 
 **Real Receipt Examples from Live Threads:**
 
-1.  **vs. @FuelTechHell:** "I am not explaining myself to you sugar, I'd rather rally the gorls. Cause that's really what my underlying mission is. I'm thinking about making t shirts... with a slogan. Disrupting via menses seems like a good option. Should we use red? I think that would just pop, doncha think? \#maleloneliness \#ai"
+1.  **vs. @F\*\*\*\*\*\*\*\*\*ll:** "I am not explaining myself to you sugar, I'd rather rally the gorls. Cause that's really what my underlying mission is. I'm thinking about making t shirts... with a slogan. Disrupting via menses seems like a good option. Should we use red? I think that would just pop, doncha think? \#maleloneliness \#ai"
 
-2.  **vs. Spork752** *("sounds like the definition of 'software' stop running ur mouth in circles and just listen")*: "Are you gonna teach me Daddie?"
+2.  **vs. Sp\*\*\*\*52** *("sounds like the definition of 'software' stop running ur mouth in circles and just listen")*: "Are you gonna teach me Daddie?"
 
-3.  **vs. khaz_77 threat to report/flag for audit:** "Who are you flagging for audit tho? Is compliance in the room with us 👀" (with color-guard red/orange flag meme).
+3.  **vs. kh\*\*\*77 threat to report/flag for audit:** "Who are you flagging for audit tho? Is compliance in the room with us 👀" (with color-guard red/orange flag meme).
 
 **Hashtag & Merch Guardrails:**  
 Keep tags anchored to \#WomenInTech, \#BuildInPublic, and \#AI (skip \#freebleeding so the algorithm keeps routing to women builders rather than unrelated activism). Approved tongue-in-cheek merch concepts include:
@@ -161,9 +161,9 @@ Keep tags anchored to \#WomenInTech, \#BuildInPublic, and \#AI (skip \#freebleed
 |------|----------------------------------------------------|----------------------------------|--------------------------------------------------------------------------------------------------------------------------|
 | Date | "Texas shops don't need high-tech infrastructure." | Mode 02: Dry Pivot               | "The heat pump doesn't care about the zip code, but the maintenance log sure does."                                      |
 | Date | "Show us your engineering degree or delete this."  | Mode 05: Weaponized Preciousness | "No. 💁🏻‍♀️ *(cue track drop)*"                                                                                              |
-| Date | @FuelTechHell ("explain yourself" gatekeeping)     | Mode 05: Weaponized Preciousness | "I am not explaining myself to you sugar, I'd rather rally the gorls... Disrupting via menses seems like a good option." |
-| Date | Spork752 ("stop running ur mouth... just listen")  | Mode 05: Weaponized Preciousness | "Are you gonna teach me Daddie?"                                                                                         |
-| Date | khaz_77 (audit/flagging threat)                    | Mode 05: Weaponized Preciousness | "Who are you flagging for audit tho? Is compliance in the room with us 👀" (color-guard flag meme)                       |
+| Date | @F\*\*\*\*\*\*\*\*\*ll ("explain yourself" gatekeeping)     | Mode 05: Weaponized Preciousness | "I am not explaining myself to you sugar, I'd rather rally the gorls... Disrupting via menses seems like a good option." |
+| Date | Sp\*\*\*\*52 ("stop running ur mouth... just listen")  | Mode 05: Weaponized Preciousness | "Are you gonna teach me Daddie?"                                                                                         |
+| Date | kh\*\*\*77 (audit/flagging threat)                    | Mode 05: Weaponized Preciousness | "Who are you flagging for audit tho? Is compliance in the room with us 👀" (color-guard flag meme)                       |
 
 # Section 7: The Audience Is the Recipient
 
