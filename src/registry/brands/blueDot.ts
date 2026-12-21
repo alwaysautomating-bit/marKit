@@ -31,7 +31,7 @@ export const BLUE_DOT_COVERAGE: Record<string, Coverage> = {
   'FND-008': { sources: ['marketing-strategy-brief-2027.md'], state: 'in_review', notes: 'Primary SMB, strategic enterprise, educational audiences (§04).' },
   'FND-009': { sources: ['campaign-platform.md'], state: 'in_review', notes: 'Dallas 1958 lineage; claims table with sources.' },
   'FND-011': { sources: ['campaign-platform.md'], state: 'in_review', notes: 'Master line decided: The future of work has a Texas address. Action line PUT AI TO WORK. supports it.' },
-  'FND-012': { sources: ['brand-voice.md', 'README.md'], state: 'in_review', notes: 'Brand Voice v1.0.0 proposed for approval: five pillars, humor system, shop / founder / creator channels, calibration tests, AI generation rules. README voice-by-channel rules stand until approved.' },
+  'FND-012': { sources: ['brand-voice.md', 'communication-pushback-guide.md', 'voice-of-laura/SKILL.md', 'README.md'], state: 'in_review', notes: 'Brand Voice v1.0.0 proposed for approval (company voice). Communication & Pushback Guide v1.1 (comment modes, Blue-Box Stop, creator channel). Voice of Laura skill (founder and personal writing). README voice-by-channel rules stand until Brand Voice is approved.' },
   'FND-013': { sources: ['campaign-platform.md', 'brand-voice.md'], state: 'in_review', notes: 'Master: The future of work has a Texas address. · Brand line: Build the capability. · Action: PUT AI TO WORK. · Texas has range. · Less theater. More working technology. Brand Voice v1.0.0 proposes: Less hype. More horsepower. · Good work. Better tools. · approved copy library (§15).' },
   'FND-002': { sources: ['README.md', 'campaign-platform.md', 'content/drafts/03-i-had-to-ai-enable-myself.md', 'story/README.md', 'story/cosmos-and-me.md', 'story/the-digital-bow.md'], state: 'concept', notes: 'Dallas 1958 lineage (first working integrated circuit); founder origin draft 03; founder journey (The Cosmos and Me, March 2026, where the Pale Blue Dot connects to the name; The Digital Bow, precision over volume). Lab-story photography in progress.' },
   'FND-014': { sources: ['story-as-marketing.md'], state: 'in_review', notes: 'Story is the marketing.' },
@@ -76,7 +76,7 @@ export const BLUE_DOT_COVERAGE: Record<string, Coverage> = {
   // 11 Social
   'SOC-005': { sources: ['components/TypeTile'], state: 'concept' },
   'SOC-009': { sources: ['content/drafts/01-future-of-work-texas-address.md', 'content/drafts/02-five-standards-ai-enabled.md', 'content/drafts/04-why-operators-dont-trust-transformation.md'], state: 'concept', notes: 'LinkedIn cuts of articles 01, 02, 04.' },
-  'SOC-010': { sources: ['content/drafts/03-i-had-to-ai-enable-myself.md', 'content/drafts/journal-01-ai-needs-a-pr-campaign.md'], state: 'concept', notes: 'Founder voice: 03 and Journal 01.' },
+  'SOC-010': { sources: ['content/drafts/03-i-had-to-ai-enable-myself.md', 'content/drafts/journal-01-ai-needs-a-pr-campaign.md', 'voice-of-laura/SKILL.md'], state: 'concept', notes: 'Founder voice: 03 and Journal 01. Draft and check against the Voice of Laura skill.' },
   'SOC-035': { sources: ['campaigns/toxic-tech/carousel-posts-overview.png', 'campaigns/toxic-tech/README.md'], state: 'concept', notes: 'Four Toxic Tech carousels (19 slides). Source files not in the repo.' },
   'SOC-031': { sources: ['components/SocialFrames'], state: 'concept' },
   'SOC-033': { sources: ['components/SocialFrames'], state: 'concept' },

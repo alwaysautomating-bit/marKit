@@ -23,7 +23,15 @@ The full verbal identity is in [`brand-voice.md`](brand-voice.md) (v1.0.0, propo
 - **Sign-off.** This page ends every asset with `PUT AI TO WORK.` The voice doc picks the signature by subject and says no piece needs one.
 - **Lines.** The voice doc adds a primary tagline (`Less hype. More horsepower.`) and an essence (`Good work. Better tools.`). This page's method line is `Less theater. More working technology.` and the brand line is `Build the capability.`
 - **Channels.** This page has two registers. The voice doc has three: the shop, founder-led editorial (marked proposed), and a creator and satire channel.
-- **Companion documents.** The voice doc points to a Communication & Pushback Guide v1.1, a Messaging Library and a Brand Brief that aren't in this repo yet.
+- **Companion documents.** The Communication & Pushback Guide v1.1 is here. The Messaging Library and the Brand Brief the voice doc points to aren't in this repo yet.
+
+Three documents cover voice, one per job:
+
+| Document | Covers |
+| --- | --- |
+| [`brand-voice.md`](brand-voice.md) | Blue Dot company voice: the shop, the website, proposals, product copy. |
+| [`voice-of-laura/SKILL.md`](voice-of-laura/SKILL.md) | Laura's own writing: LinkedIn, Substack, outreach, founder posts. Claude Code loads it in this repo as the `voice-of-laura` skill. |
+| [`communication-pushback-guide.md`](communication-pushback-guide.md) | Public comments and pushback: the five response modes, the Blue-Box Stop, and the "He be like…" creator channel. |
 
 
 One personality, two registers. Every piece follows the Barstool Test and the claims table in `campaign-platform.md`, and ends with `PUT AI TO WORK.`

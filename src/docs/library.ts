@@ -62,6 +62,8 @@ function groupOf(path: string): DocGroup {
 const PRIORITY = [
   '*/README.md',
   'brand-voice.md',
+  'voice-of-laura/SKILL.md',
+  'communication-pushback-guide.md',
   'campaign-platform.md',
   'marketing-strategy-brief-2027.md',
   'BRAND_ARCHITECTURE.md',
@@ -79,8 +81,10 @@ function rank(path: string): number {
 }
 
 export const DOCS: Doc[] = Object.entries(rawDocs)
-  .map(([key, body]) => {
+  .map(([key, raw]) => {
     const path = strip(key);
+    // Skill files open with YAML front matter; show only the Markdown.
+    const body = raw.replace(/^---\n[\s\S]*?\n---\n/, '');
     const previewKey = key.replace(/README\.md$/, 'preview.html');
     return {
       path,
