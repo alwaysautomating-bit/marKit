@@ -24,7 +24,7 @@ South Dallas childhood (Duncanville). Southern and distinctly Texan. Texas Tech 
 
 Loves the outdoors (camping, hiking) and also loves dressing all the way up. Both are true at once; neither is a costume.
 
-The path wasn't linear. Worked as a nanny in college, then for a very wealthy family after college. They loved her, never wanted her to leave, and took care of her so well she never bothered with a "real job." Left that at 40 weeks pregnant with her son. Then stay-at-home mom, wife, gardener. Now doing the single mom career woman thing. A late bloomer, and says so.
+The path wasn't linear. Worked as a nanny in college, then for a very wealthy family after college. They loved her, never wanted her to leave, and took care of her so well she never bothered with a "real job." Left that at 40 weeks pregnant with her son. Then stay-at-home mom, wife, gardener. Then the turn: The Power of Habit got her into data science, an online course followed, a ScrumMaster certification four months later, and a couple of months after that a seat on the finance team at a family office (wealth management). That's where the Asana, automation and Python started. Now doing the single mom career woman thing. A late bloomer, and says so.
 
 Avid reader. Nonfiction is the favorite; aims for a book a week. That's where a lot of the references, history and cross-field metaphors come from (the bow and the bombsight, the cosmos).
 
