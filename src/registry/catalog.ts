@@ -127,6 +127,8 @@ const foundations = defineCategory('FND', [
     { app: 'generates', appSource: 'kit.coreMessaging.taglineOptions', launch: true }],
   ['Creative manifesto', 'Creative philosophy'],
   ['Brand boundaries', 'What the brand will and won’t do'],
+  ['Channel plan', 'Which channels, what each is for, who it speaks to, cadence', { launch: true }],
+  ['Measurement framework', 'Goals, KPIs, baselines and how results are reported'],
 ]);
 
 /* ------------------------------------------------------------------ */
@@ -381,6 +383,8 @@ const social = defineCategory('SOC', [
   ['Platform-specific safe zones', 'UI-overlay-safe areas', { group: PV, formats: ['FIGMA', 'PNG'] }],
   // Not in the reference list; added because markitABLE already generates it.
   ['Profile bio', 'Platform bio copy', { group: PR, formats: ['MD'], app: 'generates', appSource: 'kit.tacticalAssets.socialMediaBio' }],
+  ['Content calendar', 'What publishes where and when, for campaigns and ongoing work', { group: ED, formats: ['MD', 'JSON'], launch: true }],
+  ['Community management guide', 'How to answer comments, pushback and DMs', { group: ED, formats: ['MD'] }],
 ]);
 
 /* ------------------------------------------------------------------ */
@@ -403,6 +407,8 @@ const campaign = defineCategory('CMP', [
   ['Campaign landing page', 'Conversion', { dependsOn: ['WEB-011'], formats: ['FIGMA', 'HTML'] }],
   ['Campaign email suite', 'Distribution', { formats: ['HTML'] }],
   ['Campaign motion graphics', 'Video and animation', { formats: ['MP4'] }],
+  ['Campaign brief', 'Idea, audience, objective, devices, arguments, timing', { formats: ['MD', 'PDF'] }],
+  ['Campaign results report', 'What ran, what it did against the measurement framework', { formats: ['MD', 'PDF'], dependsOn: ['FND-017'] }],
 ]);
 
 /* ------------------------------------------------------------------ */

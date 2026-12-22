@@ -1,6 +1,7 @@
 import React, { useMemo, useRef, useState } from 'react';
 import { ArrowRight, Download, FileText, Plus, Trash2, Upload } from 'lucide-react';
 import { DOCS, DOCS_BY_PATH } from '../docs/library';
+import { ASSET_DEFINITIONS } from '../registry';
 import { projectRecords, SEEDS } from '../org/seed';
 import { href } from '../org/router';
 import type { OrgProject, OrgState, StarterSet } from '../org/types';
@@ -17,7 +18,7 @@ const SHARED_DOCS = [
 
 const STARTER_LABELS: Record<StarterSet, string> = {
   launch: 'Launch-critical set',
-  all: 'Everything (296 assets)',
+  all: `Everything (${ASSET_DEFINITIONS.length} assets)`,
   empty: 'Empty: pick assets later',
 };
 

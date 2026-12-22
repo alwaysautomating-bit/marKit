@@ -15,11 +15,11 @@ It is deliberately broader than any one brand’s launch needs: each brand activ
 
 ## App capability summary
 
-**4** generated · **4** partial · **288** not yet built · **296** total · **34** launch-critical
+**4** generated · **4** partial · **294** not yet built · **302** total · **36** launch-critical
 
 | # | Category | Layer | Assets | ✅ | 🟡 | ⬜ |
 |---|---|---|---:|---:|---:|---:|
-| 01 | [Brand foundations](#1-fnd) | foundation | 15 | 2 | 1 | 12 |
+| 01 | [Brand foundations](#1-fnd) | foundation | 17 | 2 | 1 | 14 |
 | 02 | [Creative research & art direction](#2-res) | foundation | 17 | 0 | 0 | 17 |
 | 03 | [Logo & identity suite](#3-idn) | creative | 17 | 0 | 0 | 17 |
 | 04 | [Color system](#4-clr) | creative | 11 | 0 | 0 | 11 |
@@ -29,8 +29,8 @@ It is deliberately broader than any one brand’s launch needs: each brand activ
 | 08 | [Composition & layout system](#8-lay) | creative | 15 | 0 | 0 | 15 |
 | 09 | [Digital design system](#9-dsn) | creative | 19 | 0 | 0 | 19 |
 | 10 | [Website asset suite](#10-web) | applied | 19 | 0 | 1 | 18 |
-| 11 | [Social media asset suite](#11-soc) | applied | 37 | 1 | 0 | 36 |
-| 12 | [Campaign & advertising assets](#12-cmp) | applied | 16 | 0 | 0 | 16 |
+| 11 | [Social media asset suite](#11-soc) | applied | 39 | 1 | 0 | 38 |
+| 12 | [Campaign & advertising assets](#12-cmp) | applied | 18 | 0 | 0 | 18 |
 | 13 | [Sales & business development](#13-sal) | applied | 16 | 1 | 2 | 13 |
 | 14 | [Editorial & publishing assets](#14-edt) | applied | 15 | 0 | 0 | 15 |
 | 15 | [Physical brand & environmental assets](#15-phy) | applied | 22 | 0 | 0 | 22 |
@@ -59,6 +59,8 @@ It is deliberately broader than any one brand’s launch needs: each brand activ
 | [x] | FND-013 | Tagline library ★ | Permanent and situational taglines |  | MD, PDF |  | ✅ Generates<br><sub>`kit.coreMessaging.taglineOptions`</sub> |
 | [ ] | FND-014 | Creative manifesto | Creative philosophy |  | MD, PDF |  | ⬜ Planned |
 | [ ] | FND-015 | Brand boundaries | What the brand will and won’t do |  | MD, PDF |  | ⬜ Planned |
+| [ ] | FND-016 | Channel plan ★ | Which channels, what each is for, who it speaks to, cadence |  | MD, PDF |  | ⬜ Planned |
+| [ ] | FND-017 | Measurement framework | Goals, KPIs, baselines and how results are reported |  | MD, PDF |  | ⬜ Planned |
 
 <a id="2-res"></a>
 ## 02. Creative research & art direction `RES`
@@ -344,6 +346,8 @@ Category depends on: Brand foundations, Logo & identity suite, Composition & lay
 | [ ] | SOC-018 | Case study carousels | Evidence in sequence |  | PNG, MP4 |  | ⬜ Planned |
 | [ ] | SOC-019 | Editorial carousels | Narratives in sequence |  | PNG, MP4 |  | ⬜ Planned |
 | [ ] | SOC-020 | Public service announcements | Community information |  | PNG, MP4 |  | ⬜ Planned |
+| [ ] | SOC-038 | Content calendar ★ | What publishes where and when, for campaigns and ongoing work |  | MD, JSON |  | ⬜ Planned |
+| [ ] | SOC-039 | Community management guide | How to answer comments, pushback and DMs |  | MD |  | ⬜ Planned |
 
 **Video assets**
 
@@ -396,6 +400,8 @@ Category depends on: Brand foundations, Logo & identity suite, Composition & lay
 | [ ] | CMP-014 | Campaign landing page | Conversion |  | FIGMA, HTML | WEB-011 | ⬜ Planned |
 | [ ] | CMP-015 | Campaign email suite | Distribution |  | HTML |  | ⬜ Planned |
 | [ ] | CMP-016 | Campaign motion graphics | Video and animation |  | MP4 |  | ⬜ Planned |
+| [ ] | CMP-017 | Campaign brief | Idea, audience, objective, devices, arguments, timing |  | MD, PDF |  | ⬜ Planned |
+| [ ] | CMP-018 | Campaign results report | What ran, what it did against the measurement framework |  | MD, PDF | FND-017 | ⬜ Planned |
 
 <a id="13-sal"></a>
 ## 13. Sales & business development `SAL`
@@ -549,12 +555,13 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 ### Added beyond the reference list
 
 - `SOC-037` Profile bio and `SAL-016` Podcast guest pitch — markitABLE already generates these, so they are tracked here.
+- `FND-016` Channel plan, `FND-017` Measurement framework, `SOC-038` Content calendar, `SOC-039` Community management guide, `CMP-017` Campaign brief and `CMP-018` Campaign results report — added so campaign and ongoing work checklists have nothing missing (see `brands/MARKETING_WORK_MAP.md`).
 
 ## Brand status
 
 ### Blue Dot Technology
 
-76 active assets · 59 started · 2 approved
+81 active assets · 63 started · 2 approved
 
 | Record | Asset | State | Rights | Source | Notes |
 |---|---|---|---|---|---|
@@ -571,6 +578,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-CMP-011 | Billboard artwork | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/Wheatpaste` |  |
 | BD-CMP-012 | Print advertisements | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/MainframeAd` |  |
 | BD-CMP-013 | Direct mail artwork | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/MatchbookTruck` |  |
+| BD-CMP-017 | Campaign brief | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/toxic-tech/campaign-bible.md`<br>`brands/blue-dot-technology/campaigns/toxic-tech/README.md` | Toxic Tech campaign bible (planning). Each new campaign gets its own brief in campaigns/<name>/. |
 | BD-DSN-001 | Design tokens | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json`<br>`brands/blue-dot-technology/tokens.css` |  |
 | BD-EDT-003 | Article header | 🟠 Concept | not applicable | `brands/blue-dot-technology/content/drafts/01-future-of-work-texas-address.md`<br>`brands/blue-dot-technology/content/drafts/02-five-standards-ai-enabled.md`<br>`brands/blue-dot-technology/content/drafts/04-why-operators-dont-trust-transformation.md` | Company-voice articles 01, 02, 04 drafted; review in content/README.md. |
 | BD-EDT-007 | Field notes template | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/JournalCard`<br>`brands/blue-dot-technology/content/drafts/journal-01-ai-needs-a-pr-campaign.md` | Journal Entry 01 drafted. |
@@ -586,6 +594,8 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-FND-013 | Tagline library | ✅ Approved | not applicable | `brands/blue-dot-technology/campaign-platform.md`<br>`brands/blue-dot-technology/brand-voice.md` | Approved with Brand Voice v1.0.0 (Dec 22, 2026). Master: The future of work has a Texas address. · Tagline: Less hype. More horsepower. · Essence: Good work. Better tools. · Brand line: Build the capability. · Action: PUT AI TO WORK. · Texas has range. · Less theater. More working technology. · Copy library: Brand Voice §15. |
 | BD-FND-014 | Creative manifesto | 🔵 In review | not applicable | `brands/blue-dot-technology/story-as-marketing.md` | Story is the marketing. |
 | BD-FND-015 | Brand boundaries | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md`<br>`brands/blue-dot-technology/README.md`<br>`brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Claims we can/can’t make; no third-party marks; strategic sacrifice (§06). |
+| BD-FND-016 | Channel plan | 🟠 Concept | not applicable | `brands/blue-dot-technology/brand-voice.md`<br>`brands/blue-dot-technology/README.md` | Channel architecture decided (Brand Voice §12: shop, founder-led editorial, creator/satire; §14 channel-specific writing). Per-channel cadence and audience not written yet. |
+| BD-FND-017 | Measurement framework | 🟠 Concept | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Commercial, authority and educational metrics in the 2027 brief (§15). Baselines, targets and a reporting rhythm not set. |
 | BD-GFX-002 | Brand illustrations | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/KeepsakePoster`<br>`brands/blue-dot-technology/components/Chip3D` | Original object illustrations (chip, calculator, luggable, tower, Texas map). |
 | BD-GFX-003 | Mascots | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/toxic-tech/campaign-bible.md`<br>`brands/blue-dot-technology/campaigns/toxic-tech/README.md` | Toxic Tech campaign (planning): the Healed Millennial Mom and the Oil Barons. Character bible not in the repo yet. |
 | BD-GFX-008 | Repeating patterns | 🔵 In review | not applicable | `brands/blue-dot-technology/components/bundle.css` | Punch-card hole grid (.punch) |
@@ -624,6 +634,8 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-SOC-031 | Square posts · 1:1 | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/SocialFrames` |  |
 | BD-SOC-033 | Stories and vertical video · 9:16 | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/SocialFrames` |  |
 | BD-SOC-035 | LinkedIn document carousels | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/toxic-tech/carousel-posts-overview.png`<br>`brands/blue-dot-technology/campaigns/toxic-tech/README.md` | Four Toxic Tech carousels (19 slides). Source files not in the repo. |
+| BD-SOC-038 | Content calendar | ⬜ Not started | not applicable |  |  |
+| BD-SOC-039 | Community management guide | 🔵 In review | not applicable | `brands/blue-dot-technology/communication-pushback-guide.md` | Communication & Pushback Guide v1.1: five comment modes, the Blue-Box Stop, accountability boundary. |
 | BD-TYP-001 | Primary display typeface | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json` | Changa (poster display) |
 | BD-TYP-002 | Secondary display typeface | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json` | Instrument Serif |
 | BD-TYP-003 | Body typeface | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json` | Lora / Public Sans |
@@ -637,7 +649,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 
 ### Local Hero
 
-35 active assets · 7 started · 0 approved
+37 active assets · 7 started · 0 approved
 
 | Record | Asset | State | Rights | Source | Notes |
 |---|---|---|---|---|---|
@@ -653,6 +665,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | LH-FND-011 | Messaging hierarchy | ⬜ Not started | not applicable |  |  |
 | LH-FND-012 | Voice and tone guide | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md`<br>`brands/BRAND_ARCHITECTURE.md` | Approachable, independent, irreverent, locally grounded. |
 | LH-FND-013 | Tagline library | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md`<br>`brands/BRAND_ARCHITECTURE.md` | Mind your business. We'll mind the technology. · tech — for the rest of us. · PUT AI TO WORK. |
+| LH-FND-016 | Channel plan | ⬜ Not started | not applicable |  |  |
 | LH-IDN-001 | Primary logo | ⬜ Not started | not applicable |  |  |
 | LH-IDN-003 | Horizontal lockup | ⬜ Not started | not applicable |  |  |
 | LH-IDN-005 | Wordmark | 🟠 Concept | pending verification | `Approved creative direction (LH-RES-016)` |  |
@@ -669,6 +682,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | LH-SAL-004 | Service one-pagers | ⬜ Not started | not applicable |  |  |
 | LH-SOC-001 | Profile images | ⬜ Not started | not applicable |  |  |
 | LH-SOC-002 | Platform banners | ⬜ Not started | not applicable |  |  |
+| LH-SOC-038 | Content calendar | ⬜ Not started | not applicable |  |  |
 | LH-TYP-001 | Primary display typeface | ⬜ Not started | not applicable |  |  |
 | LH-TYP-003 | Body typeface | ⬜ Not started | not applicable |  |  |
 | LH-TYP-008 | Type scale | ⬜ Not started | not applicable |  |  |

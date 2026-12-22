@@ -1,8 +1,8 @@
 # Marketing work map
 
-What each level of work needs, where its files live, and who does it. Built from the asset registry (`src/registry/catalog.ts`, 296 assets in 17 categories) and the files already in this repo.
+What each level of work needs, where its files live, and who does it. Built from the asset registry (`src/registry/catalog.ts`, 302 assets in 17 categories) and the files already in this repo.
 
-The registry itself only knows two things: a category's **layer** (foundation, creative, applied) and what it **depends on**. It has no field for scope (org, brand, campaign) or for role. The scope and role columns below are a proposed reading of it, not something the registry enforces yet. See "Gaps" at the end.
+The registry knows each category's **layer** (foundation, creative, applied) and what it **depends on**. On top of that, `src/registry/work.ts` adds two things: a **hat** (who owns each asset) and **kits** (what each kind of work needs). The app's **Readiness** tab checks every kit against a brand's records live, and `npm run registry:doc` writes the same check to `docs/READINESS.md`.
 
 ## The four levels
 
@@ -136,14 +136,47 @@ Conventions to keep:
 | Writing everywhere | All applied | Copywriter | Brand Voice for the shop, Voice of Laura for the founder |
 | Claims, licenses and releases | FND-015, TYP-012, PHO-021/022 | Legal or rights review | Nothing ships with an unchecked claim |
 
-**Right now** one person holds nearly all of these. The useful split is less "who" and more "which hat": strategy and approvals stay with the owner; drafting, research and production can go to Claude and markitABLE (the registry's `app` field says which assets the app can generate today).
+## When the team is small: five hats
+
+Most teams don't have all those people. The work doesn't go away; it folds into fewer roles. Every specialist role above folds into one of five hats, and every registry asset has a hat that owns it (`hatFor()` in `src/registry/work.ts`).
+
+| Hat | Owns | Folds in |
+| --- | --- | --- |
+| **Owner & strategy** | Positioning, lines, voice sign-off, claims, pricing, proposals, campaign briefs, guidelines | Brand strategist, brand manager, product marketing |
+| **Creative lead** | Research, creative direction, identity, color, type, graphic language, presentations | Creative director, art director, identity designer |
+| **Designer & producer** | Layouts, design system, web, social graphics, campaign artwork, video, photography, print | Graphic designer, design-system engineer, web designer and developer, photographer, motion designer, video editor, production |
+| **Writer & editor** | Origin story, messaging, taglines, post copy, editorial, sales copy, email | Copywriter, content strategist, editor, writers |
+| **Channels & ops** | Channel plan, content calendar, community, rights and licenses, measurement and reporting | Social media manager, community manager, media buyer, marketing ops, analyst, rights |
+
+How it usually splits on a real team:
+
+- **One person:** wears all five. Use the hats to batch the work (a strategy day, a writing day, a production day) and so nothing gets skipped because nobody's job it was. Strategy and approvals stay with the owner; drafting, research and production can go to Claude and markitABLE.
+- **Two people:** the owner keeps Owner and Writer; a designer takes Creative and Design. Channels & ops is shared, and it's the hat that gets dropped, so assign it by name.
+- **Three to five:** one person per hat, with the owner also holding Creative or Writer.
+
+## The kits: checklists by kind of work
+
+Each kit lists what has to exist **before you start** and what the work **makes**, by registry code. Items marked "if needed" don't block.
+
+| Kit | Scope | Before you start | Makes |
+| --- | --- | --- | --- |
+| **Brand system** | Brand | — | Brief, positioning, audiences, voice, taglines, channel plan, creative direction, logo suite, color, type, tokens, grids, brand at a glance |
+| **Campaign** | Campaign | Brief, positioning, voice, claims, audiences, messaging, channel plan, logo, tokens, type scale, master grid | Campaign brief, key visual, campaign identity, calendar slots, landing page, results report; wordmark, palette, characters, ads, email, motion if needed |
+| **Ongoing content** | Brand | Brief, positioning, voice, claims, channel plan, avatar, tokens, social grid | Profiles, bio, content calendar, community guide, educational and founder posts; video intro/outro, newsletter if needed |
+| **Website** | Brand | Brief, positioning, voice, claims, messaging, favicon, design tokens | Home, about, services, contact, link previews |
+| **Sales** | Brand | Brief, positioning, voice, claims, audiences, master grid | Company overview, capabilities deck, one-pagers, proposal template |
+
+A campaign also needs its folder: `campaigns/<name>/` with a `README.md` and a brief. The Readiness tab checks that too.
 
 ## Gaps
 
-Things the registry doesn't cover yet, found while building this map:
+Closed:
 
-1. **No scope field.** Assets aren't marked org, brand or campaign, so the app can't show "what this campaign needs."
-2. **No role or owner field.** A record can't say who's responsible.
-3. **No campaign brief entry.** CMP starts at the key visual; the brief (Toxic Tech's bible) has no code.
-4. **No distribution or measurement.** There's nothing for a content calendar, channel plan, KPIs or reporting.
-5. **No community management.** The Pushback Guide has no registry code.
+- **Role:** every asset has a hat.
+- **Scope:** the kits say what each kind of work needs, so the app can show what a campaign needs.
+- **Missing entries**, now in the registry: channel plan (FND-016), measurement framework (FND-017), content calendar (SOC-038), community management guide (SOC-039), campaign brief (CMP-017), campaign results report (CMP-018).
+
+Still open:
+
+- **One record per brand, not per campaign.** The registry tracks one campaign brief per brand. With two live campaigns, the Readiness tab still checks each campaign folder for its own README and brief, but the asset states are shared.
+- **Hats are fixed in code.** A record can't yet be reassigned to a different hat, or to a named person, from the app.
