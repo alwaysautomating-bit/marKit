@@ -4,11 +4,11 @@
 
 In February 2020, I started a little Etsy business called Twill & Tassel. What followed was an unexpectedly immersive education in manufacturing, procurement, logistics, product design, customer experience, and operational scaling.
 
-I was watching the lead up to the shut down and feeling a little nervous for myslef, and for my people. I had people I cared about who were medically fragile. I was an asthmatic. So I made us all some masks.
+I was watching the lead up to the shut down and feeling a little nervous for myself, and for my people. I had people I cared about who were medically fragile. I was an asthmatic. So I made us all some masks.
 
 Made a handful to donate to front line friends.
 
-“These are so nice you should sell these! “ i was like you know what, I should. “
+“These are so nice, you should sell these!” I was like, you know what, I should.
 
 The world needed masks. I knew how to sew. And, fortunately, I had a rather substantial fabric stash.
 
@@ -18,7 +18,7 @@ And literally overnight I had like 50 orders.
 
 Fabric was nearly impossible to find. Elastic disappeared. Sewing machines were selling out. Demand was growing faster than the supply chains supporting it could accommodate.
 
-Then 200 orders
+Then 200 orders.
 
 So I started looking at everyday objects differently.
 

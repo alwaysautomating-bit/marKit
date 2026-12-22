@@ -51,4 +51,4 @@ Still to check: the spelling of the podcast host's name, "Sam Webster Harris," a
 
 ## Before quoting the mask empire publicly
 
-Saved as written. Saved as written, except the friends' medical details, which Laura replaced with "I had people I cared about who were medically fragile." Small fixes to make in the published copy: "myslef" (myself), the stray quote marks in the "you should sell these" line, and a full stop after "Then 200 orders".
+Saved as written. Saved as written, except the friends' medical details, which Laura replaced with "I had people I cared about who were medically fragile." Typos fixed in the repo copy ("myself", the quote marks in the "you should sell these" line, a full stop after "Then 200 orders").

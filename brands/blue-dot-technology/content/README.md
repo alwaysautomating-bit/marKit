@@ -4,6 +4,8 @@ Drafts for the Blue Dot Dallas website, LinkedIn, founder channels and journal. 
 
 Rules: `../README.md` (content fundamentals, voice by channel) and `../campaign-platform.md` (claims we can stand behind).
 
+Reusable video open, close and signature phrases: [`founder-video-kit.md`](founder-video-kit.md).
+
 ## Drafts
 
 | # | Title | Voice | Channel | Status |

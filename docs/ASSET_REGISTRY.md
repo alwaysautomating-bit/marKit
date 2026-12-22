@@ -554,7 +554,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 
 ### Blue Dot Technology
 
-74 active assets · 57 started · 2 approved
+76 active assets · 59 started · 2 approved
 
 | Record | Asset | State | Rights | Source | Notes |
 |---|---|---|---|---|---|
@@ -619,6 +619,8 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-SOC-005 | Brand statement posts | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/TypeTile` |  |
 | BD-SOC-009 | Industry commentary | 🟠 Concept | not applicable | `brands/blue-dot-technology/content/drafts/01-future-of-work-texas-address.md`<br>`brands/blue-dot-technology/content/drafts/02-five-standards-ai-enabled.md`<br>`brands/blue-dot-technology/content/drafts/04-why-operators-dont-trust-transformation.md` | LinkedIn cuts of articles 01, 02, 04. |
 | BD-SOC-010 | Founder observations | 🟠 Concept | not applicable | `brands/blue-dot-technology/content/drafts/03-i-had-to-ai-enable-myself.md`<br>`brands/blue-dot-technology/content/drafts/journal-01-ai-needs-a-pr-campaign.md`<br>`brands/blue-dot-technology/voice-of-laura/SKILL.md` | Founder voice: 03 and Journal 01. Draft and check against the Voice of Laura skill. |
+| BD-SOC-023 | Opening title cards | 🟠 Concept | not applicable | `brands/blue-dot-technology/content/founder-video-kit.md` | Founder video open copy: three intros, the origin beat and the "Here's what I know about…" segment line. Title card design not started. |
+| BD-SOC-024 | Closing title cards | 🟠 Concept | not applicable | `brands/blue-dot-technology/content/founder-video-kit.md` | Founder video close copy and signature phrases. Title card design not started. |
 | BD-SOC-031 | Square posts · 1:1 | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/SocialFrames` |  |
 | BD-SOC-033 | Stories and vertical video · 9:16 | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/SocialFrames` |  |
 | BD-SOC-035 | LinkedIn document carousels | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/toxic-tech/carousel-posts-overview.png`<br>`brands/blue-dot-technology/campaigns/toxic-tech/README.md` | Four Toxic Tech carousels (19 slides). Source files not in the repo. |
