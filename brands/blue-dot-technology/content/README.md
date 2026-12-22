@@ -18,7 +18,7 @@ Rules: `../README.md` (content fundamentals, voice by channel) and `../campaign-
 
 ### Across all five
 
-- **Sign-off.** None ends with `PUT AI TO WORK.` The brand rule is that it ends every asset.
+- **Sign-off.** None ends with `PUT AI TO WORK.` Under Brand Voice v1.0.0 a signature is optional and chosen by subject. For these AI pieces, `Put AI to work.` fits if one is used; 03 and J01 are founder pieces and can go without.
 - **No exclamations, no hype:** all five pass. "Less demo theater" and "That's theater" echo the method line *Less theater. More working technology.* Keep that.
 - **Series.** Together they make one argument: why people distrust AI (J01) → why operators distrust transformation (04) → the founder's proof (03) → the standard (02) → why Dallas sets it (01). Publishing in that order builds the case before the Dallas claim.
 

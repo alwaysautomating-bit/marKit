@@ -1,7 +1,7 @@
 # Blue Dot Technology — Brand Voice
 
 **Version:** 1.0.0  
-**Status:** Proposed for approval  
+**Status:** Approved, December 22, 2026  
 **Owner:** Laura Smiddy, Founder  
 **Location:** Dallas–Fort Worth, Texas  
 **Established:** 2026  

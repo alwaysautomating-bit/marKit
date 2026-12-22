@@ -7,11 +7,13 @@ The messaging stack, the claims we can stand behind, and the decisions still ope
 | Layer | Line | Job |
 | --- | --- | --- |
 | **Master** | **The future of work has a Texas address.** | The master line. Leads the brand; every other line supports it. Also the website hero. |
+| Tagline | Less hype. More horsepower. | The primary tagline (Brand Voice §03). |
+| Essence | Good work. Better tools. | The brand essence, and the signature for broader software, operations and workplace subjects. |
 | Brand line | Build the capability. | Blue Dot's promise: build the organization's capacity to work with AI. Local Hero's counterpart is "Mind your business. We'll mind the technology." See `../BRAND_ARCHITECTURE.md`. |
-| Action | PUT AI TO WORK. | The commercial offer and sign-off. Shared by Blue Dot and Local Hero; supports the master line; ends every asset. |
+| Action | PUT AI TO WORK. | The commercial offer. Shared by Blue Dot and Local Hero; supports the master line. The signature for AI subjects; not required on every asset (Brand Voice §03). |
 | Lineage | Enterprise tech has come home to grow. | Dallas, 1958, the first working integrated circuit. |
 | Provocation | All that intelligence. And you've got it taking messages. | The critique of AI as a 1950s secretary. |
-| Method | Less theater. More working technology. | The promise. Rejects hype. |
+| Method | Less theater. More working technology. | Supporting line. Rejects hype; the tagline now leads that job. |
 | Philosophy | Texas has range. / The State of Everything | High precision meets high imagination. |
 | Category | APPLIED AI · DALLAS, TEXAS | Geographic authority. |
 
@@ -30,10 +32,10 @@ The messaging stack, the claims we can stand behind, and the decisions still ope
 
 ## Decisions made
 
-- **Master line:** "The future of work has a Texas address." It leads the brand. "PUT AI TO WORK." stays as the action line and sign-off on every asset; "Texas has range." supports it as the philosophy.
+- **Master line:** "The future of work has a Texas address." It leads the brand. "PUT AI TO WORK." stays as the action line; "Texas has range." supports it as the philosophy.
 - **Website "What we do" headline:** "AI STRATEGY WITH WORKING PARTS." (Option B in `../BRAND_ARCHITECTURE.md`). It distinguishes Blue Dot from traditional strategy consultancies: advise leadership, engineer the systems, train the people, implement what we recommend.
 - **Name:** **Blue Dot Dallas** is the common name (web address, socials, content, public-facing). **Blue Dot Technology** is the business name (contracts, invoices, formal documents). The strategy brief's use of "Blue Dot Dallas" is correct.
-- **Voice:** split by channel. The founder voice (raw, first person, anti-marketing) leads the journal and founder channels; the polished industrial voice leads the website, print and enterprise materials. See "Voice by channel" in `README.md`.
+- **Voice:** Brand Voice v1.0.0 approved December 22, 2026 (`brand-voice.md`). Three channels: the shop, founder-led editorial and creator/satire. Signatures are chosen by subject; no asset has to end with `PUT AI TO WORK.` See "Voice by channel" and "Signatures" in `README.md`.
 
 ## In progress
 

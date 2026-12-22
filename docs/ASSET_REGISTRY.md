@@ -554,7 +554,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 
 ### Blue Dot Technology
 
-74 active assets · 57 started · 0 approved
+74 active assets · 57 started · 2 approved
 
 | Record | Asset | State | Rights | Source | Notes |
 |---|---|---|---|---|---|
@@ -582,8 +582,8 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-FND-008 | Audience profiles | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Primary SMB, strategic enterprise, educational audiences (§04). |
 | BD-FND-009 | Cultural context | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md` | Dallas 1958 lineage; claims table with sources. |
 | BD-FND-011 | Messaging hierarchy | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md` | Master line decided: The future of work has a Texas address. Action line PUT AI TO WORK. supports it. |
-| BD-FND-012 | Voice and tone guide | 🔵 In review | not applicable | `brands/blue-dot-technology/brand-voice.md`<br>`brands/blue-dot-technology/communication-pushback-guide.md`<br>`brands/blue-dot-technology/voice-of-laura/SKILL.md`<br>`brands/blue-dot-technology/README.md` | Brand Voice v1.0.0 proposed for approval (company voice). Communication & Pushback Guide v1.1 (comment modes, Blue-Box Stop, creator channel). Voice of Laura skill (founder and personal writing). README voice-by-channel rules stand until Brand Voice is approved. |
-| BD-FND-013 | Tagline library | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md`<br>`brands/blue-dot-technology/brand-voice.md` | Master: The future of work has a Texas address. · Brand line: Build the capability. · Action: PUT AI TO WORK. · Texas has range. · Less theater. More working technology. Brand Voice v1.0.0 proposes: Less hype. More horsepower. · Good work. Better tools. · approved copy library (§15). |
+| BD-FND-012 | Voice and tone guide | ✅ Approved | not applicable | `brands/blue-dot-technology/brand-voice.md`<br>`brands/blue-dot-technology/communication-pushback-guide.md`<br>`brands/blue-dot-technology/voice-of-laura/SKILL.md`<br>`brands/blue-dot-technology/README.md` | Brand Voice v1.0.0 approved Dec 22, 2026 (company voice, governs). Communication & Pushback Guide v1.1 (comment modes, Blue-Box Stop, creator channel). Voice of Laura skill (founder and personal writing). |
+| BD-FND-013 | Tagline library | ✅ Approved | not applicable | `brands/blue-dot-technology/campaign-platform.md`<br>`brands/blue-dot-technology/brand-voice.md` | Approved with Brand Voice v1.0.0 (Dec 22, 2026). Master: The future of work has a Texas address. · Tagline: Less hype. More horsepower. · Essence: Good work. Better tools. · Brand line: Build the capability. · Action: PUT AI TO WORK. · Texas has range. · Less theater. More working technology. · Copy library: Brand Voice §15. |
 | BD-FND-014 | Creative manifesto | 🔵 In review | not applicable | `brands/blue-dot-technology/story-as-marketing.md` | Story is the marketing. |
 | BD-FND-015 | Brand boundaries | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md`<br>`brands/blue-dot-technology/README.md`<br>`brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Claims we can/can’t make; no third-party marks; strategic sacrifice (§06). |
 | BD-GFX-002 | Brand illustrations | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/KeepsakePoster`<br>`brands/blue-dot-technology/components/Chip3D` | Original object illustrations (chip, calculator, luggable, tower, Texas map). |

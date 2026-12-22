@@ -67,15 +67,17 @@ export const SEEDS: Record<SeedKey, SeedMeta> = {
       'Applied AI from Dallas, Texas. Builds your organization’s AI capability: advise leadership, engineer the systems, train the people, implement what we recommend.',
     lines: [
       { label: 'Master line', text: 'The future of work has a Texas address.' },
+      { label: 'Tagline', text: 'Less hype. More horsepower.' },
+      { label: 'Essence', text: 'Good work. Better tools.' },
       { label: 'Brand line', text: 'Build the capability.' },
       { label: 'Action line', text: 'PUT AI TO WORK.' },
       { label: 'Website headline', text: 'AI STRATEGY WITH WORKING PARTS.' },
     ],
     decisions: [
-      'Master line: “The future of work has a Texas address.” PUT AI TO WORK. stays as the action line and sign-off.',
+      'Master line: “The future of work has a Texas address.” PUT AI TO WORK. stays as the action line.',
       'Website “What we do” headline: AI STRATEGY WITH WORKING PARTS. (Option B).',
       'Names: Blue Dot Dallas is the common name (web, socials, content). Blue Dot Technology is the business name (contracts, invoices).',
-      'Voice by channel: founder voice leads the journal; polished industrial voice leads website, print and enterprise.',
+      'Brand Voice v1.0.0 approved (Dec 22, 2026): three channels (shop, founder-led editorial, creator/satire); signatures chosen by subject, none required.',
     ],
     inProgress: [
       'Lab-story photography for the 1958 scene (licensed archive or original illustration only).',
