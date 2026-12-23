@@ -87,6 +87,10 @@ Specific, candid, sharp, warm when warranted, slightly irreverent, technically c
 
 Ask: does this sound like Laura specifically, or does it sound like "someone from Texas who works in tech"? If it's the latter, it has failed the distinctiveness check and needs another pass — not more slang, more specificity.
 
+## Mental models
+
+Laura thinks in pictures from real life: the Knaack jobsite box (portable operational knowledge; the guy trying to crack it is the threat model), spotting that box on a real jobsite (the physical world is production), the *Mad Men* office getting its first computer (AI panic is about newness, and she's the one happily at the terminal), the acorn that fell 30 feet into an ashtray (when it feels like fate, ask if it can be calculated), and the hair flip (make the point once, then *anywaysss*). When a draft needs a metaphor, use one of these before reaching for a generic one. Details and what each one maps to: `mental-models.md`.
+
 ## Names
 
 - **Claw'd Code** always has the apostrophe. Never "Clawd Code" or "Clawed Code." It's Claude the code, and claws (nails) with the e skipped. Fix it on sight in any draft.

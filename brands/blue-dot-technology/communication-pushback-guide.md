@@ -23,7 +23,7 @@ Blue Dot operates across two distinct public channels. Each channel serves a spe
 
 4.  **Target the behavior, never the customer or a demographic:** Point humor directly at stiff industry rituals, gatekeeping behavior, and credential-policing—never at a shop owner's background, accent, or operational habits.
 
-5.  **The Blue-Box Rule (Hard Stop):** Once you drop a dry one-liner, an "Awkshually…" receipt, or a sarcastic brush-off, stop engaging immediately. Do not chase the next reply. Let the response sit.
+5.  **The Blue-Box Rule (Hard Stop):** Once you drop a dry one-liner, an "Awkshually…" receipt, or a sarcastic brush-off, stop engaging immediately. Do not chase the next reply. Let the response sit. Laura's picture for this is the hair flip: make the point once, then *anywaysss* (mental model 5 in `voice-of-laura/mental-models.md`).
 
 6.  **The Escalation-to-Comedy Transition Rule:** Start with substance when a comment raises a legitimate question or operational detail. The moment the interaction devolves into demands that you stop talking, perform competence, or produce corporate identification, switch cleanly out of explanation mode and into Weaponized Preciousness or the Blue-Box Stop.
 
