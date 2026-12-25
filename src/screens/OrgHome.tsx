@@ -10,6 +10,7 @@ import { countStates, Kicker, StateBar, StateLegend, startedCount } from './shar
 /** Docs that span the whole org. */
 const SHARED_DOCS = [
   'brands/MARKETING_WORK_MAP.md',
+  'brands/TASTE_LIBRARY.md',
   'brands/BRAND_ARCHITECTURE.md',
   'brands/blue-dot-technology/marketing-strategy-brief-2027.md',
   'brands/blue-dot-technology/campaign-platform.md',

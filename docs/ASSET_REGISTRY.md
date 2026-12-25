@@ -15,11 +15,11 @@ It is deliberately broader than any one brand’s launch needs: each brand activ
 
 ## App capability summary
 
-**4** generated · **4** partial · **294** not yet built · **302** total · **36** launch-critical
+**4** generated · **4** partial · **297** not yet built · **305** total · **36** launch-critical
 
 | # | Category | Layer | Assets | ✅ | 🟡 | ⬜ |
 |---|---|---|---:|---:|---:|---:|
-| 01 | [Brand foundations](#1-fnd) | foundation | 17 | 2 | 1 | 14 |
+| 01 | [Brand foundations](#1-fnd) | foundation | 20 | 2 | 1 | 17 |
 | 02 | [Creative research & art direction](#2-res) | foundation | 17 | 0 | 0 | 17 |
 | 03 | [Logo & identity suite](#3-idn) | creative | 17 | 0 | 0 | 17 |
 | 04 | [Color system](#4-clr) | creative | 11 | 0 | 0 | 11 |
@@ -61,6 +61,9 @@ It is deliberately broader than any one brand’s launch needs: each brand activ
 | [ ] | FND-015 | Brand boundaries | What the brand will and won’t do |  | MD, PDF |  | ⬜ Planned |
 | [ ] | FND-016 | Channel plan ★ | Which channels, what each is for, who it speaks to, cadence |  | MD, PDF |  | ⬜ Planned |
 | [ ] | FND-017 | Measurement framework | Goals, KPIs, baselines and how results are reported |  | MD, PDF |  | ⬜ Planned |
+| [ ] | FND-018 | Taste library | Why certain choices are preferred, by domain and register, and when to choose differently |  | MD | FND-019 | ⬜ Planned |
+| [ ] | FND-019 | Design decision log | One record per decision: previous and selected treatment, rationale, scope, when to reconsider |  | MD |  | ⬜ Planned |
+| [ ] | FND-020 | Rejection archive | What was rejected, the selected alternative, the reasoning and the context |  | MD, PNG | FND-019 | ⬜ Planned |
 
 <a id="2-res"></a>
 ## 02. Creative research & art direction `RES`
@@ -555,13 +558,13 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 ### Added beyond the reference list
 
 - `SOC-037` Profile bio and `SAL-016` Podcast guest pitch — markitABLE already generates these, so they are tracked here.
-- `FND-016` Channel plan, `FND-017` Measurement framework, `SOC-038` Content calendar, `SOC-039` Community management guide, `CMP-017` Campaign brief and `CMP-018` Campaign results report — added so campaign and ongoing work checklists have nothing missing (see `brands/MARKETING_WORK_MAP.md`).
+- `FND-016` Channel plan, `FND-017` Measurement framework, `SOC-038` Content calendar, `SOC-039` Community management guide, `CMP-017` Campaign brief, `CMP-018` Campaign results report, `FND-018` Taste library, `FND-019` Design decision log and `FND-020` Rejection archive — added so campaign and ongoing work checklists have nothing missing (see `brands/MARKETING_WORK_MAP.md` and `brands/TASTE_LIBRARY.md`).
 
 ## Brand status
 
 ### Blue Dot Technology
 
-81 active assets · 63 started · 2 approved
+84 active assets · 66 started · 2 approved
 
 | Record | Asset | State | Rights | Source | Notes |
 |---|---|---|---|---|---|
@@ -596,6 +599,9 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-FND-015 | Brand boundaries | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md`<br>`brands/blue-dot-technology/README.md`<br>`brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Claims we can/can’t make; no third-party marks; strategic sacrifice (§06). |
 | BD-FND-016 | Channel plan | 🟠 Concept | not applicable | `brands/blue-dot-technology/brand-voice.md`<br>`brands/blue-dot-technology/README.md` | Channel architecture decided (Brand Voice §12: shop, founder-led editorial, creator/satire; §14 channel-specific writing). Per-channel cadence and audience not written yet. |
 | BD-FND-017 | Measurement framework | 🟠 Concept | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Commercial, authority and educational metrics in the 2027 brief (§15). Baselines, targets and a reporting rhythm not set. |
+| BD-FND-018 | Taste library | 🟠 Concept | not applicable | `brands/blue-dot-technology/taste/README.md`<br>`brands/blue-dot-technology/taste/typography.md`<br>`brands/blue-dot-technology/../TASTE_LIBRARY.md` | Typography registers (declarative, editorial, documentary, functional) and eight proposed rules of taste. Other domains start when their first decision lands. |
+| BD-FND-019 | Design decision log | 🔵 In review | not applicable | `brands/blue-dot-technology/decisions/README.md`<br>`brands/blue-dot-technology/decisions/BD-TYPE-001.md` | BD-TYPE-001 accepted Dec 24, 2026: Anybody Black 900 for declarative display. Not yet in tokens.json (display is still Changa). |
+| BD-FND-020 | Rejection archive | 🟠 Concept | not applicable | `brands/blue-dot-technology/rejections/README.md`<br>`brands/blue-dot-technology/rejections/2026-12-24-serif-led-hero.md` | First entry logged; images not in the repo yet. |
 | BD-GFX-002 | Brand illustrations | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/KeepsakePoster`<br>`brands/blue-dot-technology/components/Chip3D` | Original object illustrations (chip, calculator, luggable, tower, Texas map). |
 | BD-GFX-003 | Mascots | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/toxic-tech/campaign-bible.md`<br>`brands/blue-dot-technology/campaigns/toxic-tech/README.md` | Toxic Tech campaign (planning): the Healed Millennial Mom and the Oil Barons. Character bible not in the repo yet. |
 | BD-GFX-008 | Repeating patterns | 🔵 In review | not applicable | `brands/blue-dot-technology/components/bundle.css` | Punch-card hole grid (.punch) |

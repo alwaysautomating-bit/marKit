@@ -18,8 +18,8 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 
 | Kind of work | Ready | Drafted | Missing | Blocking |
 |---|---:|---:|---:|---|
-| Brand system | 2 | 17 | 11 | — |
-| Campaign | 1 | 16 | 12 | Primary logo (IDN-001), Master layout grid (LAY-001) |
+| Brand system | 2 | 20 | 11 | — |
+| Campaign | 1 | 18 | 12 | Primary logo (IDN-001), Master layout grid (LAY-001) |
 | Ongoing content | 1 | 11 | 11 | Social avatar (IDN-016), Social grid (LAY-004) |
 | Website | 1 | 6 | 12 | Favicon (IDN-014) |
 | Sales | 1 | 5 | 10 | Master layout grid (LAY-001) |
@@ -40,6 +40,9 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Makes | ■ Ready | Tagline library `FND-013` | Writer & editor |  |
 | Makes | ◧ Drafted | Channel plan `FND-016` | Channels & ops |  |
 | Makes | ◧ Drafted | Measurement framework `FND-017` | Channels & ops | If needed. Needed before the first results report |
+| Makes | ◧ Drafted | Design decision log `FND-019` | Owner & strategy | Record decisions as they’re made, from day one |
+| Makes | ◧ Drafted | Taste library `FND-018` | Creative lead | If needed. Distill the decision log into rules of taste once there are a few |
+| Makes | ◧ Drafted | Rejection archive `FND-020` | Creative lead | If needed. Keep what didn’t make it, and why |
 | Makes | □ Missing | Master moodboard `RES-001` | Creative lead |  |
 | Makes | ◧ Drafted | Creative direction statement `RES-016` | Creative lead |  |
 | Makes | □ Missing | Primary logo `IDN-001` | Creative lead |  |
@@ -75,6 +78,7 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Before | ◧ Drafted | Messaging hierarchy `FND-011` | Writer & editor | Which brand message it carries |
 | Before | ◧ Drafted | Channel plan `FND-016` | Channels & ops | Where it will run |
 | Before | ◧ Drafted | Measurement framework `FND-017` | Channels & ops | If needed. How you’ll know it worked |
+| Before | ◧ Drafted | Taste library `FND-018` | Creative lead | If needed. Pick the register before the first draft |
 | Before | □ Missing | Primary logo `IDN-001` | Creative lead |  |
 | Before | ◧ Drafted | Color tokens `CLR-010` | Creative lead |  |
 | Before | ◧ Drafted | Type scale `TYP-008` | Creative lead |  |
@@ -96,6 +100,7 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Makes | ◧ Drafted | Community management guide `SOC-039` | Channels & ops | If needed. Campaigns draw comments; have the rules ready |
 | Makes | □ Missing | Campaign presentation `PRS-012` | Creative lead | If needed. To show the whole campaign in one place |
 | Makes | □ Missing | Campaign results report `CMP-018` | Channels & ops | Close the loop |
+| Makes | ◧ Drafted | Rejection archive `FND-020` | Creative lead | If needed. Log the rejected concepts and why |
 
 ### Blue Dot Technology · Ongoing content
 
@@ -180,8 +185,8 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 
 | Kind of work | Ready | Drafted | Missing | Blocking |
 |---|---:|---:|---:|---|
-| Brand system | 0 | 6 | 24 | — |
-| Campaign | 0 | 3 | 26 | Brand brief (FND-001), Brand boundaries (FND-015), Messaging hierarchy (FND-011), Channel plan (FND-016), Primary logo (IDN-001), Color tokens (CLR-010), Type scale (TYP-008), Master layout grid (LAY-001) |
+| Brand system | 0 | 6 | 27 | — |
+| Campaign | 0 | 3 | 28 | Brand brief (FND-001), Brand boundaries (FND-015), Messaging hierarchy (FND-011), Channel plan (FND-016), Primary logo (IDN-001), Color tokens (CLR-010), Type scale (TYP-008), Master layout grid (LAY-001) |
 | Ongoing content | 0 | 2 | 21 | Brand brief (FND-001), Brand boundaries (FND-015), Channel plan (FND-016), Social avatar (IDN-016), Color tokens (CLR-010), Social grid (LAY-004) |
 | Website | 0 | 2 | 17 | Brand brief (FND-001), Brand boundaries (FND-015), Messaging hierarchy (FND-011), Favicon (IDN-014), Design tokens (DSN-001) |
 | Sales | 0 | 3 | 13 | Brand brief (FND-001), Brand boundaries (FND-015), Master layout grid (LAY-001) |
@@ -202,6 +207,9 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Makes | ◧ Drafted | Tagline library `FND-013` | Writer & editor |  |
 | Makes | □ Missing | Channel plan `FND-016` | Channels & ops |  |
 | Makes | □ Missing | Measurement framework `FND-017` | Channels & ops | If needed. Needed before the first results report |
+| Makes | □ Missing | Design decision log `FND-019` | Owner & strategy | Record decisions as they’re made, from day one |
+| Makes | □ Missing | Taste library `FND-018` | Creative lead | If needed. Distill the decision log into rules of taste once there are a few |
+| Makes | □ Missing | Rejection archive `FND-020` | Creative lead | If needed. Keep what didn’t make it, and why |
 | Makes | □ Missing | Master moodboard `RES-001` | Creative lead |  |
 | Makes | □ Missing | Creative direction statement `RES-016` | Creative lead |  |
 | Makes | □ Missing | Primary logo `IDN-001` | Creative lead |  |
@@ -237,6 +245,7 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Before | □ Missing | Messaging hierarchy `FND-011` | Writer & editor | Which brand message it carries |
 | Before | □ Missing | Channel plan `FND-016` | Channels & ops | Where it will run |
 | Before | □ Missing | Measurement framework `FND-017` | Channels & ops | If needed. How you’ll know it worked |
+| Before | □ Missing | Taste library `FND-018` | Creative lead | If needed. Pick the register before the first draft |
 | Before | □ Missing | Primary logo `IDN-001` | Creative lead |  |
 | Before | □ Missing | Color tokens `CLR-010` | Creative lead |  |
 | Before | □ Missing | Type scale `TYP-008` | Creative lead |  |
@@ -258,6 +267,7 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Makes | □ Missing | Community management guide `SOC-039` | Channels & ops | If needed. Campaigns draw comments; have the rules ready |
 | Makes | □ Missing | Campaign presentation `PRS-012` | Creative lead | If needed. To show the whole campaign in one place |
 | Makes | □ Missing | Campaign results report `CMP-018` | Channels & ops | Close the loop |
+| Makes | □ Missing | Rejection archive `FND-020` | Creative lead | If needed. Log the rejected concepts and why |
 
 ### Local Hero · Ongoing content
 
@@ -342,8 +352,8 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 
 | Kind of work | Ready | Drafted | Missing | Blocking |
 |---|---:|---:|---:|---|
-| Brand system | 0 | 5 | 25 | — |
-| Campaign | 0 | 4 | 25 | Positioning statement (FND-005), Brand boundaries (FND-015), Channel plan (FND-016), Primary logo (IDN-001), Color tokens (CLR-010), Type scale (TYP-008), Master layout grid (LAY-001) |
+| Brand system | 0 | 5 | 28 | — |
+| Campaign | 0 | 4 | 27 | Positioning statement (FND-005), Brand boundaries (FND-015), Channel plan (FND-016), Primary logo (IDN-001), Color tokens (CLR-010), Type scale (TYP-008), Master layout grid (LAY-001) |
 | Ongoing content | 0 | 2 | 21 | Positioning statement (FND-005), Brand boundaries (FND-015), Channel plan (FND-016), Social avatar (IDN-016), Color tokens (CLR-010), Social grid (LAY-004) |
 | Website | 0 | 3 | 16 | Positioning statement (FND-005), Brand boundaries (FND-015), Favicon (IDN-014), Design tokens (DSN-001) |
 | Sales | 0 | 3 | 13 | Positioning statement (FND-005), Brand boundaries (FND-015), Master layout grid (LAY-001) |
@@ -364,6 +374,9 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Makes | □ Missing | Tagline library `FND-013` | Writer & editor |  |
 | Makes | □ Missing | Channel plan `FND-016` | Channels & ops |  |
 | Makes | □ Missing | Measurement framework `FND-017` | Channels & ops | If needed. Needed before the first results report |
+| Makes | □ Missing | Design decision log `FND-019` | Owner & strategy | Record decisions as they’re made, from day one |
+| Makes | □ Missing | Taste library `FND-018` | Creative lead | If needed. Distill the decision log into rules of taste once there are a few |
+| Makes | □ Missing | Rejection archive `FND-020` | Creative lead | If needed. Keep what didn’t make it, and why |
 | Makes | □ Missing | Master moodboard `RES-001` | Creative lead |  |
 | Makes | □ Missing | Creative direction statement `RES-016` | Creative lead |  |
 | Makes | □ Missing | Primary logo `IDN-001` | Creative lead |  |
@@ -399,6 +412,7 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Before | ◧ Drafted | Messaging hierarchy `FND-011` | Writer & editor | Which brand message it carries |
 | Before | □ Missing | Channel plan `FND-016` | Channels & ops | Where it will run |
 | Before | □ Missing | Measurement framework `FND-017` | Channels & ops | If needed. How you’ll know it worked |
+| Before | □ Missing | Taste library `FND-018` | Creative lead | If needed. Pick the register before the first draft |
 | Before | □ Missing | Primary logo `IDN-001` | Creative lead |  |
 | Before | □ Missing | Color tokens `CLR-010` | Creative lead |  |
 | Before | □ Missing | Type scale `TYP-008` | Creative lead |  |
@@ -420,6 +434,7 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Makes | □ Missing | Community management guide `SOC-039` | Channels & ops | If needed. Campaigns draw comments; have the rules ready |
 | Makes | □ Missing | Campaign presentation `PRS-012` | Creative lead | If needed. To show the whole campaign in one place |
 | Makes | □ Missing | Campaign results report `CMP-018` | Channels & ops | Close the loop |
+| Makes | □ Missing | Rejection archive `FND-020` | Creative lead | If needed. Log the rejected concepts and why |
 
 ### Range & Material · Ongoing content
 

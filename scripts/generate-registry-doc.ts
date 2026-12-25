@@ -118,7 +118,7 @@ out();
 out('### Added beyond the reference list');
 out();
 out('- `SOC-037` Profile bio and `SAL-016` Podcast guest pitch — markitABLE already generates these, so they are tracked here.');
-out('- `FND-016` Channel plan, `FND-017` Measurement framework, `SOC-038` Content calendar, `SOC-039` Community management guide, `CMP-017` Campaign brief and `CMP-018` Campaign results report — added so campaign and ongoing work checklists have nothing missing (see `brands/MARKETING_WORK_MAP.md`).');
+out('- `FND-016` Channel plan, `FND-017` Measurement framework, `SOC-038` Content calendar, `SOC-039` Community management guide, `CMP-017` Campaign brief, `CMP-018` Campaign results report, `FND-018` Taste library, `FND-019` Design decision log and `FND-020` Rejection archive — added so campaign and ongoing work checklists have nothing missing (see `brands/MARKETING_WORK_MAP.md` and `brands/TASTE_LIBRARY.md`).');
 out();
 
 // ---- Brand status -------------------------------------------------------

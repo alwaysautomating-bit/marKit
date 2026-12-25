@@ -129,6 +129,9 @@ const foundations = defineCategory('FND', [
   ['Brand boundaries', 'What the brand will and won’t do'],
   ['Channel plan', 'Which channels, what each is for, who it speaks to, cadence', { launch: true }],
   ['Measurement framework', 'Goals, KPIs, baselines and how results are reported'],
+  ['Taste library', 'Why certain choices are preferred, by domain and register, and when to choose differently', { formats: ['MD'], dependsOn: ['FND-019'] }],
+  ['Design decision log', 'One record per decision: previous and selected treatment, rationale, scope, when to reconsider', { formats: ['MD'] }],
+  ['Rejection archive', 'What was rejected, the selected alternative, the reasoning and the context', { formats: ['MD', 'PNG'], dependsOn: ['FND-019'] }],
 ]);
 
 /* ------------------------------------------------------------------ */

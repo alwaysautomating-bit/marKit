@@ -90,6 +90,7 @@ Every piece needs, at minimum: the voice doc (FND-012), the claims table (FND-01
 brands/
   BRAND_ARCHITECTURE.md          org: how the brands relate
   MARKETING_WORK_MAP.md          org: this page
+  TASTE_LIBRARY.md               org: the taste library framework
   blue-dot-technology/           brand (project: Blue Dot Dallas)
     README.md                    brand rules: content, names, voice by channel, visual system
     brand-voice.md               voice (governs)
@@ -97,7 +98,10 @@ brands/
     campaign-platform.md         lines, claims, decisions
     marketing-strategy-brief-2027.md
     story-as-marketing.md, material-campaigns.md
-    tokens.json, tokens.css      color, type, spacing
+    tokens.json, tokens.css      color, type, spacing (what)
+    taste/                       why: registers and rules of taste, one file per domain
+    decisions/                   decision log, one record per decision (BD-TYPE-001…)
+    rejections/                  what was rejected, the alternative and the reasoning
     components/, api/, assets/   design system and images
     campaigns/<campaign>/        README.md (index, status) + brief + campaign assets
     content/                     always-on content: README.md (index, review), drafts/, video kit
@@ -114,6 +118,7 @@ Conventions to keep:
 - **One folder per campaign**, with a `README.md` that indexes it and says what's open.
 - **Brand rules live at the brand root**; a campaign links to them instead of copying them.
 - **Content that isn't part of a campaign** goes in `content/`, so it's clear what's always-on.
+- **Decisions get written down once.** A choice that will come up again gets a decision record; a rejected draft gets a rejection entry. Agents read `taste/` before drafting. See `TASTE_LIBRARY.md`.
 - **A registry record points at files, not the other way round.** When a file covers an asset, add it to that record's sources.
 
 ## Marketing work and who does it

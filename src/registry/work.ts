@@ -90,6 +90,9 @@ const HAT_OVERRIDES: Record<string, HatId> = {
   'FND-013': 'writer', // Tagline library
   'FND-016': 'ops', // Channel plan
   'FND-017': 'ops', // Measurement framework
+  'FND-018': 'creative', // Taste library
+  'FND-019': 'owner', // Design decision log
+  'FND-020': 'creative', // Rejection archive
   // Rights and licenses.
   'TYP-012': 'ops', // Font licensing registry
   'PHO-021': 'ops', // Image rights registry
@@ -159,6 +162,9 @@ export const KITS: Kit[] = [
       ...CORE,
       item('FND-003'), item('FND-008'), item('FND-011'), item('FND-013'), item('FND-016'),
       opt('FND-017', 'Needed before the first results report'),
+      item('FND-019', 'Record decisions as they’re made, from day one'),
+      opt('FND-018', 'Distill the decision log into rules of taste once there are a few'),
+      opt('FND-020', 'Keep what didn’t make it, and why'),
       item('RES-001'), item('RES-016'),
       item('IDN-001'), item('IDN-003'), item('IDN-005'), item('IDN-014'), item('IDN-016'),
       item('CLR-001'), item('CLR-004'), item('CLR-010'),
@@ -179,6 +185,7 @@ export const KITS: Kit[] = [
       item('FND-011', 'Which brand message it carries'),
       item('FND-016', 'Where it will run'),
       opt('FND-017', 'How you’ll know it worked'),
+      opt('FND-018', 'Pick the register before the first draft'),
       item('IDN-001'), item('CLR-010'), item('TYP-008'), item('LAY-001'),
     ],
     produces: [
@@ -195,6 +202,7 @@ export const KITS: Kit[] = [
       opt('SOC-039', 'Campaigns draw comments; have the rules ready'),
       opt('PRS-012', 'To show the whole campaign in one place'),
       item('CMP-018', 'Close the loop'),
+      opt('FND-020', 'Log the rejected concepts and why'),
     ],
   },
   {
