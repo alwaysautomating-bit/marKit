@@ -564,7 +564,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 
 ### Blue Dot Technology
 
-84 active assets · 66 started · 2 approved
+84 active assets · 66 started · 3 approved
 
 | Record | Asset | State | Rights | Source | Notes |
 |---|---|---|---|---|---|
@@ -600,7 +600,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-FND-016 | Channel plan | 🟠 Concept | not applicable | `brands/blue-dot-technology/brand-voice.md`<br>`brands/blue-dot-technology/README.md` | Channel architecture decided (Brand Voice §12: shop, founder-led editorial, creator/satire; §14 channel-specific writing). Per-channel cadence and audience not written yet. |
 | BD-FND-017 | Measurement framework | 🟠 Concept | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Commercial, authority and educational metrics in the 2027 brief (§15). Baselines, targets and a reporting rhythm not set. |
 | BD-FND-018 | Taste library | 🟠 Concept | not applicable | `brands/blue-dot-technology/taste/README.md`<br>`brands/blue-dot-technology/taste/typography.md`<br>`brands/blue-dot-technology/../TASTE_LIBRARY.md` | Typography registers (declarative, editorial, documentary, functional) and eight proposed rules of taste. Other domains start when their first decision lands. |
-| BD-FND-019 | Design decision log | 🔵 In review | not applicable | `brands/blue-dot-technology/decisions/README.md`<br>`brands/blue-dot-technology/decisions/BD-TYPE-001.md` | BD-TYPE-001 accepted Dec 24, 2026: Anybody Black 900 for declarative display. Not yet in tokens.json (display is still Changa). |
+| BD-FND-019 | Design decision log | 🔵 In review | not applicable | `brands/blue-dot-technology/decisions/README.md`<br>`brands/blue-dot-technology/decisions/BD-TYPE-001.md` | BD-TYPE-001 accepted Dec 24, 2026: Anybody Black 900 for declarative display. In tokens since Dec 25, 2026 (display Anybody 900, sans Be Vietnam Pro). |
 | BD-FND-020 | Rejection archive | 🟠 Concept | not applicable | `brands/blue-dot-technology/rejections/README.md`<br>`brands/blue-dot-technology/rejections/2026-12-24-serif-led-hero.md` | First entry logged; images not in the repo yet. |
 | BD-GFX-002 | Brand illustrations | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/KeepsakePoster`<br>`brands/blue-dot-technology/components/Chip3D` | Original object illustrations (chip, calculator, luggable, tower, Texas map). |
 | BD-GFX-003 | Mascots | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/toxic-tech/campaign-bible.md`<br>`brands/blue-dot-technology/campaigns/toxic-tech/README.md` | Toxic Tech campaign (planning): the Healed Millennial Mom and the Oil Barons. Character bible not in the repo yet. |
@@ -642,9 +642,9 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-SOC-035 | LinkedIn document carousels | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/toxic-tech/carousel-posts-overview.png`<br>`brands/blue-dot-technology/campaigns/toxic-tech/README.md` | Four Toxic Tech carousels (19 slides). Source files not in the repo. |
 | BD-SOC-038 | Content calendar | ⬜ Not started | not applicable |  |  |
 | BD-SOC-039 | Community management guide | 🔵 In review | not applicable | `brands/blue-dot-technology/communication-pushback-guide.md` | Communication & Pushback Guide v1.1: five comment modes, the Blue-Box Stop, accountability boundary. |
-| BD-TYP-001 | Primary display typeface | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json` | Changa (poster display) |
+| BD-TYP-001 | Primary display typeface | ✅ Approved | not applicable | `brands/blue-dot-technology/tokens.json`<br>`brands/blue-dot-technology/decisions/BD-TYPE-001.md`<br>`brands/blue-dot-technology/taste/typography.md` | Anybody Black 900, uppercase, slightly tightened. BD-TYPE-001, accepted Dec 24, 2026. |
 | BD-TYP-002 | Secondary display typeface | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json` | Instrument Serif |
-| BD-TYP-003 | Body typeface | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json` | Lora / Public Sans |
+| BD-TYP-003 | Body typeface | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json` | Lora (editorial reading) / Be Vietnam Pro (functional) |
 | BD-TYP-005 | Monospace typeface | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json` | JetBrains Mono |
 | BD-TYP-008 | Type scale | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.css` |  |
 | BD-TYP-012 | Font licensing registry | ⬜ Not started | not applicable |  |  |

@@ -2,7 +2,7 @@
 
 Four registers. Each typeface has a job and a feeling; pick by the job the piece is doing.
 
-> **Token status:** this repo's `tokens.json` still sets display to Changa and functional sans to Public Sans. BD-TYPE-001 moves display to Anybody Black, and this library names Be Vietnam Pro as the functional face. Until the tokens are updated, the faces below are the decision and the tokens are behind it.
+> **Token status:** in `tokens.json` since December 25, 2026. Display is Anybody (900 for posters) and functional sans is Be Vietnam Pro. Changa and Public Sans were the previous faces.
 
 ## Declarative
 

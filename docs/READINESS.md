@@ -18,7 +18,7 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 
 | Kind of work | Ready | Drafted | Missing | Blocking |
 |---|---:|---:|---:|---|
-| Brand system | 2 | 20 | 11 | — |
+| Brand system | 3 | 19 | 11 | — |
 | Campaign | 1 | 18 | 12 | Primary logo (IDN-001), Master layout grid (LAY-001) |
 | Ongoing content | 1 | 11 | 11 | Social avatar (IDN-016), Social grid (LAY-004) |
 | Website | 1 | 6 | 12 | Favicon (IDN-014) |
@@ -53,7 +53,7 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Makes | ◧ Drafted | Primary palette `CLR-001` | Creative lead |  |
 | Makes | ◧ Drafted | Neutral palette `CLR-004` | Creative lead |  |
 | Makes | ◧ Drafted | Color tokens `CLR-010` | Creative lead |  |
-| Makes | ◧ Drafted | Primary display typeface `TYP-001` | Creative lead |  |
+| Makes | ■ Ready | Primary display typeface `TYP-001` | Creative lead |  |
 | Makes | ◧ Drafted | Body typeface `TYP-003` | Creative lead |  |
 | Makes | ◧ Drafted | Type scale `TYP-008` | Creative lead |  |
 | Makes | □ Missing | Font licensing registry `TYP-012` | Channels & ops |  |

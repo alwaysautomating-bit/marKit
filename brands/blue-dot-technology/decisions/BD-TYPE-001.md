@@ -13,7 +13,7 @@ reconsider_when: The intended emotional register is intimate, reflective or lite
 supersedes: null
 superseded_by: null
 rejections: [2026-12-24-serif-led-hero]
-implemented_in_tokens: false
+implemented_in_tokens: 2026-12-25
 ---
 
 # BD-TYPE-001: Declarative display typography
@@ -38,4 +38,8 @@ Serif stays for its own register: personal narratives, long-form editorial and a
 
 ## Implementation
 
-Not yet in this repo's tokens. `tokens.json` still sets `type.families.display` to Changa. Updating it is a one-line change (the brand README already names display as the one face that can be swapped), and every poster component picks it up.
+In `tokens.json` and `tokens.css` since December 25, 2026:
+
+- `type.families.display`: Changa → **Anybody**. Poster styles (`poster-xl`, `poster-l`, `poster-m`) go from weight 800 to **900**, with tracking tightened to -0.02em, -0.015em and -0.01em.
+- `type.families.sans`: Public Sans → **Be Vietnam Pro**, the functional face named in [`../taste/typography.md`](../taste/typography.md).
+- `components/bundle.css` (`.dp`) and every component preview load the new faces.
