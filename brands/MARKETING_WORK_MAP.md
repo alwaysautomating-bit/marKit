@@ -1,6 +1,6 @@
 # Marketing work map
 
-What each level of work needs, where its files live, and who does it. Built from the asset registry (`src/registry/catalog.ts`, 302 assets in 17 categories) and the files already in this repo.
+What each level of work needs, where its files live, and who does it. Built from the asset registry (`src/registry/catalog.ts`, 317 assets in 18 categories) and the files already in this repo.
 
 The registry knows each category's **layer** (foundation, creative, applied) and what it **depends on**. On top of that, `src/registry/work.ts` adds two things: a **hat** (who owns each asset) and **kits** (what each kind of work needs). The app's **Readiness** tab checks every kit against a brand's records live, and `npm run registry:doc` writes the same check to `docs/READINESS.md`.
 
@@ -37,6 +37,7 @@ The brand system is the foundation and creative layers. Nothing applied should s
 | Brand brief, mission, positioning, audiences | FND-001, 003, 005, 008 | `marketing-strategy-brief-2027.md` |
 | Messaging, voice and tone, taglines | FND-011, 012, 013 | `brand-voice.md`, `campaign-platform.md` |
 | Claims and boundaries | FND-015 | `campaign-platform.md` (claims table) |
+| Marketing strategy: objectives, segments, offers, go-to-market, channels, roadmap, budget, measurement | STR-001 to 014 | `marketing-strategy-brief-2027.md` (each piece links its section; gaps: targets, budget, content pillars, months for the roadmap) |
 | Creative direction | RES-001, RES-016 | `README.md` (visual rules), `assets/` |
 | Logo suite | IDN-001, 003, 005, 014, 016 | `assets/` |
 | Color and type | CLR-001, 004, 010 · TYP-001, 003, 008, 012 | `tokens.json`, `tokens.css` |
@@ -50,7 +51,7 @@ A campaign needs the brand system, plus its own layer:
 
 | Need | Registry | Toxic Tech file |
 | --- | --- | --- |
-| Campaign brief: idea, audience, objective, devices, arguments | (no code; see Gaps) | `campaigns/toxic-tech/campaign-bible.md` |
+| Campaign brief: idea, audience, objective, devices, arguments | CMP-017 (needs segment priorities, channel plan, roadmap and measurement from STR) | `campaigns/toxic-tech/campaign-bible.md` |
 | Index and status | (no code) | `campaigns/toxic-tech/README.md` |
 | Campaign identity: key visual, look, wordmark | CMP-001, 002, 003 | Not started |
 | Campaign palette and specialty type, if the look departs from the brand | CLR-005, TYP-007 | Not started |
@@ -66,7 +67,8 @@ Every piece needs, at minimum: the voice doc (FND-012), the claims table (FND-01
 
 | Category | Layer | Mostly at | Depends on |
 | --- | --- | --- | --- |
-| FND Brand foundations (15) | Foundation | Brand | none |
+| FND Brand foundations (18) | Foundation | Brand | none |
+| STR Marketing strategy (14) | Foundation | Brand, yearly | FND |
 | RES Creative research (17) | Foundation | Brand; campaigns borrow | FND |
 | IDN Logo & identity (17) | Creative | Brand (IDN-013 parent lockup is org) | FND, RES |
 | CLR Color (11) | Creative | Brand; CLR-005 is campaign | RES |
@@ -78,7 +80,7 @@ Every piece needs, at minimum: the voice doc (FND-012), the claims table (FND-01
 | MOT Motion & sound (11) | Creative | Brand; kinetic type per campaign | FND, IDN |
 | WEB Website (19) | Applied | Brand; WEB-011 landing page is campaign | FND, DSN, PHO |
 | SOC Social (37) | Applied | Brand (profiles, recurring formats); posts are pieces | FND, IDN, LAY |
-| CMP Campaign & advertising (16) | Applied | Campaign | FND, IDN, LAY |
+| CMP Campaign & advertising (18) | Applied | Campaign | FND, STR, IDN, LAY |
 | SAL Sales (16) | Applied | Brand | FND, LAY |
 | EDT Editorial (15) | Applied | Brand or publication | FND, TYP, LAY |
 | PHY Physical (22) | Applied | Brand; merch and banners often campaign | IDN, CLR, GFX |
@@ -179,7 +181,8 @@ Closed:
 
 - **Role:** every asset has a hat.
 - **Scope:** the kits say what each kind of work needs, so the app can show what a campaign needs.
-- **Missing entries**, now in the registry: channel plan (FND-016), measurement framework (FND-017), content calendar (SOC-038), community management guide (SOC-039), campaign brief (CMP-017), campaign results report (CMP-018).
+- **Strategy:** category 18, Marketing strategy (STR-001 to 014), each piece with the question it answers. A piece can't be approved until its answer is written. Channel plan and measurement framework moved here (FND-016 → STR-009, FND-017 → STR-013).
+- **Missing entries**, now in the registry: content calendar (SOC-038), community management guide (SOC-039), campaign brief (CMP-017), campaign results report (CMP-018).
 
 Still open:
 

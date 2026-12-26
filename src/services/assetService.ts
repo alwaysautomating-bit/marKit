@@ -88,7 +88,7 @@ Return the registry assets the pile has real material for. Rules:
 }
 
 export interface DraftRequest {
-  asset: CandidateAsset & { group?: string; variants?: string[]; formats?: string[]; visual: boolean };
+  asset: CandidateAsset & { group?: string; variants?: string[]; formats?: string[]; visual: boolean; question?: string };
   brand: { name: string; positioning?: string; lines?: { label: string; text: string }[]; voice?: string };
   notes: SourceNote[];
   existing?: string;
@@ -104,7 +104,7 @@ export async function draftAsset(req: DraftRequest): Promise<{ body: string; gap
   ]
     .filter(Boolean)
     .join('\n\n');
-  const assetBlock = `ASSET: ${asset.code} ${asset.name}\nPurpose: ${asset.purpose}${asset.variants?.length ? `\nVariants: ${asset.variants.join(', ')}` : ''}${asset.formats?.length ? `\nFormats: ${asset.formats.join(', ')}` : ''}`;
+  const assetBlock = `ASSET: ${asset.code} ${asset.name}\nPurpose: ${asset.purpose}${asset.question ? `\nThe question it must answer, directly and first: ${asset.question}` : ''}${asset.variants?.length ? `\nVariants: ${asset.variants.join(', ')}` : ''}${asset.formats?.length ? `\nFormats: ${asset.formats.join(', ')}` : ''}`;
   const response = await ai.models.generateContent({
     model,
     contents: `${brandBlock}\n\n${assetBlock}\n\n${req.existing ? `CURRENT DRAFT (improve it, keep what works):\n${req.existing}\n\n` : ''}SOURCE NOTES:\n${notesBlock(req.notes)}`,

@@ -54,8 +54,19 @@ const TRIGGERS: [RegExp, string][] = [
   [/\b(colou?rs?|palette)\b/, 'CLR-001'],
   [/\b(fonts?|typeface|typography)\b/, 'TYP-001'],
   [/\b(photos?|photography|headshots?)\b/, 'PHO-001'],
-  [/\b(metrics|kpis?|measure|analytics)\b/, 'FND-017'],
-  [/\bchannels?\b/, 'FND-016'],
+  [/\b(metrics|kpis?|measure|analytics|targets?)\b/, 'STR-013'],
+  [/\bchannels?\b/, 'STR-009'],
+  [/\b(goals?|objectives?|revenue target|this year)\b/, 'STR-001'],
+  [/\b(why now|trend|market is|shift in)\b/, 'STR-002'],
+  [/\b(competitors?|competition|alternatives?|versus|vs\.?)\b/, 'STR-003'],
+  [/\b(segments?|who first|priority audience|go after)\b/, 'STR-004'],
+  [/\b(won't do|not going to|say no to|sacrifice)\b/, 'STR-005'],
+  [/\b(offers?|packages?|tiers?|services we sell)\b/, 'STR-006'],
+  [/\b(proof|evidence|substantiat\w*)\b/, 'STR-007'],
+  [/\b(go[- ]to[- ]market|funnel|how people find|lead gen|outreach)\b/, 'STR-008'],
+  [/\b(pillars?|themes?|recurring topics?)\b/, 'STR-010'],
+  [/\b(roadmap|campaigns? (this|next) (year|quarter)|q[1-4])\b/, 'STR-011'],
+  [/\b(budget|spend|hours|resourcing|hire)\b/, 'STR-012'],
 ];
 
 const STOP = new Set(['and', 'the', 'for', 'with', 'page', 'pages', 'posts', 'assets', 'library', 'template', 'guide', 'suite', 'brand', 'system']);
@@ -162,6 +173,7 @@ export async function aiDraft(def: AssetDefinition, notes: Note[], brand: BrandC
       variants: def.requiredVariants,
       formats: def.requiredFormats,
       visual: isVisual(def),
+      question: def.question,
     },
     brand,
     notes: sourceNotes(notes),
@@ -170,11 +182,22 @@ export async function aiDraft(def: AssetDefinition, notes: Note[], brand: BrandC
 }
 
 /** A no-AI starting point: the asset's outline with the source notes pasted under it. */
+/** The annual plan, assembled from whatever strategy drafts exist. */
+export function assemblePlan(drafts: Record<string, { body: string }>): { body: string; missing: string[] } {
+  const pieces = ASSET_DEFINITIONS.filter((d) => d.category === 'STR' && d.question);
+  const missing = pieces.filter((d) => !drafts[d.code]?.body.trim()).map((d) => d.name);
+  const sections = pieces.map((d) => {
+    const body = drafts[d.code]?.body.trim().replace(/^#\s.*\n+/, '');
+    return `## ${d.name}\n\n*${d.question}*\n\n${body || '[TBD: not written yet]'}`;
+  });
+  return { body: `# Annual marketing plan\n\n${sections.join('\n\n')}\n`, missing };
+}
+
 export function scaffoldDraft(def: AssetDefinition, notes: Note[]): string {
   const sources = notes
     .map((n) => `### From ${n.title ?? (n.source === 'chat' ? 'a chat thread' : 'a note')} · ${new Date(n.createdAt).toLocaleDateString()}\n\n${n.content.trim()}`)
     .join('\n\n');
-  return `# ${def.name}\n\n> ${def.purpose}\n\n## Draft\n\n[Write the ${isVisual(def) ? 'production brief' : 'asset'} here, pulling from the notes below.]\n\n## Source notes\n\n${sources || '_No notes picked yet._'}\n`;
+  return `# ${def.name}\n\n> ${def.question ?? def.purpose}\n\n## Draft\n\n[Write the ${isVisual(def) ? 'production brief' : 'asset'} here, pulling from the notes below.]\n\n## Source notes\n\n${sources || '_No notes picked yet._'}\n`;
 }
 
 // ---------------------------------------------------------------- uploads

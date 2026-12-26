@@ -44,6 +44,8 @@ export function AssetDetail({ project, record, records, docPaths, onClose, onOve
   const [version, setVersion] = useState(record.version);
   const [notes, setNotes] = useState(record.notes ?? '');
   const [showAllUsedBy, setShowAllUsedBy] = useState(false);
+  /** Strategy pieces need a written answer (a draft) before approval. */
+  const needsAnswer = !!def?.question && !project.drafts?.[record.definitionCode]?.body.trim();
 
   const byCode = new Map(records.map((r) => [r.definitionCode, r]));
   const dependsOn = (def?.dependsOn ?? []).map((c) => DEFINITIONS_BY_CODE.get(c)).filter(Boolean) as AssetDefinition[];
@@ -84,6 +86,9 @@ export function AssetDetail({ project, record, records, docPaths, onClose, onOve
       </div>
 
       {def?.purpose && <p className="mt-4 text-sm leading-relaxed text-ink/70">{def.purpose}</p>}
+      {def?.question && (
+        <p className="mt-3 border-l-2 border-accent pl-3 font-serif text-base italic leading-snug">{def.question}</p>
+      )}
 
       <section className="mt-6 space-y-4 border-t border-ink/10 pt-6">
         <div className="flex items-center justify-between">
@@ -107,10 +112,13 @@ export function AssetDetail({ project, record, records, docPaths, onClose, onOve
                 key={s}
                 role="radio"
                 aria-checked={record.approvalState === s}
+                disabled={s === 'approved' && needsAnswer && record.approvalState !== 'approved'}
+                title={s === 'approved' && needsAnswer ? 'Write the answer before approving' : undefined}
                 onClick={() => onOverride({ approvalState: s })}
                 className={cn(
                   'flex items-center gap-2 border px-3 py-2 text-left text-[10px] font-bold uppercase tracking-widest transition-colors',
                   record.approvalState === s ? 'border-ink bg-ink text-paper' : 'border-ink/15 hover:border-ink',
+                  'disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:border-ink/15',
                 )}
               >
                 <span className={cn('h-2 w-2 shrink-0', STATE_FILL[s], record.approvalState === s && s === 'approved' && 'bg-paper')} />
@@ -118,6 +126,14 @@ export function AssetDetail({ project, record, records, docPaths, onClose, onOve
               </button>
             ))}
           </div>
+          {needsAnswer && (
+            <p className="mt-2 text-[11px] text-ink/55">
+              Can’t be approved until the answer is written.{' '}
+              <a href={href({ name: 'project', projectId: project.id, tab: 'capture', sub: record.definitionCode })} className="underline hover:text-accent">
+                Write it
+              </a>
+            </p>
+          )}
         </div>
 
         <label className="block">

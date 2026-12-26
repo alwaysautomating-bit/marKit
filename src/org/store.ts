@@ -4,6 +4,7 @@
  */
 import type { Project as LegacyProject } from '../types';
 import { ORG_ID, ORG_NAME, SEED_ORDER, SEEDS } from './seed';
+import { CODE_MOVES } from '../registry';
 import type { OrgProject, OrgState, SeedKey, StarterSet, Workspace } from './types';
 
 export const STORAGE_KEY = 'markitable-org-v1';
@@ -118,6 +119,25 @@ export function migrate(legacy: LegacyProject[], now = Date.now()): OrgState {
   };
 }
 
+/** Carry saved edits and drafts on retired codes over to their new codes. */
+export function moveCodes(state: OrgState): OrgState {
+  const move = <T,>(rec: Record<string, T> | undefined): Record<string, T> | undefined => {
+    if (!rec || !Object.keys(CODE_MOVES).some((old) => old in rec)) return rec;
+    const out = { ...rec };
+    for (const [from, to] of Object.entries(CODE_MOVES)) {
+      if (from in out) {
+        if (!(to in out)) out[to] = out[from];
+        delete out[from];
+      }
+    }
+    return out;
+  };
+  return {
+    ...state,
+    projects: state.projects.map((p) => ({ ...p, registryOverrides: move(p.registryOverrides)!, drafts: move(p.drafts) })),
+  };
+}
+
 export function isOrgState(value: unknown): value is OrgState {
   const v = value as OrgState;
   return (
@@ -144,7 +164,7 @@ export function loadState(storage: Storage = window.localStorage): OrgState {
     const raw = storage.getItem(STORAGE_KEY);
     if (raw) {
       const parsed = JSON.parse(raw);
-      if (isOrgState(parsed)) return addNewSeeds(parsed);
+      if (isOrgState(parsed)) return addNewSeeds(moveCodes(parsed));
       console.error('Stored org data is not in the expected format; starting from migration.');
     }
   } catch (error) {

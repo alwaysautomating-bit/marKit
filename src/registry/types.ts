@@ -66,6 +66,7 @@ export type AssetFormat =
 
 export type CategoryCode =
   | 'FND'
+  | 'STR'
   | 'RES'
   | 'IDN'
   | 'CLR'
@@ -84,7 +85,7 @@ export type CategoryCode =
   | 'PRS';
 
 export interface AssetCategory {
-  /** 01–17, matches the order of the master inventory. */
+  /** 01–17 from the master inventory; 18 (strategy) added after. */
   number: number;
   code: CategoryCode;
   name: string;
@@ -103,6 +104,8 @@ export interface AssetDefinition {
   name: string;
   /** What the asset is for / what it contains. */
   purpose: string;
+  /** The question this asset answers. It can't be approved until the answer is written. */
+  question?: string;
   /** Specific asset codes this depends on, beyond the category defaults. */
   dependsOn?: string[];
   requiredVariants?: AssetVariant[];

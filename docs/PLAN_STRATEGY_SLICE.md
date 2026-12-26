@@ -1,6 +1,6 @@
 # Plan: the strategy slice
 
-Status: proposed, December 26, 2026. Input: the State of Everything registry v0.3 (Python CLI, `state-of-everything-registry-v0.3.zip`) built in another thread, compared against marKit as of commit `92b6a27`.
+Status: step 1 built December 26, 2026; step 2 next. Input: the State of Everything registry v0.3 (Python CLI, `state-of-everything-registry-v0.3.zip`) built in another thread, compared against marKit as of commit `92b6a27`.
 
 ## What the State of Everything (SOE) v0.3 is
 

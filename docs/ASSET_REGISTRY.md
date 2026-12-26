@@ -15,11 +15,12 @@ It is deliberately broader than any one brand’s launch needs: each brand activ
 
 ## App capability summary
 
-**4** generated · **4** partial · **297** not yet built · **305** total · **36** launch-critical
+**4** generated · **4** partial · **309** not yet built · **317** total · **41** launch-critical
 
 | # | Category | Layer | Assets | ✅ | 🟡 | ⬜ |
 |---|---|---|---:|---:|---:|---:|
-| 01 | [Brand foundations](#1-fnd) | foundation | 20 | 2 | 1 | 17 |
+| 01 | [Brand foundations](#1-fnd) | foundation | 18 | 2 | 1 | 15 |
+| 18 | [Marketing strategy](#18-str) | foundation | 14 | 0 | 0 | 14 |
 | 02 | [Creative research & art direction](#2-res) | foundation | 17 | 0 | 0 | 17 |
 | 03 | [Logo & identity suite](#3-idn) | creative | 17 | 0 | 0 | 17 |
 | 04 | [Color system](#4-clr) | creative | 11 | 0 | 0 | 11 |
@@ -59,11 +60,33 @@ It is deliberately broader than any one brand’s launch needs: each brand activ
 | [x] | FND-013 | Tagline library ★ | Permanent and situational taglines |  | MD, PDF |  | ✅ Generates<br><sub>`kit.coreMessaging.taglineOptions`</sub> |
 | [ ] | FND-014 | Creative manifesto | Creative philosophy |  | MD, PDF |  | ⬜ Planned |
 | [ ] | FND-015 | Brand boundaries | What the brand will and won’t do |  | MD, PDF |  | ⬜ Planned |
-| [ ] | FND-016 | Channel plan ★ | Which channels, what each is for, who it speaks to, cadence |  | MD, PDF |  | ⬜ Planned |
-| [ ] | FND-017 | Measurement framework | Goals, KPIs, baselines and how results are reported |  | MD, PDF |  | ⬜ Planned |
 | [ ] | FND-018 | Taste library | Why certain choices are preferred, by domain and register, and when to choose differently |  | MD | FND-019 | ⬜ Planned |
 | [ ] | FND-019 | Design decision log | One record per decision: previous and selected treatment, rationale, scope, when to reconsider |  | MD |  | ⬜ Planned |
 | [ ] | FND-020 | Rejection archive | What was rejected, the selected alternative, the reasoning and the context |  | MD, PNG | FND-019 | ⬜ Planned |
+
+<a id="18-str"></a>
+## 18. Marketing strategy `STR`
+
+*Layer 1 · Brand foundations* — The brand-level plan, updated about once a year. Foundations say who you are; strategy says how you will win. Campaigns, social, web and sales depend on it.
+
+Category depends on: Brand foundations
+
+| | Code | Asset | Purpose | Variants | Formats | Depends on | App |
+|---|---|---|---|---|---|---|---|
+| [ ] | STR-001 | Business objectives ★ | What marketing has to deliver: revenue, validation, authority |  | MD, PDF | FND-001 | ⬜ Planned |
+| [ ] | STR-002 | Market thesis | What is changing and why now |  | MD, PDF | FND-001 | ⬜ Planned |
+| [ ] | STR-003 | Competitive landscape | Who else, and how you are different |  | MD, PDF | STR-002 | ⬜ Planned |
+| [ ] | STR-004 | Segment priorities ★ | Which audiences first, ranked |  | MD, PDF | FND-008, STR-001 | ⬜ Planned |
+| [ ] | STR-005 | Strategic sacrifice | What you will not do or chase |  | MD, PDF | FND-015, STR-001 | ⬜ Planned |
+| [ ] | STR-006 | Offer architecture ★ | What you sell and how the offers ladder |  | MD, PDF | FND-005, STR-004 | ⬜ Planned |
+| [ ] | STR-007 | Proof library | Claims you can stand behind, with evidence |  | MD, PDF | STR-006, FND-015 | ⬜ Planned |
+| [ ] | STR-008 | Go-to-market path | How someone finds, tries and buys |  | MD, PDF | STR-004, STR-006 | ⬜ Planned |
+| [ ] | STR-009 | Channel plan ★ | Where you show up, what each channel is for, and cadence |  | MD, PDF | STR-008 | ⬜ Planned |
+| [ ] | STR-010 | Content pillars | The recurring themes you are known for |  | MD, PDF | FND-011, STR-009 | ⬜ Planned |
+| [ ] | STR-011 | Campaign roadmap ★ | Which campaigns run when, across the year |  | MD, PDF | STR-009, STR-006, STR-010 | ⬜ Planned |
+| [ ] | STR-012 | Budget and resourcing | Money, time, and who wears which hat |  | MD, PDF | STR-001, STR-009 | ⬜ Planned |
+| [ ] | STR-013 | Measurement framework ★ | What you track, with targets and review dates |  | MD, PDF | STR-001, STR-009 | ⬜ Planned |
+| [ ] | STR-014 | Annual marketing plan | One-page roll-up of the strategy pieces |  | MD, PDF | STR-001, STR-004, STR-006, STR-009, STR-011, STR-012, STR-013 | ⬜ Planned |
 
 <a id="2-res"></a>
 ## 02. Creative research & art direction `RES`
@@ -383,7 +406,7 @@ Category depends on: Brand foundations, Logo & identity suite, Composition & lay
 
 *Layer 3 · Applied marketing deliverables* — Campaign identity and paid, owned and outdoor placements.
 
-Category depends on: Brand foundations, Logo & identity suite, Composition & layout system
+Category depends on: Brand foundations, Marketing strategy, Logo & identity suite, Composition & layout system
 
 | | Code | Asset | Purpose | Variants | Formats | Depends on | App |
 |---|---|---|---|---|---|---|---|
@@ -403,8 +426,8 @@ Category depends on: Brand foundations, Logo & identity suite, Composition & lay
 | [ ] | CMP-014 | Campaign landing page | Conversion |  | FIGMA, HTML | WEB-011 | ⬜ Planned |
 | [ ] | CMP-015 | Campaign email suite | Distribution |  | HTML |  | ⬜ Planned |
 | [ ] | CMP-016 | Campaign motion graphics | Video and animation |  | MP4 |  | ⬜ Planned |
-| [ ] | CMP-017 | Campaign brief | Idea, audience, objective, devices, arguments, timing |  | MD, PDF |  | ⬜ Planned |
-| [ ] | CMP-018 | Campaign results report | What ran, what it did against the measurement framework |  | MD, PDF | FND-017 | ⬜ Planned |
+| [ ] | CMP-017 | Campaign brief | One page per campaign: objective, audience, idea, message, channels, timing |  | MD, PDF | STR-004, STR-009, STR-011, STR-013 | ⬜ Planned |
+| [ ] | CMP-018 | Campaign results report | What ran, what it did against the measurement framework |  | MD, PDF | STR-013 | ⬜ Planned |
 
 <a id="13-sal"></a>
 ## 13. Sales & business development `SAL`
@@ -558,13 +581,13 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 ### Added beyond the reference list
 
 - `SOC-037` Profile bio and `SAL-016` Podcast guest pitch — markitABLE already generates these, so they are tracked here.
-- `FND-016` Channel plan, `FND-017` Measurement framework, `SOC-038` Content calendar, `SOC-039` Community management guide, `CMP-017` Campaign brief, `CMP-018` Campaign results report, `FND-018` Taste library, `FND-019` Design decision log and `FND-020` Rejection archive — added so campaign and ongoing work checklists have nothing missing (see `brands/MARKETING_WORK_MAP.md` and `brands/TASTE_LIBRARY.md`).
+- `STR-001`–`STR-014` Marketing strategy (category 18; `FND-016` Channel plan and `FND-017` Measurement framework moved here as `STR-009` and `STR-013`), `SOC-038` Content calendar, `SOC-039` Community management guide, `CMP-017` Campaign brief, `CMP-018` Campaign results report, `FND-018` Taste library, `FND-019` Design decision log and `FND-020` Rejection archive — added so campaign and ongoing work checklists have nothing missing (see `brands/MARKETING_WORK_MAP.md` and `brands/TASTE_LIBRARY.md`).
 
 ## Brand status
 
 ### Blue Dot Technology
 
-84 active assets · 66 started · 3 approved
+96 active assets · 76 started · 3 approved
 
 | Record | Asset | State | Rights | Source | Notes |
 |---|---|---|---|---|---|
@@ -597,8 +620,6 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-FND-013 | Tagline library | ✅ Approved | not applicable | `brands/blue-dot-technology/campaign-platform.md`<br>`brands/blue-dot-technology/brand-voice.md` | Approved with Brand Voice v1.0.0 (Dec 22, 2026). Master: The future of work has a Texas address. · Tagline: Less hype. More horsepower. · Essence: Good work. Better tools. · Brand line: Build the capability. · Action: PUT AI TO WORK. · Texas has range. · Less theater. More working technology. · Copy library: Brand Voice §15. |
 | BD-FND-014 | Creative manifesto | 🔵 In review | not applicable | `brands/blue-dot-technology/story-as-marketing.md` | Story is the marketing. |
 | BD-FND-015 | Brand boundaries | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md`<br>`brands/blue-dot-technology/README.md`<br>`brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Claims we can/can’t make; no third-party marks; strategic sacrifice (§06). |
-| BD-FND-016 | Channel plan | 🟠 Concept | not applicable | `brands/blue-dot-technology/brand-voice.md`<br>`brands/blue-dot-technology/README.md` | Channel architecture decided (Brand Voice §12: shop, founder-led editorial, creator/satire; §14 channel-specific writing). Per-channel cadence and audience not written yet. |
-| BD-FND-017 | Measurement framework | 🟠 Concept | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Commercial, authority and educational metrics in the 2027 brief (§15). Baselines, targets and a reporting rhythm not set. |
 | BD-FND-018 | Taste library | 🟠 Concept | not applicable | `brands/blue-dot-technology/taste/README.md`<br>`brands/blue-dot-technology/taste/typography.md`<br>`brands/blue-dot-technology/../TASTE_LIBRARY.md` | Typography registers (declarative, editorial, documentary, functional) and eight proposed rules of taste. Other domains start when their first decision lands. |
 | BD-FND-019 | Design decision log | 🔵 In review | not applicable | `brands/blue-dot-technology/decisions/README.md`<br>`brands/blue-dot-technology/decisions/BD-TYPE-001.md` | BD-TYPE-001 accepted Dec 24, 2026: Anybody Black 900 for declarative display. In tokens since Dec 25, 2026 (display Anybody 900, sans Be Vietnam Pro). |
 | BD-FND-020 | Rejection archive | 🟠 Concept | not applicable | `brands/blue-dot-technology/rejections/README.md`<br>`brands/blue-dot-technology/rejections/2026-12-24-serif-led-hero.md` | First entry logged; images not in the repo yet. |
@@ -642,6 +663,20 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-SOC-035 | LinkedIn document carousels | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/toxic-tech/carousel-posts-overview.png`<br>`brands/blue-dot-technology/campaigns/toxic-tech/README.md` | Four Toxic Tech carousels (19 slides). Source files not in the repo. |
 | BD-SOC-038 | Content calendar | ⬜ Not started | not applicable |  |  |
 | BD-SOC-039 | Community management guide | 🔵 In review | not applicable | `brands/blue-dot-technology/communication-pushback-guide.md` | Communication & Pushback Guide v1.1: five comment modes, the Blue-Box Stop, accountability boundary. |
+| BD-STR-001 | Business objectives | 🟠 Concept | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Brief §02 Business objectives: near-, medium- and long-term outcomes named. Gap: no numbers or dates. |
+| BD-STR-002 | Market thesis | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Brief §03 Market thesis. |
+| BD-STR-003 | Competitive landscape | 🟠 Concept | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Brief §05 Competitive positioning. Gap: positioning is written, the named alternatives a customer would compare are thin. |
+| BD-STR-004 | Segment priorities | 🟠 Concept | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Brief §04 Target market: primary SMB, strategic growth, educational. Gap: the order is implied, not stated with reasons. |
+| BD-STR-005 | Strategic sacrifice | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Brief §06 Strategic sacrifice. |
+| BD-STR-006 | Offer architecture | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Brief §08 Offer architecture: Discover, Engineer, Implement, Enable, Sustain. Gap: entry points and prices not set. |
+| BD-STR-007 | Proof library | 🟠 Concept | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md`<br>`brands/blue-dot-technology/campaign-platform.md` | Brief §10 Reasons to believe, plus the claims table in the campaign platform. Gap: evidence link per claim. |
+| BD-STR-008 | Go-to-market path | 🟠 Concept | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Brief §11 Marketing strategy: demand generation, demand capture, direct business development, retention. Gap: the path from stranger to customer is not mapped step by step. |
+| BD-STR-009 | Channel plan | 🟠 Concept | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md`<br>`brands/blue-dot-technology/brand-voice.md`<br>`brands/blue-dot-technology/README.md` | Brief §12 channel table (seven channels, audience and purpose each); Brand Voice §12 and §14. Gap: cadence, and which channels to skip. |
+| BD-STR-010 | Content pillars | ⬜ Not started | not applicable |  | Missing for Blue Dot. (Range & Material has editorial pillars.) The brief §12 says to reuse research and engineering work across audiences, which is a start. |
+| BD-STR-011 | Campaign roadmap | 🟠 Concept | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md`<br>`brands/blue-dot-technology/campaigns/toxic-tech/README.md` | Brief §13 launch campaigns (Business Glow-Up, Be the AI Guy, The Future of Work Has a Texas Address) and §16 priorities; Toxic Tech planning. Gap: months not set. |
+| BD-STR-012 | Budget and resourcing | ⬜ Not started | not applicable |  | Missing: no budget, hours or hat assignments written. |
+| BD-STR-013 | Measurement framework | 🟠 Concept | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Brief §15 Marketing performance: commercial, authority and educational metrics. Gap: no baselines, targets or review dates. |
+| BD-STR-014 | Annual marketing plan | 🟠 Concept | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | The 2027 brief is the current annual plan. Gaps: content pillars (STR-010) and budget (STR-012) are not written. |
 | BD-TYP-001 | Primary display typeface | ✅ Approved | not applicable | `brands/blue-dot-technology/tokens.json`<br>`brands/blue-dot-technology/decisions/BD-TYPE-001.md`<br>`brands/blue-dot-technology/taste/typography.md` | Anybody Black 900, uppercase, slightly tightened. BD-TYPE-001, accepted Dec 24, 2026. |
 | BD-TYP-002 | Secondary display typeface | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json` | Instrument Serif |
 | BD-TYP-003 | Body typeface | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json` | Lora (editorial reading) / Be Vietnam Pro (functional) |
@@ -655,7 +690,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 
 ### Local Hero
 
-37 active assets · 7 started · 0 approved
+42 active assets · 7 started · 0 approved
 
 | Record | Asset | State | Rights | Source | Notes |
 |---|---|---|---|---|---|
@@ -671,7 +706,6 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | LH-FND-011 | Messaging hierarchy | ⬜ Not started | not applicable |  |  |
 | LH-FND-012 | Voice and tone guide | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md`<br>`brands/BRAND_ARCHITECTURE.md` | Approachable, independent, irreverent, locally grounded. |
 | LH-FND-013 | Tagline library | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md`<br>`brands/BRAND_ARCHITECTURE.md` | Mind your business. We'll mind the technology. · tech — for the rest of us. · PUT AI TO WORK. |
-| LH-FND-016 | Channel plan | ⬜ Not started | not applicable |  |  |
 | LH-IDN-001 | Primary logo | ⬜ Not started | not applicable |  |  |
 | LH-IDN-003 | Horizontal lockup | ⬜ Not started | not applicable |  |  |
 | LH-IDN-005 | Wordmark | 🟠 Concept | pending verification | `Approved creative direction (LH-RES-016)` |  |
@@ -689,6 +723,12 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | LH-SOC-001 | Profile images | ⬜ Not started | not applicable |  |  |
 | LH-SOC-002 | Platform banners | ⬜ Not started | not applicable |  |  |
 | LH-SOC-038 | Content calendar | ⬜ Not started | not applicable |  |  |
+| LH-STR-001 | Business objectives | ⬜ Not started | not applicable |  |  |
+| LH-STR-004 | Segment priorities | ⬜ Not started | not applicable |  |  |
+| LH-STR-006 | Offer architecture | ⬜ Not started | not applicable |  |  |
+| LH-STR-009 | Channel plan | ⬜ Not started | not applicable |  |  |
+| LH-STR-011 | Campaign roadmap | ⬜ Not started | not applicable |  |  |
+| LH-STR-013 | Measurement framework | ⬜ Not started | not applicable |  |  |
 | LH-TYP-001 | Primary display typeface | ⬜ Not started | not applicable |  |  |
 | LH-TYP-003 | Body typeface | ⬜ Not started | not applicable |  |  |
 | LH-TYP-008 | Type scale | ⬜ Not started | not applicable |  |  |

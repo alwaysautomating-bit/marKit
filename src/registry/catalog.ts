@@ -19,6 +19,8 @@ import type {
 export const CATEGORIES: AssetCategory[] = [
   { number: 1, code: 'FND', name: 'Brand foundations', layer: 'foundation', dependsOn: [],
     description: 'The intellectual and creative inputs that inform everything produced downstream.' },
+  { number: 18, code: 'STR', name: 'Marketing strategy', layer: 'foundation', dependsOn: ['FND'],
+    description: 'The brand-level plan, updated about once a year. Foundations say who you are; strategy says how you will win. Campaigns, social, web and sales depend on it.' },
   { number: 2, code: 'RES', name: 'Creative research & art direction', layer: 'foundation', dependsOn: ['FND'],
     description: 'Extracting visual meaning from the physical and cultural environment and translating it into an identity.' },
   { number: 3, code: 'IDN', name: 'Logo & identity suite', layer: 'creative', dependsOn: ['FND', 'RES'],
@@ -39,7 +41,7 @@ export const CATEGORIES: AssetCategory[] = [
     description: 'Pages, templates and web-specific imagery.' },
   { number: 11, code: 'SOC', name: 'Social media asset suite', layer: 'applied', dependsOn: ['FND', 'IDN', 'LAY'],
     description: 'Profile assets, recurring editorial formats, video assets and platform variations.' },
-  { number: 12, code: 'CMP', name: 'Campaign & advertising assets', layer: 'applied', dependsOn: ['FND', 'IDN', 'LAY'],
+  { number: 12, code: 'CMP', name: 'Campaign & advertising assets', layer: 'applied', dependsOn: ['FND', 'STR', 'IDN', 'LAY'],
     description: 'Campaign identity and paid, owned and outdoor placements.' },
   { number: 13, code: 'SAL', name: 'Sales & business development', layer: 'applied', dependsOn: ['FND', 'LAY'],
     description: 'Decks, one-pagers, proposals and enablement kits.' },
@@ -56,6 +58,7 @@ export const CATEGORIES: AssetCategory[] = [
 /** Category-level defaults applied when an entry doesn't specify its own. */
 const CATEGORY_DEFAULTS: Partial<Record<CategoryCode, { variants?: AssetVariant[]; formats?: AssetFormat[] }>> = {
   FND: { formats: ['MD', 'PDF'] },
+  STR: { formats: ['MD', 'PDF'] },
   RES: { formats: ['PDF', 'FIGMA'] },
   IDN: { variants: ['light', 'dark', 'monochrome', 'reversed'], formats: ['SVG', 'PDF', 'PNG'] },
   CLR: { formats: ['PDF', 'JSON'] },
@@ -82,26 +85,39 @@ interface EntryOptions {
   app?: AppSupport;
   appSource?: string;
   launch?: boolean;
+  question?: string;
 }
 
 type Entry = [name: string, purpose: string, options?: EntryOptions];
 
-function defineCategory(code: CategoryCode, entries: Entry[]): AssetDefinition[] {
+/** `null` keeps a retired code's slot so the codes after it don't shift. */
+function defineCategory(code: CategoryCode, entries: (Entry | null)[]): AssetDefinition[] {
   const defaults = CATEGORY_DEFAULTS[code] ?? {};
-  return entries.map(([name, purpose, o = {}], index) => ({
+  return entries.flatMap((entry, index) => {
+    if (!entry) return [];
+    const [name, purpose, o = {}] = entry;
+    return [{
     code: `${code}-${String(index + 1).padStart(3, '0')}`,
     category: code,
     group: o.group,
     name,
     purpose,
+    question: o.question,
     dependsOn: o.dependsOn,
     requiredVariants: o.variants ?? defaults.variants,
     requiredFormats: o.formats ?? defaults.formats,
     appSupport: o.app ?? 'planned',
     appSource: o.appSource,
     launchCritical: o.launch,
-  }));
+  }];
+  });
 }
+
+/** Retired codes and where their content went. Saved edits and drafts follow the move. */
+export const CODE_MOVES: Record<string, string> = {
+  'FND-016': 'STR-009',
+  'FND-017': 'STR-013',
+};
 
 /* ------------------------------------------------------------------ */
 /* 01. Brand foundations                                               */
@@ -127,8 +143,8 @@ const foundations = defineCategory('FND', [
     { app: 'generates', appSource: 'kit.coreMessaging.taglineOptions', launch: true }],
   ['Creative manifesto', 'Creative philosophy'],
   ['Brand boundaries', 'What the brand will and won’t do'],
-  ['Channel plan', 'Which channels, what each is for, who it speaks to, cadence', { launch: true }],
-  ['Measurement framework', 'Goals, KPIs, baselines and how results are reported'],
+  null, // FND-016 Channel plan: moved to strategy (see CODE_MOVES)
+  null, // FND-017 Measurement framework: moved to strategy (see CODE_MOVES)
   ['Taste library', 'Why certain choices are preferred, by domain and register, and when to choose differently', { formats: ['MD'], dependsOn: ['FND-019'] }],
   ['Design decision log', 'One record per decision: previous and selected treatment, rationale, scope, when to reconsider', { formats: ['MD'] }],
   ['Rejection archive', 'What was rejected, the selected alternative, the reasoning and the context', { formats: ['MD', 'PNG'], dependsOn: ['FND-019'] }],
@@ -393,6 +409,40 @@ const social = defineCategory('SOC', [
 /* ------------------------------------------------------------------ */
 /* 12. Campaign & advertising assets                                   */
 /* ------------------------------------------------------------------ */
+/* ------------------------------------------------------------------ */
+/* 18. Marketing strategy                                              */
+/* ------------------------------------------------------------------ */
+const strategy = defineCategory('STR', [
+  ['Business objectives', 'What marketing has to deliver: revenue, validation, authority',
+    { dependsOn: ['FND-001'], launch: true, question: 'What does marketing have to deliver this year, in numbers or named outcomes?' }],
+  ['Market thesis', 'What is changing and why now',
+    { dependsOn: ['FND-001'], question: 'What is changing in the market, and why does that make this the moment?' }],
+  ['Competitive landscape', 'Who else, and how you are different',
+    { dependsOn: ['STR-002'], question: 'Who else could the customer choose, and what is different about you?' }],
+  ['Segment priorities', 'Which audiences first, ranked',
+    { dependsOn: ['FND-008', 'STR-001'], launch: true, question: 'Which audiences come first, in what order, and why?' }],
+  ['Strategic sacrifice', 'What you will not do or chase',
+    { dependsOn: ['FND-015', 'STR-001'], question: 'What will you refuse to do or chase, even though it looks attractive?' }],
+  ['Offer architecture', 'What you sell and how the offers ladder',
+    { dependsOn: ['FND-005', 'STR-004'], launch: true, question: 'What do you sell, at what entry point, and how does one offer lead to the next?' }],
+  ['Proof library', 'Claims you can stand behind, with evidence',
+    { dependsOn: ['STR-006', 'FND-015'], question: 'Which claims can you prove, and where is the evidence for each?' }],
+  ['Go-to-market path', 'How someone finds, tries and buys',
+    { dependsOn: ['STR-004', 'STR-006'], question: 'How does a stranger find you, try you, and become a customer?' }],
+  ['Channel plan', 'Where you show up, what each channel is for, and cadence',
+    { dependsOn: ['STR-008'], launch: true, question: 'Which channels will you use, which will you skip, and why?' }],
+  ['Content pillars', 'The recurring themes you are known for',
+    { dependsOn: ['FND-011', 'STR-009'], question: 'Which three or four themes will you keep returning to, and how often?' }],
+  ['Campaign roadmap', 'Which campaigns run when, across the year',
+    { dependsOn: ['STR-009', 'STR-006', 'STR-010'], launch: true, question: 'Which campaigns run in which months, and what is each for?' }],
+  ['Budget and resourcing', 'Money, time, and who wears which hat',
+    { dependsOn: ['STR-001', 'STR-009'], question: 'How much money and time is there, and who does what?' }],
+  ['Measurement framework', 'What you track, with targets and review dates',
+    { dependsOn: ['STR-001', 'STR-009'], launch: true, question: 'What will you track, with what target and review date for each?' }],
+  ['Annual marketing plan', 'One-page roll-up of the strategy pieces',
+    { dependsOn: ['STR-001', 'STR-004', 'STR-006', 'STR-009', 'STR-011', 'STR-012', 'STR-013'] }],
+]);
+
 const campaign = defineCategory('CMP', [
   ['Campaign key visual', 'Central campaign artwork'],
   ['Campaign identity', 'Temporary visual language'],
@@ -410,8 +460,8 @@ const campaign = defineCategory('CMP', [
   ['Campaign landing page', 'Conversion', { dependsOn: ['WEB-011'], formats: ['FIGMA', 'HTML'] }],
   ['Campaign email suite', 'Distribution', { formats: ['HTML'] }],
   ['Campaign motion graphics', 'Video and animation', { formats: ['MP4'] }],
-  ['Campaign brief', 'Idea, audience, objective, devices, arguments, timing', { formats: ['MD', 'PDF'] }],
-  ['Campaign results report', 'What ran, what it did against the measurement framework', { formats: ['MD', 'PDF'], dependsOn: ['FND-017'] }],
+  ['Campaign brief', 'One page per campaign: objective, audience, idea, message, channels, timing', { formats: ['MD', 'PDF'], dependsOn: ['STR-004', 'STR-009', 'STR-011', 'STR-013'] }],
+  ['Campaign results report', 'What ran, what it did against the measurement framework', { formats: ['MD', 'PDF'], dependsOn: ['STR-013'] }],
 ]);
 
 /* ------------------------------------------------------------------ */
@@ -526,6 +576,7 @@ const presentation = defineCategory('PRS', [
 
 export const ASSET_DEFINITIONS: AssetDefinition[] = [
   ...foundations,
+  ...strategy,
   ...research,
   ...identity,
   ...color,
