@@ -71,7 +71,7 @@ Set text in one of the styles below: write its values from the Styles and Famili
 
 ```css
 /* any surface: a style’s values from the Styles and Families tables */
-font: 800 120px/0.9 "Changa", "Arial Narrow", Impact, sans-serif; letter-spacing: -0.01em;
+font: 900 120px/0.9 "Anybody", "Arial Narrow", Impact, sans-serif; letter-spacing: -0.02em;
 /* a page that links or inlines tokens.css: prefer the variables, so that a change to tokens.css reaches the page */
 font: var(--text-poster-xl); letter-spacing: -0.01em;
 font-family: var(--font-display);   /* the family alone */
@@ -81,9 +81,9 @@ font-family: var(--font-display);   /* the family alone */
 
 | style | CSS | size / line, italic, letter spacing | weight | family | usage |
 | --- | --- | --- | --- | --- | --- |
-| `poster-xl` | `.poster-xl`, `--text-poster-xl` | 120px / 0.9, letter-spacing -0.01em | 800 | `display` | Wheatpaste and billboard words. Uppercase only. |
-| `poster-l` | `.poster-l`, `--text-poster-l` | 64px / 0.92, letter-spacing -0.005em | 800 | `display` | Type tiles, social frames, campaign headlines. Uppercase, stacked one to three words a line. |
-| `poster-m` | `.poster-m`, `--text-poster-m` | 36px / 0.95 | 800 | `display` | Print-ad headline pairs. Line one slate, line two stamp-red. |
+| `poster-xl` | `.poster-xl`, `--text-poster-xl` | 120px / 0.9, letter-spacing -0.02em | 900 | `display` | Wheatpaste and billboard words. Uppercase only. |
+| `poster-l` | `.poster-l`, `--text-poster-l` | 64px / 0.92, letter-spacing -0.015em | 900 | `display` | Type tiles, social frames, campaign headlines. Uppercase, stacked one to three words a line. |
+| `poster-m` | `.poster-m`, `--text-poster-m` | 36px / 0.95, letter-spacing -0.01em | 900 | `display` | Print-ad headline pairs. Line one slate, line two stamp-red. |
 | `serif-display` | `.serif-display`, `--text-serif-display` | 56px / 60px | 400 | `serif` | Hero statements and the editorial block. Italic for the wordmark. |
 | `keepsake-headline` | `.keepsake-headline`, `--text-keepsake-headline` | 40px / 1 | 400 | `serif` | Keepsake poster headline. Sentence case with a full stop. |
 | `lede` | `.lede`, `--text-lede` | 18px / 28px | 400 | `editorial` | Story ledes and ad body copy. |
@@ -97,11 +97,11 @@ font-family: var(--font-display);   /* the family alone */
 
 | family | CSS variable | stack |
 | --- | --- | --- |
-| `display` | `--font-display` | `"Changa", "Arial Narrow", Impact, sans-serif` |
+| `display` | `--font-display` | `"Anybody", "Arial Narrow", Impact, sans-serif` |
 | `serif` | `--font-serif` | `"Instrument Serif", Georgia, serif` |
 | `editorial` | `--font-editorial` | `"Lora", Georgia, serif` |
 | `mono` | `--font-mono` | `"JetBrains Mono", ui-monospace, Menlo, monospace` |
-| `sans` | `--font-sans` | `"Public Sans", system-ui, sans-serif` |
+| `sans` | `--font-sans` | `"Be Vietnam Pro", system-ui, sans-serif` |
 
 ## Spacing
 

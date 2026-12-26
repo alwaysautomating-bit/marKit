@@ -28,14 +28,14 @@
   --radius-dot: 50%; /* The Blue Dot: discs, bullets, avatars. The only round shape in the system. */
   --rule: 1px; /* Dividers and card outlines, always solid slate. */
   --rule-heavy: 2px; /* Poster edges, tile outlines, the service grid frame. */
-  --font-display: "Changa", "Arial Narrow", Impact, sans-serif;
+  --font-display: "Anybody", "Arial Narrow", Impact, sans-serif;
   --font-serif: "Instrument Serif", Georgia, serif;
   --font-editorial: "Lora", Georgia, serif;
   --font-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
-  --font-sans: "Public Sans", system-ui, sans-serif;
-  --text-poster-xl: 800 120px/0.9 var(--font-display); /* Wheatpaste and billboard words. Uppercase only. */
-  --text-poster-l: 800 64px/0.92 var(--font-display); /* Type tiles, social frames, campaign headlines. Uppercase, stacked one to three words a line. */
-  --text-poster-m: 800 36px/0.95 var(--font-display); /* Print-ad headline pairs. Line one slate, line two stamp-red. */
+  --font-sans: "Be Vietnam Pro", system-ui, sans-serif;
+  --text-poster-xl: 900 120px/0.9 var(--font-display); /* Wheatpaste and billboard words. Uppercase only. */
+  --text-poster-l: 900 64px/0.92 var(--font-display); /* Type tiles, social frames, campaign headlines. Uppercase, stacked one to three words a line. */
+  --text-poster-m: 900 36px/0.95 var(--font-display); /* Print-ad headline pairs. Line one slate, line two stamp-red. */
   --text-serif-display: 400 56px/60px var(--font-serif); /* Hero statements and the editorial block. Italic for the wordmark. */
   --text-keepsake-headline: 400 40px/1 var(--font-serif); /* Keepsake poster headline. Sentence case with a full stop. */
   --text-lede: 400 18px/28px var(--font-editorial); /* Story ledes and ad body copy. */
@@ -49,22 +49,22 @@
   font-family: var(--font-display);
   font-size: 120px;
   line-height: 0.9;
-  font-weight: 800;
-  letter-spacing: -0.01em;
+  font-weight: 900;
+  letter-spacing: -0.02em;
 }
 .poster-l {
   font-family: var(--font-display);
   font-size: 64px;
   line-height: 0.92;
-  font-weight: 800;
-  letter-spacing: -0.005em;
+  font-weight: 900;
+  letter-spacing: -0.015em;
 }
 .poster-m {
   font-family: var(--font-display);
   font-size: 36px;
   line-height: 0.95;
-  font-weight: 800;
-  letter-spacing: 0;
+  font-weight: 900;
+  letter-spacing: -0.01em;
 }
 .serif-display {
   font-family: var(--font-serif);

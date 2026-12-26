@@ -7,6 +7,7 @@ import {
   generateTacticalAssets, 
   generatePodcastOutreach 
 } from "./src/services/geminiService";
+import { draftAsset, extractPdf, matchAssets } from "./src/services/assetService";
 
 async function startServer() {
   const app = express();
@@ -79,6 +80,21 @@ async function startServer() {
       res.status(500).json({ error: error.message || "Failed to generate podcast outreach" });
     }
   });
+
+  // Capture pile → registry
+  const route = (path: string, handler: (body: any) => Promise<unknown>) =>
+    app.post(path, async (req, res) => {
+      if (!process.env.GEMINI_API_KEY) return res.status(503).json({ error: "No GEMINI_API_KEY set on the server." });
+      try {
+        res.json(await handler(req.body));
+      } catch (error: any) {
+        console.error(`Error in ${path}:`, error);
+        res.status(500).json({ error: error.message || "Request failed" });
+      }
+    });
+  route("/api/match-assets", (b) => matchAssets(b.notes ?? [], b.candidates ?? []));
+  route("/api/draft-asset", (b) => draftAsset(b));
+  route("/api/extract-pdf", (b) => extractPdf(b.data));
 
   // Vite middleware for development
   if (process.env.NODE_ENV !== "production") {
