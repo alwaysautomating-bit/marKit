@@ -8,7 +8,7 @@ Read this before drafting or designing anything for Blue Dot or the founder chan
 
 | Domain | File | Decisions |
 | --- | --- | --- |
-| Typography | [`typography.md`](typography.md) | [BD-TYPE-001](../decisions/BD-TYPE-001.md) |
+| Typography | [`typography.md`](typography.md) | [BD-TYPE-001](../decisions/BD-TYPE-001.md), [BD-TYPE-002](../decisions/BD-TYPE-002.md) |
 | Writing | [`../brand-voice.md`](../brand-voice.md), [`../voice-of-laura/`](../voice-of-laura/SKILL.md) | Brand Voice v1.0.0 |
 
 Color, composition, imagery, motion and interaction get their own files when the first real decision lands.
