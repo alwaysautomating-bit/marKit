@@ -12,6 +12,8 @@ import {
 import { BLUE_DOT, createBlueDotRegistry } from '../registry/brands/blueDot';
 import { LOCAL_HERO, createLocalHeroRegistry } from '../registry/brands/localHero';
 import { RANGE_MATERIAL, createRangeMaterialRegistry } from '../registry/brands/rangeMaterial';
+import { BLUE_DOT_CAMPAIGNS, LOCAL_HERO_CAMPAIGNS } from '../campaigns/seeds';
+import type { Campaign } from './types';
 import type { BrandLine, OrgProject, RecordOverride, SeedKey, StarterSet } from './types';
 
 export const ORG_ID = 'blue-dot-technology';
@@ -52,6 +54,8 @@ export interface SeedMeta {
   openItems: string[];
   sourceRoot: string;
   build: () => AssetRecord[];
+  /** Campaigns that start in the repo. */
+  campaigns?: Campaign[];
 }
 
 export const SEEDS: Record<SeedKey, SeedMeta> = {
@@ -61,6 +65,7 @@ export const SEEDS: Record<SeedKey, SeedMeta> = {
     docRoots: ['brands/blue-dot-technology/'],
     docFiles: ['brands/BRAND_ARCHITECTURE.md', 'brands/TASTE_LIBRARY.md'],
     projectId: 'blue-dot-dallas',
+    campaigns: BLUE_DOT_CAMPAIGNS,
     name: 'Blue Dot Dallas',
     brand: BLUE_DOT,
     positioning:
@@ -93,6 +98,7 @@ export const SEEDS: Record<SeedKey, SeedMeta> = {
     docRoots: [],
     docFiles: ['brands/BRAND_ARCHITECTURE.md', 'brands/TASTE_LIBRARY.md', 'brands/blue-dot-technology/marketing-strategy-brief-2027.md'],
     projectId: 'local-hero',
+    campaigns: LOCAL_HERO_CAMPAIGNS,
     name: 'Local Hero',
     brand: LOCAL_HERO,
     positioning:
@@ -221,4 +227,9 @@ export function withOverride(project: OrgProject, code: string, patch: OverrideP
   if (Object.keys(next).length) overrides[code] = { ...next, updatedAt: Date.now() };
   else delete overrides[code];
   return overrides;
+}
+
+/** A project's campaigns: its own once edited, otherwise the repo seed's. */
+export function campaignsOf(project: OrgProject): Campaign[] {
+  return project.campaigns ?? (project.seed ? SEEDS[project.seed].campaigns ?? [] : []);
 }

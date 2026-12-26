@@ -41,6 +41,33 @@ export interface AssetDraft {
   updatedAt: number;
 }
 
+export type CampaignStatus = 'planning' | 'producing' | 'live' | 'done';
+export type DeliverableStatus = 'todo' | 'drafting' | 'review' | 'done';
+
+/** One registry asset this campaign needs, with its own status for the campaign. */
+export interface CampaignDeliverable {
+  code: string;
+  status: DeliverableStatus;
+  due?: string;
+  note?: string;
+}
+
+/** A time-boxed push with its own strategy, deliverables and results. */
+export interface Campaign {
+  id: string;
+  name: string;
+  status: CampaignStatus;
+  start?: string;
+  end?: string;
+  /** Strategy and results text by section key (see src/campaigns/model.ts). */
+  sections: Record<string, string>;
+  deliverables: CampaignDeliverable[];
+  /** Repo folder with the campaign's files, if any. */
+  folder?: string;
+  createdAt: number;
+  updatedAt: number;
+}
+
 export interface BrandLine {
   label: string;
   text: string;
@@ -58,6 +85,8 @@ export interface OrgProject {
   positioning?: string;
   lines?: BrandLine[];
   registryOverrides: Record<string, RecordOverride>;
+  /** Campaigns. Undefined means: show the repo seed's campaigns until the first edit. */
+  campaigns?: Campaign[];
   /** Drafts by asset code. */
   drafts?: Record<string, AssetDraft>;
   workspace: Workspace;

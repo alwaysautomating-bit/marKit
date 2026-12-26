@@ -11,6 +11,7 @@ import { ProjectOverview } from './ProjectOverview';
 import { RegistryView } from './RegistryView';
 const ReadinessView = lazy(() => import('./ReadinessView').then((m) => ({ default: m.ReadinessView })));
 const CaptureView = lazy(() => import('./CaptureView').then((m) => ({ default: m.CaptureView })));
+const CampaignsView = lazy(() => import('./CampaignsView').then((m) => ({ default: m.CampaignsView })));
 const TasteView = lazy(() => import('./TasteView').then((m) => ({ default: m.TasteView })));
 const DocsView = lazy(() => import('./DocsView').then((m) => ({ default: m.DocsView })));
 const ProjectView = lazy(() => import('./Workspace').then((m) => ({ default: m.ProjectView })));
@@ -23,6 +24,7 @@ const ALL_TABS: { tab: ProjectTab; label: string }[] = [
   { tab: 'overview', label: 'Overview' },
   { tab: 'capture', label: 'Capture' },
   { tab: 'readiness', label: 'Readiness' },
+  { tab: 'campaigns', label: 'Campaigns' },
   { tab: 'editorial', label: 'Editorial' },
   { tab: 'registry', label: 'Registry' },
   { tab: 'map', label: 'Map' },
@@ -109,6 +111,9 @@ export function ProjectShell({ orgName, project, tab: requestedTab, assetCode, s
       {tab === 'readiness' && <ReadinessView project={project} records={records} docs={docs} kitId={sub} />}
       {tab === 'capture' && (
         <CaptureView project={project} records={records} docs={docs} assetCode={sub} onUpdate={onUpdate} onOverride={onOverride} />
+      )}
+      {tab === 'campaigns' && (
+        <CampaignsView project={project} records={records} sub={sub} onUpdate={onUpdate} />
       )}
       {tab === 'taste' && <TasteView project={project} docs={docs} />}
       {tab === 'docs' && (
