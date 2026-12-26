@@ -150,6 +150,31 @@ export function AssetDetail({ project, record, records, docPaths, onClose, onOve
       </section>
 
       <section className="mt-6 border-t border-ink/10 pt-6">
+        <div className="flex items-baseline justify-between gap-3">
+          <Kicker>Draft</Kicker>
+          <a
+            href={href({ name: 'project', projectId: project.id, tab: 'capture', sub: record.definitionCode })}
+            className="text-[10px] font-bold uppercase tracking-widest text-ink/50 hover:text-accent"
+          >
+            {project.drafts?.[record.definitionCode] ? 'Open draft →' : 'Draft from capture →'}
+          </a>
+        </div>
+        {project.drafts?.[record.definitionCode] ? (
+          <>
+            <p className="mt-2 text-[11px] text-ink/45">
+              {{ uploaded: 'Uploaded document', generated: 'Drafted from notes', written: 'Written here' }[project.drafts[record.definitionCode].origin]} · updated{' '}
+              {new Date(project.drafts[record.definitionCode].updatedAt).toLocaleDateString()}
+            </p>
+            <p className="mt-2 line-clamp-6 whitespace-pre-line text-sm leading-relaxed text-ink/70">
+              {project.drafts[record.definitionCode].body.replace(/^#+\s*/gm, '').slice(0, 600)}
+            </p>
+          </>
+        ) : (
+          <p className="mt-2 text-xs text-ink/50">No draft yet. Turn notes from the capture pile into this asset, or upload one you already have.</p>
+        )}
+      </section>
+
+      <section className="mt-6 border-t border-ink/10 pt-6">
         <Kicker>Who does it</Kicker>
         {(() => {
           const h = HATS_BY_ID.get(hatFor(record.definitionCode))!;

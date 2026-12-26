@@ -10,6 +10,7 @@ import type { Project as LegacyProject } from '../types';
 import { ProjectOverview } from './ProjectOverview';
 import { RegistryView } from './RegistryView';
 const ReadinessView = lazy(() => import('./ReadinessView').then((m) => ({ default: m.ReadinessView })));
+const CaptureView = lazy(() => import('./CaptureView').then((m) => ({ default: m.CaptureView })));
 const TasteView = lazy(() => import('./TasteView').then((m) => ({ default: m.TasteView })));
 const DocsView = lazy(() => import('./DocsView').then((m) => ({ default: m.DocsView })));
 const ProjectView = lazy(() => import('./Workspace').then((m) => ({ default: m.ProjectView })));
@@ -20,6 +21,7 @@ function Loading() {
 
 const ALL_TABS: { tab: ProjectTab; label: string }[] = [
   { tab: 'overview', label: 'Overview' },
+  { tab: 'capture', label: 'Capture' },
   { tab: 'readiness', label: 'Readiness' },
   { tab: 'editorial', label: 'Editorial' },
   { tab: 'registry', label: 'Registry' },
@@ -105,6 +107,9 @@ export function ProjectShell({ orgName, project, tab: requestedTab, assetCode, s
       {tab === 'map' && <DependencyMap project={project} records={records} selected={sub} />}
       <Suspense fallback={<Loading />}>
       {tab === 'readiness' && <ReadinessView project={project} records={records} docs={docs} kitId={sub} />}
+      {tab === 'capture' && (
+        <CaptureView project={project} records={records} docs={docs} assetCode={sub} onUpdate={onUpdate} onOverride={onOverride} />
+      )}
       {tab === 'taste' && <TasteView project={project} docs={docs} />}
       {tab === 'docs' && (
         <DocsView

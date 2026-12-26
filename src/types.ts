@@ -57,6 +57,10 @@ export interface Note {
   content: string;
   imageUrl?: string;
   createdAt: number;
+  /** How it got into the pile. Missing means a typed note. */
+  source?: 'note' | 'chat' | 'upload';
+  /** File name for uploads, or a short label. */
+  title?: string;
 }
 
 export interface Project {

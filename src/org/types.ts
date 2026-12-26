@@ -29,6 +29,18 @@ export interface RecordOverride {
   updatedAt: number;
 }
 
+/** A working draft of a registry asset, made from the capture pile or an upload. */
+export interface AssetDraft {
+  /** Markdown. */
+  body: string;
+  origin: 'generated' | 'uploaded' | 'written';
+  /** Capture notes it came from. */
+  sourceNoteIds: string[];
+  /** What the drafter said is still missing. */
+  gaps?: string[];
+  updatedAt: number;
+}
+
 export interface BrandLine {
   label: string;
   text: string;
@@ -46,6 +58,8 @@ export interface OrgProject {
   positioning?: string;
   lines?: BrandLine[];
   registryOverrides: Record<string, RecordOverride>;
+  /** Drafts by asset code. */
+  drafts?: Record<string, AssetDraft>;
   workspace: Workspace;
   /** Story briefs, for publication projects. */
   editorial?: Story[];
