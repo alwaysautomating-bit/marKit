@@ -31,6 +31,22 @@ export interface Doc {
   body: string;
   /** Path of preview.html next to a component README, if any. */
   previewPath?: string;
+  /** Flat YAML front matter (decision records, rejections, skills). */
+  meta: Record<string, string>;
+}
+
+/** Parse simple `key: value` front matter. Lists stay as their raw text. */
+export function parseFrontMatter(raw: string): Record<string, string> {
+  const m = raw.match(/^---\n([\s\S]*?)\n---\n/);
+  if (!m) return {};
+  const meta: Record<string, string> = {};
+  for (const line of m[1].split('\n')) {
+    const kv = line.match(/^([A-Za-z_][\w-]*):\s*(.*)$/);
+    if (!kv) continue;
+    const value = kv[2].trim().replace(/^['"](.*)['"]$/, '$1');
+    if (value && value !== 'null' && value !== '[]') meta[kv[1]] = value;
+  }
+  return meta;
 }
 
 const titleCase = (s: string) => s.replace(/[-_]/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
@@ -94,6 +110,7 @@ export const DOCS: Doc[] = Object.entries(rawDocs)
       title: titleOf(path, body),
       group: groupOf(path),
       body,
+      meta: parseFrontMatter(raw),
       // A component README shows its preview.html; any other doc shows a
       // same-named .html artifact beside it (e.g. story/x.md + story/x.html).
       previewPath: path.includes('/components/')

@@ -1,9 +1,9 @@
 /** Hash routing with no dependency: #/p/blue-dot-dallas/registry/IDN-005 */
 import { useEffect, useState } from 'react';
 
-export type ProjectTab = 'overview' | 'readiness' | 'registry' | 'map' | 'docs' | 'editorial' | 'workspace';
+export type ProjectTab = 'overview' | 'readiness' | 'registry' | 'map' | 'docs' | 'taste' | 'editorial' | 'workspace';
 
-const TABS: ProjectTab[] = ['overview', 'readiness', 'registry', 'map', 'docs', 'editorial', 'workspace'];
+const TABS: ProjectTab[] = ['overview', 'readiness', 'registry', 'map', 'docs', 'taste', 'editorial', 'workspace'];
 
 export type Route =
   | { name: 'org' }

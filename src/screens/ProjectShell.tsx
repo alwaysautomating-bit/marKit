@@ -10,6 +10,7 @@ import type { Project as LegacyProject } from '../types';
 import { ProjectOverview } from './ProjectOverview';
 import { RegistryView } from './RegistryView';
 const ReadinessView = lazy(() => import('./ReadinessView').then((m) => ({ default: m.ReadinessView })));
+const TasteView = lazy(() => import('./TasteView').then((m) => ({ default: m.TasteView })));
 const DocsView = lazy(() => import('./DocsView').then((m) => ({ default: m.DocsView })));
 const ProjectView = lazy(() => import('./Workspace').then((m) => ({ default: m.ProjectView })));
 
@@ -24,6 +25,7 @@ const ALL_TABS: { tab: ProjectTab; label: string }[] = [
   { tab: 'registry', label: 'Registry' },
   { tab: 'map', label: 'Map' },
   { tab: 'docs', label: 'Docs' },
+  { tab: 'taste', label: 'Taste' },
   { tab: 'workspace', label: 'Workspace' },
 ];
 
@@ -43,7 +45,8 @@ export function ProjectShell({ orgName, project, tab: requestedTab, assetCode, s
   const seed = project.seed ? SEEDS[project.seed] : undefined;
   const editorialMeta = seed?.editorial;
   const docs = useMemo(() => (seed ? docsFor(seed.docRoots, seed.docFiles) : []), [seed]);
-  const tabs = ALL_TABS.filter((t) => t.tab !== 'editorial' || editorialMeta);
+  const hasTaste = docs.some((d) => /\/(taste|decisions|rejections)\//.test(d.path));
+  const tabs = ALL_TABS.filter((t) => (t.tab !== 'editorial' || editorialMeta) && (t.tab !== 'taste' || hasTaste));
   const tab = tabs.some((t) => t.tab === requestedTab) ? requestedTab : 'overview';
 
   // The workspace keeps the original Project shape so its behavior is unchanged.
@@ -102,6 +105,7 @@ export function ProjectShell({ orgName, project, tab: requestedTab, assetCode, s
       {tab === 'map' && <DependencyMap project={project} records={records} selected={sub} />}
       <Suspense fallback={<Loading />}>
       {tab === 'readiness' && <ReadinessView project={project} records={records} docs={docs} kitId={sub} />}
+      {tab === 'taste' && <TasteView project={project} docs={docs} />}
       {tab === 'docs' && (
         <DocsView
           docs={docs}

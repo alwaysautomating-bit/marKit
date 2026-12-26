@@ -1,7 +1,7 @@
 import React, { useMemo, useRef, useState } from 'react';
 import { ArrowRight, Download, FileText, Plus, Trash2, Upload } from 'lucide-react';
 import { DOCS, DOCS_BY_PATH } from '../docs/library';
-import { ASSET_DEFINITIONS } from '../registry';
+import { ASSET_DEFINITIONS, HATS, hatLoad, type HatLoad } from '../registry';
 import { projectRecords, SEEDS } from '../org/seed';
 import { href } from '../org/router';
 import type { OrgProject, OrgState, StarterSet } from '../org/types';
@@ -39,8 +39,9 @@ export function OrgHome({ state, onCreate, onDelete, onExport, onImport }: Props
   const summaries = useMemo(
     () =>
       state.projects.map((project) => {
-        const active = projectRecords(project).filter((r) => r.active);
-        return { project, active: active.length, counts: countStates(active) };
+        const records = projectRecords(project);
+        const active = records.filter((r) => r.active);
+        return { project, active: active.length, counts: countStates(active), load: active.length ? hatLoad(records) : undefined };
       }),
     [state.projects],
   );
@@ -134,6 +135,8 @@ export function OrgHome({ state, onCreate, onDelete, onExport, onImport }: Props
           </form>
         </div>
       </section>
+
+      <HatPanel rows={summaries.filter((s) => s.load).map((s) => ({ project: s.project, load: s.load! }))} />
 
       <section className="mt-12" aria-label="Library">
         <div className="flex flex-wrap items-end justify-between gap-4 pb-4">
@@ -247,5 +250,59 @@ function ProjectCard({
         </a>
       </nav>
     </article>
+  );
+}
+
+/** Who's on the hook: open and blocking work per hat, per project. */
+function HatPanel({ rows }: { rows: { project: OrgProject; load: HatLoad[] }[] }) {
+  if (!rows.length) return null;
+  return (
+    <section className="mt-12" aria-label="Work by hat">
+      <div className="flex flex-wrap items-end justify-between gap-4 pb-4">
+        <h2 className="font-serif text-2xl font-black uppercase tracking-tight md:text-3xl">Work by hat</h2>
+        <a href={href({ name: 'doc', path: 'brands/MARKETING_WORK_MAP.md' })} className="text-[10px] font-bold uppercase tracking-widest text-ink/50 hover:text-accent">
+          What each hat does →
+        </a>
+      </div>
+      <p className="max-w-2xl pb-4 text-sm text-ink/60">
+        Open work across the five kits, by who does it. <span className="font-bold text-accent">Blocking</span> means a required piece is missing before that kind of work can start.
+      </p>
+      <div className="overflow-x-auto border-t border-ink/10">
+        <table className="w-full min-w-[560px] text-sm">
+          <thead>
+            <tr className="border-b border-ink/10 text-left text-[10px] font-bold uppercase tracking-widest text-ink/45">
+              <th className="py-3 pr-4 font-bold">Hat</th>
+              {rows.map(({ project }) => (
+                <th key={project.id} className="py-3 pr-4 font-bold">
+                  <a href={href({ name: 'project', projectId: project.id, tab: 'readiness' })} className="hover:text-accent">{project.name}</a>
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {HATS.map((h) => (
+              <tr key={h.id} className="border-b border-ink/10">
+                <th scope="row" className="py-3 pr-4 text-left font-serif text-base font-bold">{h.name}</th>
+                {rows.map(({ project, load }) => {
+                  const l = load.find((x) => x.hat === h.id)!;
+                  return (
+                    <td key={project.id} className="py-3 pr-4 tabular-nums">
+                      {l.open === 0 ? (
+                        <span className="text-ink/35">Clear</span>
+                      ) : (
+                        <>
+                          <span>{l.open} open</span>
+                          {l.blocking > 0 && <span className="ml-2 text-[10px] font-bold uppercase tracking-widest text-accent">{l.blocking} blocking</span>}
+                        </>
+                      )}
+                    </td>
+                  );
+                })}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
   );
 }

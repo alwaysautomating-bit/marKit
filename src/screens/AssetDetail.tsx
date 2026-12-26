@@ -8,6 +8,9 @@ import {
   type ApprovalState,
   type AssetDefinition,
   type AssetRecord,
+  HATS_BY_ID,
+  hatFor,
+  kitsFor,
 } from '../registry';
 import { href } from '../org/router';
 import { DOCS_BY_PATH, IMAGES, resolvePath } from '../docs/library';
@@ -143,6 +146,40 @@ export function AssetDetail({ project, record, records, docPaths, onClose, onOve
           <p className="text-[11px] text-ink/50">
             Edited in this browser. Repo seed: <StateChip state={seed.approvalState} />, {seed.active ? 'active' : 'not active'}, v{seed.version}.
           </p>
+        )}
+      </section>
+
+      <section className="mt-6 border-t border-ink/10 pt-6">
+        <Kicker>Who does it</Kicker>
+        {(() => {
+          const h = HATS_BY_ID.get(hatFor(record.definitionCode))!;
+          return (
+            <>
+              <p className="mt-2 font-serif text-base font-bold">{h.name}</p>
+              <p className="mt-1 text-xs leading-relaxed text-ink/60">{h.does}</p>
+              <p className="mt-1 text-[11px] text-ink/40">On a bigger team: {h.covers.join(', ')}.</p>
+            </>
+          );
+        })()}
+        {kitsFor(record.definitionCode).length > 0 && (
+          <>
+            <Kicker className="mt-5 block">Needed for</Kicker>
+            <ul className="mt-2 space-y-1">
+              {kitsFor(record.definitionCode).map(({ kit, section, optional }) => (
+                <li key={kit.id + section}>
+                  <a
+                    href={href({ name: 'project', projectId: project.id, tab: 'readiness', sub: kit.id })}
+                    className="flex items-baseline justify-between gap-3 text-sm hover:text-accent"
+                  >
+                    <span>{kit.name}</span>
+                    <span className="text-[10px] font-bold uppercase tracking-widest text-ink/45">
+                      {section === 'before' ? (optional ? 'Helps before' : 'Needed before') : optional ? 'Sometimes makes' : 'Makes'}
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </>
         )}
       </section>
 

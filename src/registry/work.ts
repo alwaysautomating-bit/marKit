@@ -251,6 +251,49 @@ export const KITS: Kit[] = [
 
 export const KITS_BY_ID = new Map(KITS.map((k) => [k.id, k]));
 
+/** Which kinds of work need an asset, and whether before starting or as output. */
+export function kitsFor(code: string): { kit: Kit; section: 'before' | 'produces'; optional: boolean }[] {
+  const out: { kit: Kit; section: 'before' | 'produces'; optional: boolean }[] = [];
+  for (const kit of KITS) {
+    for (const section of ['before', 'produces'] as const) {
+      const it = kit[section].find((i) => i.code === code);
+      if (it) out.push({ kit, section, optional: !!it.optional });
+    }
+  }
+  return out;
+}
+
+export interface HatLoad {
+  hat: HatId;
+  /** Distinct assets across all kits this hat owns that aren't approved yet. */
+  open: number;
+  /** Required before-you-start items that are missing: these block work. */
+  blocking: number;
+}
+
+/** Open and blocking work per hat for one brand's records. */
+export function hatLoad(records: AssetRecord[]): HatLoad[] {
+  const byCode = new Map(records.map((r) => [r.definitionCode, r]));
+  const open = new Map<HatId, Set<string>>();
+  const blocking = new Map<HatId, Set<string>>();
+  for (const kit of KITS) {
+    for (const section of ['before', 'produces'] as const) {
+      for (const it of kit[section]) {
+        const readiness = readinessOf(byCode.get(it.code)?.approvalState ?? 'not_started');
+        if (readiness === 'ready') continue;
+        const hat = hatFor(it.code);
+        if (!open.has(hat)) open.set(hat, new Set());
+        open.get(hat)!.add(it.code);
+        if (readiness === 'missing' && section === 'before' && !it.optional) {
+          if (!blocking.has(hat)) blocking.set(hat, new Set());
+          blocking.get(hat)!.add(it.code);
+        }
+      }
+    }
+  }
+  return HATS.map((h) => ({ hat: h.id, open: open.get(h.id)?.size ?? 0, blocking: blocking.get(h.id)?.size ?? 0 }));
+}
+
 /** Approved = ready; concept or in review = drafted; not started = missing. */
 export type Readiness = 'ready' | 'drafted' | 'missing';
 

@@ -9,6 +9,10 @@ import {
   type AssetRecord,
   type CategoryCode,
   type RegistryLayer,
+  HATS,
+  HATS_BY_ID,
+  hatFor,
+  type HatId,
 } from '../registry';
 import { href, navigate } from '../org/router';
 import type { OverridePatch } from '../org/seed';
@@ -35,6 +39,7 @@ export function RegistryView({ project, records, assetCode, onOverride, docPaths
   const [category, setCategory] = useState<CategoryCode | ''>('');
   const [layer, setLayer] = useState<RegistryLayer | ''>('');
   const [state, setState] = useState<ApprovalState | ''>('');
+  const [hat, setHat] = useState<HatId | ''>('');
   const [scope, setScope] = useState<Scope>(() => (records.some((r) => r.active) ? 'active' : 'all'));
 
   const activeCount = records.filter((r) => r.active).length;
@@ -58,6 +63,7 @@ export function RegistryView({ project, records, assetCode, onOverride, docPaths
       if (category && r.category !== category) return false;
       if (layer && CATEGORIES_BY_CODE.get(r.category)?.layer !== layer) return false;
       if (state && r.approvalState !== state) return false;
+      if (hat && hatFor(r.definitionCode) !== hat) return false;
       if (q) {
         const def = DEFINITIONS_BY_CODE.get(r.definitionCode);
         const hay = `${r.definitionCode} ${r.id} ${r.name} ${def?.group ?? ''} ${def?.purpose ?? ''}`.toLowerCase();
@@ -65,9 +71,9 @@ export function RegistryView({ project, records, assetCode, onOverride, docPaths
       }
       return true;
     });
-  }, [records, query, category, layer, state, scope]);
+  }, [records, query, category, layer, state, hat, scope]);
 
-  const hasFilters = query || category || layer || state;
+  const hasFilters = query || category || layer || state || hat;
   const closeDetail = () => navigate({ name: 'project', projectId: project.id, tab: 'registry' });
 
   return (
@@ -101,7 +107,7 @@ export function RegistryView({ project, records, assetCode, onOverride, docPaths
         </div>
       </section>
 
-      <section className="mt-10 grid gap-4 border-y border-ink/10 py-5 sm:grid-cols-2 lg:grid-cols-[minmax(0,2fr)_repeat(4,minmax(0,1fr))]" aria-label="Filters">
+      <section className="mt-10 grid gap-4 border-y border-ink/10 py-5 sm:grid-cols-2 lg:grid-cols-[minmax(0,2fr)_repeat(5,minmax(0,1fr))]" aria-label="Filters">
         <label className="relative block sm:col-span-2 lg:col-span-1">
           <span className="sr-only">Search assets</span>
           <Search className="pointer-events-none absolute left-0 top-1/2 h-4 w-4 -translate-y-1/2 text-ink/30" />
@@ -140,6 +146,15 @@ export function RegistryView({ project, records, assetCode, onOverride, docPaths
           </select>
         </label>
         <label>
+          <span className="sr-only">Who does it</span>
+          <select value={hat} onChange={(e) => setHat(e.target.value as HatId | '')} className={selectClass}>
+            <option value="">All hats</option>
+            {HATS.map((h) => (
+              <option key={h.id} value={h.id}>{h.name}</option>
+            ))}
+          </select>
+        </label>
+        <label>
           <span className="sr-only">Approval state</span>
           <select value={state} onChange={(e) => setState(e.target.value as ApprovalState | '')} className={selectClass}>
             <option value="">All states</option>
@@ -154,7 +169,7 @@ export function RegistryView({ project, records, assetCode, onOverride, docPaths
         <span>{filtered.length} asset{filtered.length === 1 ? '' : 's'}</span>
         {hasFilters && (
           <button
-            onClick={() => { setQuery(''); setCategory(''); setLayer(''); setState(''); }}
+            onClick={() => { setQuery(''); setCategory(''); setLayer(''); setState(''); setHat(''); }}
             className="inline-flex items-center gap-1 hover:text-accent"
           >
             <X className="h-3 w-3" /> Clear filters
@@ -181,6 +196,7 @@ export function RegistryView({ project, records, assetCode, onOverride, docPaths
                   <span className="block truncate text-[11px] text-ink/40">
                     {CATEGORIES_BY_CODE.get(r.category)?.name}
                     {DEFINITIONS_BY_CODE.get(r.definitionCode)?.group ? ` · ${DEFINITIONS_BY_CODE.get(r.definitionCode)?.group}` : ''}
+                    {` · ${HATS_BY_ID.get(hatFor(r.definitionCode))?.name}`}
                     {!r.active && ' · not active'}
                   </span>
                 </span>
