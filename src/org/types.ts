@@ -41,6 +41,55 @@ export interface AssetDraft {
   updatedAt: number;
 }
 
+export type VideoFormatId = 'howto' | 'review' | 'story' | 'sketch';
+export type VideoChannel = 'founder' | 'blue-dot' | 'creator';
+export type VideoStatus = 'idea' | 'scripted' | 'shot' | 'posted';
+
+/** One beat of a video script. */
+export interface VideoBeat {
+  /** What you say. */
+  say: string;
+  /** On-screen text. Set one sentence per line (BD-TYPE-002). */
+  onscreen?: string;
+  /** What should be on screen while you say it. */
+  broll?: string;
+  /** Library clips picked for this beat. */
+  clipIds?: string[];
+}
+
+export interface VideoDraft {
+  id: string;
+  title: string;
+  format: VideoFormatId;
+  channel: VideoChannel;
+  status: VideoStatus;
+  beats: Record<string, VideoBeat>;
+  /** Extra slots: search keywords, prerequisites, guardrail check. */
+  extras: Record<string, string>;
+  /** Campaign this video is for, if any. */
+  campaignId?: string;
+  sourceNoteIds?: string[];
+  createdAt: number;
+  updatedAt: number;
+}
+
+export type BrollKind = 'receipt' | 'screen' | 'hands' | 'objects' | 'place' | 'you';
+
+/** A B-roll clip you have, or one you still need to shoot. */
+export interface BrollClip {
+  id: string;
+  title: string;
+  kind: BrollKind;
+  status: 'wanted' | 'have';
+  /** File name or link. */
+  file?: string;
+  tags: string[];
+  notes?: string;
+  /** Starter-kit shot this came from. */
+  starter?: number;
+  createdAt: number;
+}
+
 export type CampaignStatus = 'planning' | 'producing' | 'live' | 'done';
 export type DeliverableStatus = 'todo' | 'drafting' | 'review' | 'done';
 
@@ -85,6 +134,10 @@ export interface OrgProject {
   positioning?: string;
   lines?: BrandLine[];
   registryOverrides: Record<string, RecordOverride>;
+  /** Video scripts (Video tab). */
+  videos?: VideoDraft[];
+  /** B-roll library and wanted list. */
+  broll?: BrollClip[];
   /** Campaigns. Undefined means: show the repo seed's campaigns until the first edit. */
   campaigns?: Campaign[];
   /** Drafts by asset code. */

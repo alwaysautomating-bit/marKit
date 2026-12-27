@@ -15,7 +15,7 @@ It is deliberately broader than any one brand’s launch needs: each brand activ
 
 ## App capability summary
 
-**4** generated · **4** partial · **309** not yet built · **317** total · **41** launch-critical
+**5** generated · **4** partial · **310** not yet built · **319** total · **41** launch-critical
 
 | # | Category | Layer | Assets | ✅ | 🟡 | ⬜ |
 |---|---|---|---:|---:|---:|---:|
@@ -30,7 +30,7 @@ It is deliberately broader than any one brand’s launch needs: each brand activ
 | 08 | [Composition & layout system](#8-lay) | creative | 15 | 0 | 0 | 15 |
 | 09 | [Digital design system](#9-dsn) | creative | 19 | 0 | 0 | 19 |
 | 10 | [Website asset suite](#10-web) | applied | 19 | 0 | 1 | 18 |
-| 11 | [Social media asset suite](#11-soc) | applied | 39 | 1 | 0 | 38 |
+| 11 | [Social media asset suite](#11-soc) | applied | 41 | 2 | 0 | 39 |
 | 12 | [Campaign & advertising assets](#12-cmp) | applied | 18 | 0 | 0 | 18 |
 | 13 | [Sales & business development](#13-sal) | applied | 16 | 1 | 2 | 13 |
 | 14 | [Editorial & publishing assets](#14-edt) | applied | 15 | 0 | 0 | 15 |
@@ -389,6 +389,8 @@ Category depends on: Brand foundations, Logo & identity suite, Composition & lay
 | [ ] | SOC-028 | Branded transitions | Scene changes |  | MP4 |  | ⬜ Planned |
 | [ ] | SOC-029 | Watermarks | Attribution on video |  | PNG |  | ⬜ Planned |
 | [ ] | SOC-030 | End screens | Calls to action |  | MP4, PNG |  | ⬜ Planned |
+| [x] | SOC-040 | Video scripts and shoot sheets | Beat-by-beat scripts by format, with teleprompter lines and B-roll cues |  | MD |  | ✅ Generates<br><sub>`Video tab`</sub> |
+| [ ] | SOC-041 | B-roll library | Clips you have and shots you still need, by kind and tag |  | MP4, MD |  | ⬜ Planned |
 
 **Platform variations**
 
@@ -587,7 +589,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 
 ### Blue Dot Technology
 
-96 active assets · 76 started · 3 approved
+98 active assets · 78 started · 3 approved
 
 | Record | Asset | State | Rights | Source | Notes |
 |---|---|---|---|---|---|
@@ -621,7 +623,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-FND-014 | Creative manifesto | 🔵 In review | not applicable | `brands/blue-dot-technology/story-as-marketing.md` | Story is the marketing. |
 | BD-FND-015 | Brand boundaries | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md`<br>`brands/blue-dot-technology/README.md`<br>`brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Claims we can/can’t make; no third-party marks; strategic sacrifice (§06). |
 | BD-FND-018 | Taste library | 🟠 Concept | not applicable | `brands/blue-dot-technology/taste/README.md`<br>`brands/blue-dot-technology/taste/typography.md`<br>`brands/blue-dot-technology/../TASTE_LIBRARY.md` | Typography registers (declarative, editorial, documentary, functional) and eight proposed rules of taste. Other domains start when their first decision lands. |
-| BD-FND-019 | Design decision log | 🔵 In review | not applicable | `brands/blue-dot-technology/decisions/README.md`<br>`brands/blue-dot-technology/decisions/BD-TYPE-001.md` | BD-TYPE-001 accepted Dec 24, 2026: Anybody Black 900 for declarative display. In tokens since Dec 25, 2026 (display Anybody 900, sans Be Vietnam Pro). |
+| BD-FND-019 | Design decision log | 🔵 In review | not applicable | `brands/blue-dot-technology/decisions/README.md`<br>`brands/blue-dot-technology/decisions/BD-TYPE-001.md`<br>`brands/blue-dot-technology/decisions/BD-TYPE-002.md` | BD-TYPE-001 accepted Dec 24, 2026: Anybody Black 900 for declarative display, in tokens since Dec 25. BD-TYPE-002 accepted Dec 26, 2026: one sentence per line in stacked headlines, shrink to fit. |
 | BD-FND-020 | Rejection archive | 🟠 Concept | not applicable | `brands/blue-dot-technology/rejections/README.md`<br>`brands/blue-dot-technology/rejections/2026-12-24-serif-led-hero.md` | First entry logged; images not in the repo yet. |
 | BD-GFX-002 | Brand illustrations | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/KeepsakePoster`<br>`brands/blue-dot-technology/components/Chip3D` | Original object illustrations (chip, calculator, luggable, tower, Texas map). |
 | BD-GFX-003 | Mascots | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/toxic-tech/campaign-bible.md`<br>`brands/blue-dot-technology/campaigns/toxic-tech/README.md` | Toxic Tech campaign (planning): the Healed Millennial Mom and the Oil Barons. Character bible not in the repo yet. |
@@ -636,7 +638,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-LAY-001 | Master layout grid | ⬜ Not started | not applicable |  |  |
 | BD-LAY-004 | Social grid | ⬜ Not started | not applicable |  |  |
 | BD-LAY-007 | Image and text compositions | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/PortraitPair` |  |
-| BD-LAY-009 | Typography-only compositions | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/TypeTile` |  |
+| BD-LAY-009 | Typography-only compositions | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/TypeTile`<br>`brands/blue-dot-technology/components/LineStack`<br>`brands/blue-dot-technology/decisions/BD-TYPE-002.md` | Stacked-word tiles; LineStack sets one sentence per line, sized to fit (BD-TYPE-002). |
 | BD-LAY-013 | Spacing system | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.css` |  |
 | BD-PHO-003 | Place | 🟠 Concept | pending verification | `brands/blue-dot-technology/assets/Photography` | Placeholder Dallas views; provenance unrecorded. |
 | BD-PHO-013 | Atmosphere | 🟠 Concept | pending verification | `brands/blue-dot-technology/assets/Photography` |  |
@@ -663,6 +665,8 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-SOC-035 | LinkedIn document carousels | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/toxic-tech/carousel-posts-overview.png`<br>`brands/blue-dot-technology/campaigns/toxic-tech/README.md` | Four Toxic Tech carousels (19 slides). Source files not in the repo. |
 | BD-SOC-038 | Content calendar | ⬜ Not started | not applicable |  |  |
 | BD-SOC-039 | Community management guide | 🔵 In review | not applicable | `brands/blue-dot-technology/communication-pushback-guide.md` | Communication & Pushback Guide v1.1: five comment modes, the Blue-Box Stop, accountability boundary. |
+| BD-SOC-040 | Video scripts and shoot sheets | 🟠 Concept | not applicable | `brands/blue-dot-technology/content/founder-video-kit.md` | Video tab: four formats (how-to, review, story, sketch), checks, shoot sheet download. No scripts saved in the repo yet. |
+| BD-SOC-041 | B-roll library | 🟠 Concept | not applicable | `brands/blue-dot-technology/content/b-roll-guide.md` | B-roll guide and 24-shot starter kit. No footage yet; tracked in Video → B-roll. |
 | BD-STR-001 | Business objectives | 🟠 Concept | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Brief §02 Business objectives: near-, medium- and long-term outcomes named. Gap: no numbers or dates. |
 | BD-STR-002 | Market thesis | 🔵 In review | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Brief §03 Market thesis. |
 | BD-STR-003 | Competitive landscape | 🟠 Concept | not applicable | `brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Brief §05 Competitive positioning. Gap: positioning is written, the named alternatives a customer would compare are thin. |

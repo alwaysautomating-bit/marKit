@@ -97,6 +97,8 @@ export const BLUE_DOT_COVERAGE: Record<string, Coverage> = {
   'SOC-010': { sources: ['content/drafts/03-i-had-to-ai-enable-myself.md', 'content/drafts/journal-01-ai-needs-a-pr-campaign.md', 'voice-of-laura/SKILL.md'], state: 'concept', notes: 'Founder voice: 03 and Journal 01. Draft and check against the Voice of Laura skill.' },
   'SOC-023': { sources: ['content/founder-video-kit.md'], state: 'concept', notes: 'Founder video open copy: three intros, the origin beat and the "Here\'s what I know about…" segment line. Title card design not started.' },
   'SOC-024': { sources: ['content/founder-video-kit.md'], state: 'concept', notes: 'Founder video close copy and signature phrases. Title card design not started.' },
+  'SOC-040': { sources: ['content/founder-video-kit.md'], state: 'concept', notes: 'Video tab: four formats (how-to, review, story, sketch), checks, shoot sheet download. No scripts saved in the repo yet.' },
+  'SOC-041': { sources: ['content/b-roll-guide.md'], state: 'concept', notes: 'B-roll guide and 24-shot starter kit. No footage yet; tracked in Video → B-roll.' },
   'SOC-039': { sources: ['communication-pushback-guide.md'], state: 'in_review', notes: 'Communication & Pushback Guide v1.1: five comment modes, the Blue-Box Stop, accountability boundary.' },
   'CMP-017': { sources: ['campaigns/toxic-tech/campaign-bible.md', 'campaigns/toxic-tech/README.md'], state: 'concept', notes: 'Toxic Tech campaign bible (planning). Each new campaign gets its own brief in campaigns/<name>/.' },
   'SOC-035': { sources: ['campaigns/toxic-tech/carousel-posts-overview.png', 'campaigns/toxic-tech/README.md'], state: 'concept', notes: 'Four Toxic Tech carousels (19 slides). Source files not in the repo.' },

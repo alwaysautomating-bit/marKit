@@ -404,6 +404,8 @@ const social = defineCategory('SOC', [
   ['Profile bio', 'Platform bio copy', { group: PR, formats: ['MD'], app: 'generates', appSource: 'kit.tacticalAssets.socialMediaBio' }],
   ['Content calendar', 'What publishes where and when, for campaigns and ongoing work', { group: ED, formats: ['MD', 'JSON'], launch: true }],
   ['Community management guide', 'How to answer comments, pushback and DMs', { group: ED, formats: ['MD'] }],
+  ['Video scripts and shoot sheets', 'Beat-by-beat scripts by format, with teleprompter lines and B-roll cues', { group: VI, formats: ['MD'], app: 'generates', appSource: 'Video tab' }],
+  ['B-roll library', 'Clips you have and shots you still need, by kind and tag', { group: VI, formats: ['MP4', 'MD'] }],
 ]);
 
 /* ------------------------------------------------------------------ */
