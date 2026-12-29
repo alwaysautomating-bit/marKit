@@ -564,7 +564,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 
 ### Blue Dot Technology
 
-84 active assets · 66 started · 3 approved
+90 active assets · 73 started · 3 approved
 
 | Record | Asset | State | Rights | Source | Notes |
 |---|---|---|---|---|---|
@@ -581,7 +581,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-CMP-011 | Billboard artwork | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/Wheatpaste` |  |
 | BD-CMP-012 | Print advertisements | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/MainframeAd` |  |
 | BD-CMP-013 | Direct mail artwork | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/MatchbookTruck` |  |
-| BD-CMP-017 | Campaign brief | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/toxic-tech/campaign-bible.md`<br>`brands/blue-dot-technology/campaigns/toxic-tech/README.md` | Toxic Tech campaign bible (planning). Each new campaign gets its own brief in campaigns/<name>/. |
+| BD-CMP-017 | Campaign brief | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/toxic-tech/campaign-bible.md`<br>`brands/blue-dot-technology/campaigns/toxic-tech/README.md`<br>`brands/blue-dot-technology/campaigns/toxic-tech/copy/launch-post.md`<br>`brands/blue-dot-technology/campaigns/build-once-elevate-everyone/README.md`<br>`brands/blue-dot-technology/campaigns/engineering-archives/README.md`<br>`brands/blue-dot-technology/campaigns/state-of-enterprise-ai/README.md` | Toxic Tech campaign bible (planning). Each new campaign gets its own brief in campaigns/<name>/. |
 | BD-DSN-001 | Design tokens | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json`<br>`brands/blue-dot-technology/tokens.css` |  |
 | BD-EDT-003 | Article header | 🟠 Concept | not applicable | `brands/blue-dot-technology/content/drafts/01-future-of-work-texas-address.md`<br>`brands/blue-dot-technology/content/drafts/02-five-standards-ai-enabled.md`<br>`brands/blue-dot-technology/content/drafts/04-why-operators-dont-trust-transformation.md` | Company-voice articles 01, 02, 04 drafted; review in content/README.md. |
 | BD-EDT-007 | Field notes template | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/JournalCard`<br>`brands/blue-dot-technology/content/drafts/journal-01-ai-needs-a-pr-campaign.md` | Journal Entry 01 drafted. |
@@ -603,7 +603,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-FND-019 | Design decision log | 🔵 In review | not applicable | `brands/blue-dot-technology/decisions/README.md`<br>`brands/blue-dot-technology/decisions/BD-TYPE-001.md` | BD-TYPE-001 accepted Dec 24, 2026: Anybody Black 900 for declarative display. In tokens since Dec 25, 2026 (display Anybody 900, sans Be Vietnam Pro). |
 | BD-FND-020 | Rejection archive | 🟠 Concept | not applicable | `brands/blue-dot-technology/rejections/README.md`<br>`brands/blue-dot-technology/rejections/2026-12-24-serif-led-hero.md` | First entry logged; images not in the repo yet. |
 | BD-GFX-002 | Brand illustrations | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/KeepsakePoster`<br>`brands/blue-dot-technology/components/Chip3D` | Original object illustrations (chip, calculator, luggable, tower, Texas map). |
-| BD-GFX-003 | Mascots | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/toxic-tech/campaign-bible.md`<br>`brands/blue-dot-technology/campaigns/toxic-tech/README.md` | Toxic Tech campaign (planning): the Healed Millennial Mom and the Oil Barons. Character bible not in the repo yet. |
+| BD-GFX-003 | Mascots | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/toxic-tech/campaign-bible.md`<br>`brands/blue-dot-technology/campaigns/toxic-tech/character-bible.md`<br>`brands/blue-dot-technology/campaigns/toxic-tech/README.md` | Toxic Tech campaign (planning): the Healed Millennial Mom (character bible added) and the Oil Barons. |
 | BD-GFX-008 | Repeating patterns | 🔵 In review | not applicable | `brands/blue-dot-technology/components/bundle.css` | Punch-card hole grid (.punch) |
 | BD-GFX-009 | Textures | 🔵 In review | not applicable | `brands/blue-dot-technology/components/bundle.css` | 2% grain overlay (.grain) |
 | BD-GFX-010 | Stamps | 🟠 Concept | not applicable | `brands/blue-dot-technology/README.md` |  |
@@ -617,10 +617,12 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-LAY-007 | Image and text compositions | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/PortraitPair` |  |
 | BD-LAY-009 | Typography-only compositions | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/TypeTile` |  |
 | BD-LAY-013 | Spacing system | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.css` |  |
+| BD-MOT-004 | Kinetic typography | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/toxic-tech/README.md` | Kinetic quote cards (punch-phrase reveal) rendered in the blue-dot-design-system studio. |
 | BD-PHO-003 | Place | 🟠 Concept | pending verification | `brands/blue-dot-technology/assets/Photography` | Placeholder Dallas views; provenance unrecorded. |
 | BD-PHO-013 | Atmosphere | 🟠 Concept | pending verification | `brands/blue-dot-technology/assets/Photography` |  |
 | BD-PHO-018 | Crop rules | 🔵 In review | not applicable | `brands/blue-dot-technology/material-campaigns.md` | Crop log as x/y/w fractions. |
 | BD-PHY-001 | Business cards | ⬜ Not started | not applicable |  |  |
+| BD-PHY-009 | T-shirts | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/toxic-tech/README.md` | Tees: Closure is a data export · Audacity · Financially unavailable. Mockups in the studio. |
 | BD-PHY-021 | Vehicle graphics | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/MatchbookTruck` |  |
 | BD-PRS-001 | Brand at a glance | ⬜ Not started | not applicable |  |  |
 | BD-PRS-013 | Brand guidelines | ⬜ Not started | not applicable |  |  |
@@ -633,14 +635,18 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-SOC-001 | Profile images | ⬜ Not started | not applicable |  |  |
 | BD-SOC-002 | Platform banners | ⬜ Not started | not applicable |  |  |
 | BD-SOC-005 | Brand statement posts | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/TypeTile` |  |
+| BD-SOC-007 | Quote cards | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/toxic-tech/README.md` | Animated quote cards: Red Flags, No Longer Tolerated, Green Flags, Things She Says. MP4s in the blue-dot-design-system studio. |
+| BD-SOC-008 | Data and statistics posts | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/engineering-archives/exhibit-009.png`<br>`brands/blue-dot-technology/content/ideas/laura-the-pioneer-bae.md` | Exhibit 009: BAE three-way benchmark (synthetic, in-sample). Verify before posting. |
 | BD-SOC-009 | Industry commentary | 🟠 Concept | not applicable | `brands/blue-dot-technology/content/drafts/01-future-of-work-texas-address.md`<br>`brands/blue-dot-technology/content/drafts/02-five-standards-ai-enabled.md`<br>`brands/blue-dot-technology/content/drafts/04-why-operators-dont-trust-transformation.md` | LinkedIn cuts of articles 01, 02, 04. |
 | BD-SOC-010 | Founder observations | 🟠 Concept | not applicable | `brands/blue-dot-technology/content/drafts/03-i-had-to-ai-enable-myself.md`<br>`brands/blue-dot-technology/content/drafts/journal-01-ai-needs-a-pr-campaign.md`<br>`brands/blue-dot-technology/voice-of-laura/SKILL.md` | Founder voice: 03 and Journal 01. Draft and check against the Voice of Laura skill. |
+| BD-SOC-018 | Case study carousels | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/engineering-archives/README.md`<br>`brands/blue-dot-technology/campaigns/engineering-archives/july-receipts-linkedin-posts.md` | From the Engineering Archives: exhibits 001–009 and July receipts posts 01–06. |
+| BD-SOC-022 | Video thumbnails | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/state-of-enterprise-ai/run-sheet.md` | State of Enterprise AI long-form video: 10-section run sheet. Not recorded. |
 | BD-SOC-023 | Opening title cards | 🟠 Concept | not applicable | `brands/blue-dot-technology/content/founder-video-kit.md` | Founder video open copy: three intros, the origin beat and the "Here's what I know about…" segment line. Title card design not started. |
 | BD-SOC-024 | Closing title cards | 🟠 Concept | not applicable | `brands/blue-dot-technology/content/founder-video-kit.md` | Founder video close copy and signature phrases. Title card design not started. |
 | BD-SOC-031 | Square posts · 1:1 | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/SocialFrames` |  |
 | BD-SOC-033 | Stories and vertical video · 9:16 | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/SocialFrames` |  |
-| BD-SOC-035 | LinkedIn document carousels | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/toxic-tech/carousel-posts-overview.png`<br>`brands/blue-dot-technology/campaigns/toxic-tech/README.md` | Four Toxic Tech carousels (19 slides). Source files not in the repo. |
-| BD-SOC-038 | Content calendar | ⬜ Not started | not applicable |  |  |
+| BD-SOC-035 | LinkedIn document carousels | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/toxic-tech/carousel-posts-overview.png`<br>`brands/blue-dot-technology/campaigns/toxic-tech/README.md`<br>`brands/blue-dot-technology/campaigns/build-once-elevate-everyone/carousel.pdf` | Four Toxic Tech carousels (19 slides, source files not in the repo). Build Once, Elevate Everyone: 10-slide five-level enablement carousel, in review. |
+| BD-SOC-038 | Content calendar | 🟠 Concept | not applicable | `brands/blue-dot-technology/content/ideas/README.md` | Posting calendar not started; open items and parked ideas listed. |
 | BD-SOC-039 | Community management guide | 🔵 In review | not applicable | `brands/blue-dot-technology/communication-pushback-guide.md` | Communication & Pushback Guide v1.1: five comment modes, the Blue-Box Stop, accountability boundary. |
 | BD-TYP-001 | Primary display typeface | ✅ Approved | not applicable | `brands/blue-dot-technology/tokens.json`<br>`brands/blue-dot-technology/decisions/BD-TYPE-001.md`<br>`brands/blue-dot-technology/taste/typography.md` | Anybody Black 900, uppercase, slightly tightened. BD-TYPE-001, accepted Dec 24, 2026. |
 | BD-TYP-002 | Secondary display typeface | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.json` | Instrument Serif |

@@ -4,6 +4,8 @@
 
 Status: **planning.** Nothing here is approved.
 
+Brand signature: *High tech without the high horse.* Caption on every post: *Closure is a data export. #imher*
+
 The Healed Millennial Mom is the recurring character who ties a year of content together. The comedy attracts attention. The operational expertise establishes credibility. The working software demonstrates the alternative.
 
 ## Companion assets
@@ -11,7 +13,12 @@ The Healed Millennial Mom is the recurring character who ties a year of content 
 | Asset | File | Status |
 |---|---|---|
 | Campaign Bible | [`campaign-bible.md`](campaign-bible.md) | Saved (December 19, 2026 thread collapse) |
-| The Healed Millennial Mom — Character Bible | `character-bible.md` | **Not in the repo yet.** Paste Claude's character bible to add it. |
+| The Healed Millennial Mom — Character Bible | [`character-bible.md`](character-bible.md) | Added from the build thread (draft) |
+| TOXIC TECH launch post (origin timeline) | [`copy/launch-post.md`](copy/launch-post.md) | Draft |
+| 2027 marketing asset inventory | [`copy/asset-inventory-2027.md`](copy/asset-inventory-2027.md) | Snapshot |
+| Animated quote cards: Red Flags (9), No Longer Tolerated (7), Green Flags (7), Things She Says (10, black and white) | Studio `marketing/2027-campaign/` (MP4) | Made |
+| Tees: Closure is a data export · Audacity · Financially unavailable (light + dark) | Studio `marketing/2027-campaign/` (PNG) | Mockups made |
+| Someone's Mom POV episodes | Laura films; studio `someones-mom` campaign | Ongoing |
 | Securely Attached Architecture — Technical Doctrine | — | Proposed. Source material is in the campaign bible, §6–§11. |
 
 ## Schedule
