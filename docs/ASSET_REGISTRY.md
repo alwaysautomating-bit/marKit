@@ -589,7 +589,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 
 ### Blue Dot Technology
 
-105 active assets · 86 started · 5 approved
+106 active assets · 87 started · 6 approved
 
 | Record | Asset | State | Rights | Source | Notes |
 |---|---|---|---|---|---|
@@ -623,7 +623,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-FND-014 | Creative manifesto | 🔵 In review | not applicable | `brands/blue-dot-technology/story-as-marketing.md` | Story is the marketing. |
 | BD-FND-015 | Brand boundaries | 🔵 In review | not applicable | `brands/blue-dot-technology/campaign-platform.md`<br>`brands/blue-dot-technology/README.md`<br>`brands/blue-dot-technology/marketing-strategy-brief-2027.md` | Claims we can/can’t make; no third-party marks; strategic sacrifice (§06). |
 | BD-FND-018 | Taste library | 🟠 Concept | not applicable | `brands/blue-dot-technology/taste/README.md`<br>`brands/blue-dot-technology/taste/typography.md`<br>`brands/blue-dot-technology/../TASTE_LIBRARY.md` | Typography registers (declarative, editorial, documentary, functional) and eight proposed rules of taste. Other domains start when their first decision lands. |
-| BD-FND-019 | Design decision log | 🔵 In review | not applicable | `brands/blue-dot-technology/decisions/README.md`<br>`brands/blue-dot-technology/decisions/BD-TYPE-001.md`<br>`brands/blue-dot-technology/decisions/BD-TYPE-002.md`<br>`brands/blue-dot-technology/decisions/BD-TYPE-003.md` | BD-TYPE-003 accepted Dec 30, 2026: four-face family, Anybody used sparingly, Inter 800 for campaign headlines. BD-TYPE-001 accepted Dec 24, 2026: Anybody Black 900 for declarative display, in tokens since Dec 25. BD-TYPE-002 accepted Dec 26, 2026: one sentence per line in stacked headlines, shrink to fit. |
+| BD-FND-019 | Design decision log | 🔵 In review | not applicable | `brands/blue-dot-technology/decisions/README.md`<br>`brands/blue-dot-technology/decisions/BD-TYPE-001.md`<br>`brands/blue-dot-technology/decisions/BD-TYPE-002.md`<br>`brands/blue-dot-technology/decisions/BD-TYPE-003.md`<br>`brands/blue-dot-technology/decisions/BD-LAY-001.md` | BD-LAY-001 accepted Dec 30, 2026: left-aligned by default, never a lone centred headline on the first screen. BD-TYPE-003 accepted Dec 30, 2026: four-face family, Anybody used sparingly, Inter 800 for campaign headlines. BD-TYPE-001 accepted Dec 24, 2026: Anybody Black 900 for declarative display, in tokens since Dec 25. BD-TYPE-002 accepted Dec 26, 2026: one sentence per line in stacked headlines, shrink to fit. |
 | BD-FND-020 | Rejection archive | 🟠 Concept | not applicable | `brands/blue-dot-technology/rejections/README.md`<br>`brands/blue-dot-technology/rejections/2026-12-24-serif-led-hero.md` | First entry logged; images not in the repo yet. |
 | BD-GFX-002 | Brand illustrations | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/KeepsakePoster`<br>`brands/blue-dot-technology/components/Chip3D` | Original object illustrations (chip, calculator, luggable, tower, Texas map). |
 | BD-GFX-003 | Mascots | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/toxic-tech/campaign-bible.md`<br>`brands/blue-dot-technology/campaigns/toxic-tech/character-bible.md`<br>`brands/blue-dot-technology/campaigns/toxic-tech/README.md` | Toxic Tech campaign (planning): the Healed Millennial Mom (character bible added) and the Oil Barons. |
@@ -640,6 +640,7 @@ Each activated asset becomes a typed `AssetRecord` (`src/registry/types.ts`). Ex
 | BD-LAY-007 | Image and text compositions | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/PortraitPair` |  |
 | BD-LAY-009 | Typography-only compositions | 🟠 Concept | not applicable | `brands/blue-dot-technology/components/TypeTile`<br>`brands/blue-dot-technology/components/LineStack`<br>`brands/blue-dot-technology/decisions/BD-TYPE-002.md` | Stacked-word tiles; LineStack sets one sentence per line, sized to fit (BD-TYPE-002). |
 | BD-LAY-013 | Spacing system | 🔵 In review | not applicable | `brands/blue-dot-technology/tokens.css` |  |
+| BD-LAY-014 | Alignment rules | ✅ Approved | not applicable | `brands/blue-dot-technology/decisions/BD-LAY-001.md`<br>`brands/blue-dot-technology/taste/layout.md`<br>`brands/blue-dot-technology/rejections/2026-12-30-centred-headline-first-screen.md` | BD-LAY-001, accepted Dec 30, 2026: never centre text; left-aligned is the default. The first screen is never a lone centred headline. |
 | BD-MOT-004 | Kinetic typography | 🟠 Concept | not applicable | `brands/blue-dot-technology/campaigns/toxic-tech/README.md` | Kinetic quote cards (punch-phrase reveal) rendered in the blue-dot-design-system studio. |
 | BD-PHO-003 | Place | 🟠 Concept | pending verification | `brands/blue-dot-technology/assets/Photography` | Placeholder Dallas views; provenance unrecorded. |
 | BD-PHO-013 | Atmosphere | 🟠 Concept | pending verification | `brands/blue-dot-technology/assets/Photography` |  |

@@ -9,7 +9,7 @@ Four registers. Each typeface has a job and a feeling; pick by the job the piece
 **Anybody Black (900), uppercase, slightly tightened.** Set through `--font-display`.
 
 - **Communicates:** authority, conviction, directness.
-- **Use for:** hero statements, manifestos, brand posters, the closing slide of a carousel. One declarative line per screen or section at most.
+- **Use for:** hero statements, manifestos, brand posters, the closing slide of a carousel. One declarative line per screen or section at most. Not page titles: those are sentences, set in the body face ([BD-LAY-001](../decisions/BD-LAY-001.md)).
 - **Not for:** personal stories, reflection, anything that should feel quiet or literary. Not section headings, navigation, buttons or body copy: used everywhere it stops standing out ([BD-TYPE-003](../decisions/BD-TYPE-003.md)).
 - **Decided in:** [BD-TYPE-001](../decisions/BD-TYPE-001.md).
 
