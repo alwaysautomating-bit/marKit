@@ -9,6 +9,7 @@ previous: Centred article and page heads, with a large block of heavy headline f
 selected: Left-aligned text everywhere; the first screen shows the headline, the dek and the start of the content on one left edge
 source_of_truth: smiddy.click site/css/site.css (Alignment block)
 scope: Every screen, page, slide and asset: website, journal, services, decks, documents, social
+narrows: BD-TYPE-003 (page titles move from Anybody to the body face)
 reconsider_when: Never, without a new decision record from Laura Smiddy
 supersedes: null
 superseded_by: null
@@ -24,7 +25,8 @@ rejections: [2026-12-30-centred-headline-first-screen]
 1. **Never centre text.** Left-aligned is the default for headlines, deks, labels, body copy, captions and calls to action.
 2. **The first screen is never just a headline.** No square of heavy text floating in the middle of the most valuable part of the screen. The first screen shows the headline, the dek and the start of the real content: the image, the first paragraph or the product.
 3. **One left edge.** Eyebrow, headline, dek and content start on the same left edge.
-4. **Long headlines aren't posters.** A headline that's a full sentence is set in the body face (Be Vietnam Pro, heavy, sentence case) at a moderate size, wide enough to run in two lines, not stacked capitals in Anybody.
+4. **Long headlines aren't posters.** A headline that's a full sentence is set in the body face (Be Vietnam Pro, heavy, sentence case) at a moderate size, wide enough to run in two lines, not stacked capitals in Anybody. On the website this covers every page title; Anybody stays for the home hero and the photo bands. This narrows [BD-TYPE-003](BD-TYPE-003.md), which had kept page titles in Anybody.
+5. **Same left edge on every section.** Narrow reading columns start where the wide ones do; they don't sit centred inside them.
 
 ## Why
 
