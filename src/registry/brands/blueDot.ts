@@ -34,7 +34,7 @@ export const BLUE_DOT_COVERAGE: Record<string, Coverage> = {
   'FND-012': { sources: ['brand-voice.md', 'communication-pushback-guide.md', 'voice-of-laura/SKILL.md', 'voice-of-laura/mental-models.md', 'README.md'], state: 'approved', notes: 'Brand Voice v1.0.0 approved Dec 22, 2026 (company voice, governs). Communication & Pushback Guide v1.1 (comment modes, Blue-Box Stop, creator channel). Voice of Laura skill (founder and personal writing).' },
   'FND-013': { sources: ['campaign-platform.md', 'brand-voice.md'], state: 'approved', notes: 'Approved with Brand Voice v1.0.0 (Dec 22, 2026). Master: The future of work has a Texas address. · Tagline: Less hype. More horsepower. · Essence: Good work. Better tools. · Brand line: Build the capability. · Action: PUT AI TO WORK. · Texas has range. · Less theater. More working technology. · Copy library: Brand Voice §15.' },
   'FND-018': { sources: ['taste/README.md', 'taste/typography.md', '../TASTE_LIBRARY.md'], state: 'concept', notes: 'Typography registers (declarative, editorial, documentary, functional) and eight proposed rules of taste. Other domains start when their first decision lands.' },
-  'FND-019': { sources: ['decisions/README.md', 'decisions/BD-TYPE-001.md', 'decisions/BD-TYPE-002.md'], state: 'in_review', notes: 'BD-TYPE-001 accepted Dec 24, 2026: Anybody Black 900 for declarative display, in tokens since Dec 25. BD-TYPE-002 accepted Dec 26, 2026: one sentence per line in stacked headlines, shrink to fit.' },
+  'FND-019': { sources: ['decisions/README.md', 'decisions/BD-TYPE-001.md', 'decisions/BD-TYPE-002.md', 'decisions/BD-TYPE-003.md'], state: 'in_review', notes: 'BD-TYPE-003 accepted Dec 30, 2026: four-face family, Anybody used sparingly, Inter 800 for campaign headlines. BD-TYPE-001 accepted Dec 24, 2026: Anybody Black 900 for declarative display, in tokens since Dec 25. BD-TYPE-002 accepted Dec 26, 2026: one sentence per line in stacked headlines, shrink to fit.' },
   'FND-020': { sources: ['rejections/README.md', 'rejections/2026-12-24-serif-led-hero.md'], state: 'concept', notes: 'First entry logged; images not in the repo yet.' },
   'FND-002': { sources: ['README.md', 'campaign-platform.md', 'content/drafts/03-i-had-to-ai-enable-myself.md', 'story/README.md', 'story/cosmos-and-me.md', 'story/the-digital-bow.md', 'story/a-little-mask-empire.md'], state: 'concept', notes: 'Twill & Tassel mask business (2020). Dallas 1958 lineage (first working integrated circuit); founder origin draft 03; founder journey (The Cosmos and Me, March 2026, where the Pale Blue Dot connects to the name; The Digital Bow, precision over volume). Lab-story photography in progress.' },
   'FND-014': { sources: ['story-as-marketing.md'], state: 'in_review', notes: 'Story is the marketing.' },
@@ -69,8 +69,9 @@ export const BLUE_DOT_COVERAGE: Record<string, Coverage> = {
   // 05 Typography
   'TYP-001': { sources: ['tokens.json', 'decisions/BD-TYPE-001.md', 'taste/typography.md'], state: 'approved', notes: 'Anybody Black 900, uppercase, slightly tightened. BD-TYPE-001, accepted Dec 24, 2026.' },
   'TYP-002': { sources: ['tokens.json'], state: 'in_review', notes: 'Instrument Serif' },
-  'TYP-003': { sources: ['tokens.json'], state: 'in_review', notes: 'Lora (editorial reading) / Be Vietnam Pro (functional)' },
+  'TYP-003': { sources: ['tokens.json', 'decisions/BD-TYPE-003.md'], state: 'approved', notes: 'Be Vietnam Pro (--font-body) for reading and UI; Lora for editorial reading. BD-TYPE-003.' },
   'TYP-005': { sources: ['tokens.json'], state: 'in_review', notes: 'JetBrains Mono' },
+  'TYP-007': { sources: ['tokens.json', 'decisions/BD-TYPE-003.md'], state: 'approved', notes: 'Inter 800, tight: campaign headlines only. BD-TYPE-003, accepted Dec 30, 2026.' },
   'TYP-008': { sources: ['tokens.css'], state: 'in_review' },
   'TYP-013': { sources: ['tokens.css'], state: 'in_review' },
   // 06 Graphic language

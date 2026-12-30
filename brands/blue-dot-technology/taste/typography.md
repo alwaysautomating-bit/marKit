@@ -9,9 +9,18 @@ Four registers. Each typeface has a job and a feeling; pick by the job the piece
 **Anybody Black (900), uppercase, slightly tightened.** Set through `--font-display`.
 
 - **Communicates:** authority, conviction, directness.
-- **Use for:** hero statements, campaign headlines, manifestos, brand posters, the closing slide of a carousel.
-- **Not for:** personal stories, reflection, anything that should feel quiet or literary.
+- **Use for:** hero statements, manifestos, brand posters, the closing slide of a carousel. One declarative line per screen or section at most.
+- **Not for:** personal stories, reflection, anything that should feel quiet or literary. Not section headings, navigation, buttons or body copy: used everywhere it stops standing out ([BD-TYPE-003](../decisions/BD-TYPE-003.md)).
 - **Decided in:** [BD-TYPE-001](../decisions/BD-TYPE-001.md).
+
+## Campaign headline
+
+**Inter 800, tight.** Set through `--font-headline` (`.campaign-headline`).
+
+- **Communicates:** urgency without the poster's shout.
+- **Use for:** campaign headlines only: the line that names the campaign on a post, ad or landing page.
+- **Not for:** body copy, UI, or anything that isn't a campaign headline.
+- **Decided in:** [BD-TYPE-003](../decisions/BD-TYPE-003.md).
 
 ## Editorial
 
@@ -47,4 +56,5 @@ Four registers. Each typeface has a job and a feeling; pick by the job the piece
 1. Is this piece declaring something or telling a story? Declaring: declarative. Telling: editorial.
 2. Is there a date, source or ID? Mono, at the margins.
 3. Is a person going to click, fill in or follow steps? Functional.
-4. Mixing registers in one piece is fine (an editorial body with a declarative closer). Mixing two in one headline isn't.
+4. Is it a campaign's headline? Campaign headline (Inter 800). Section headings everywhere else are functional at a heavier weight, not display.
+5. Mixing registers in one piece is fine (an editorial body with a declarative closer). Mixing two in one headline isn't.
