@@ -18,8 +18,8 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 
 | Kind of work | Ready | Drafted | Missing | Blocking |
 |---|---:|---:|---:|---|
-| Brand system | 3 | 23 | 11 | — |
-| Campaign | 1 | 22 | 11 | Primary logo (IDN-001), Master layout grid (LAY-001) |
+| Brand system | 4 | 22 | 11 | — |
+| Campaign | 2 | 22 | 10 | Primary logo (IDN-001), Master layout grid (LAY-001) |
 | Ongoing content | 1 | 12 | 11 | Social avatar (IDN-016), Social grid (LAY-004) |
 | Website | 1 | 6 | 12 | Favicon (IDN-014) |
 | Sales | 1 | 7 | 10 | Master layout grid (LAY-001) |
@@ -58,7 +58,7 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Makes | ◧ Drafted | Neutral palette `CLR-004` | Creative lead |  |
 | Makes | ◧ Drafted | Color tokens `CLR-010` | Creative lead |  |
 | Makes | ■ Ready | Primary display typeface `TYP-001` | Creative lead |  |
-| Makes | ◧ Drafted | Body typeface `TYP-003` | Creative lead |  |
+| Makes | ■ Ready | Body typeface `TYP-003` | Creative lead |  |
 | Makes | ◧ Drafted | Type scale `TYP-008` | Creative lead |  |
 | Makes | □ Missing | Font licensing registry `TYP-012` | Channels & ops |  |
 | Makes | □ Missing | Master layout grid `LAY-001` | Designer & producer |  |
@@ -95,7 +95,7 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Makes | ◧ Drafted | Campaign identity `CMP-002` | Designer & producer |  |
 | Makes | □ Missing | Campaign wordmark `CMP-003` | Designer & producer | If needed. If the campaign has a name worth a mark |
 | Makes | □ Missing | Campaign palettes `CLR-005` | Creative lead | If needed. If the look departs from the brand palette |
-| Makes | □ Missing | Specialty typefaces `TYP-007` | Creative lead | If needed. If it needs a specialty face |
+| Makes | ■ Ready | Specialty typefaces `TYP-007` | Creative lead | If needed. If it needs a specialty face |
 | Makes | ◧ Drafted | Mascots `GFX-003` | Creative lead | If needed. If it has recurring characters |
 | Makes | ◧ Drafted | Content calendar `SOC-038` | Channels & ops | The campaign’s slots on the calendar |
 | Makes | ◧ Drafted | LinkedIn document carousels `SOC-035` | Designer & producer | If needed. |

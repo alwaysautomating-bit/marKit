@@ -33,9 +33,12 @@
   --font-editorial: "Lora", Georgia, serif;
   --font-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
   --font-sans: "Be Vietnam Pro", system-ui, sans-serif;
+  --font-body: var(--font-sans); /* Reading and UI copy. Same face as --font-sans. */
+  --font-headline: "Inter", system-ui, sans-serif; /* Campaign headlines only: heavy (800) and tight. BD-TYPE-003. */
   --text-poster-xl: 900 120px/0.9 var(--font-display); /* Wheatpaste and billboard words. Uppercase only. */
   --text-poster-l: 900 64px/0.92 var(--font-display); /* Type tiles, social frames, campaign headlines. Uppercase, stacked one to three words a line. */
   --text-poster-m: 900 36px/0.95 var(--font-display); /* Print-ad headline pairs. Line one slate, line two stamp-red. */
+  --text-campaign-headline: 800 56px/1 var(--font-headline); /* Campaign headlines only. Uppercase, letter-spacing -0.035em. */
   --text-serif-display: 400 56px/60px var(--font-serif); /* Hero statements and the editorial block. Italic for the wordmark. */
   --text-keepsake-headline: 400 40px/1 var(--font-serif); /* Keepsake poster headline. Sentence case with a full stop. */
   --text-lede: 400 18px/28px var(--font-editorial); /* Story ledes and ad body copy. */
@@ -44,6 +47,14 @@
   --text-mono-body: 400 14px/22px var(--font-mono); /* Specs, codes and table data. */
   --text-body: 400 16px/26px var(--font-sans); /* General reading copy. */
   --text-body-small: 400 14px/22px var(--font-sans); /* Notes, captions in UI, social captions. */
+}
+.campaign-headline {
+  font-family: var(--font-headline);
+  font-size: 56px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
 }
 .poster-xl {
   font-family: var(--font-display);
