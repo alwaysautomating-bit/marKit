@@ -9,6 +9,7 @@ import type { Doc } from '../docs/library';
 import type { Note } from '../types';
 import {
   aiDraft,
+  assemblePlan,
   findAssets,
   isVisual,
   localMatch,
@@ -470,6 +471,9 @@ function Drafter({
           <Kicker>{project.prefix}-{def.code} · {HATS_BY_ID.get(hatFor(def.code))?.name}{isVisual(def) ? ' · production brief' : ''}</Kicker>
           <h2 className="mt-2 font-serif text-3xl font-black leading-tight tracking-tight">{def.name}</h2>
           <p className="mt-2 text-sm text-ink/60">{def.purpose}</p>
+          {def.question && (
+            <p className="mt-3 border-l-2 border-accent pl-3 font-serif text-lg italic leading-snug">{def.question}</p>
+          )}
         </div>
         <div className="flex items-center gap-3">
           {record && <StateChip state={record.approvalState} />}
@@ -510,6 +514,22 @@ function Drafter({
             {body.trim() ? 'Redraft from these notes' : 'Draft from these notes'}
           </button>
           {brand.voice && <p className="mt-2 text-[11px] text-ink/45">Drafts follow the {project.name} voice guide.</p>}
+          {def.code === 'STR-014' && (
+            <>
+              <button
+                onClick={() => {
+                  const plan = assemblePlan(project.drafts ?? {});
+                  setBody(plan.body);
+                  setGaps(plan.missing.map((m) => `${m} is not written yet`));
+                  setOrigin('written');
+                }}
+                className={cn(btnLine, 'mt-4 w-full')}
+              >
+                Assemble from the strategy pieces
+              </button>
+              <p className="mt-2 text-[11px] text-ink/45">Pulls in every strategy draft in order, with gaps marked.</p>
+            </>
+          )}
         </aside>
 
         <section aria-label="Draft">

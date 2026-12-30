@@ -63,6 +63,7 @@ export const HATS_BY_ID = new Map(HATS.map((h) => [h.id, h]));
 
 const CATEGORY_HAT: Record<CategoryCode, HatId> = {
   FND: 'owner',
+  STR: 'owner',
   RES: 'creative',
   IDN: 'creative',
   CLR: 'creative',
@@ -88,8 +89,8 @@ const HAT_OVERRIDES: Record<string, HatId> = {
   'FND-010': 'writer', // Brand narrative
   'FND-011': 'writer', // Messaging hierarchy
   'FND-013': 'writer', // Tagline library
-  'FND-016': 'ops', // Channel plan
-  'FND-017': 'ops', // Measurement framework
+  'STR-009': 'ops', // Channel plan
+  'STR-013': 'ops', // Measurement framework
   'FND-018': 'creative', // Taste library
   'FND-019': 'owner', // Design decision log
   'FND-020': 'creative', // Rejection archive
@@ -160,8 +161,13 @@ export const KITS: Kit[] = [
     before: [],
     produces: [
       ...CORE,
-      item('FND-003'), item('FND-008'), item('FND-011'), item('FND-013'), item('FND-016'),
-      opt('FND-017', 'Needed before the first results report'),
+      item('FND-003'), item('FND-008'), item('FND-011'), item('FND-013'),
+      item('STR-001', 'What marketing has to deliver'),
+      item('STR-004', 'Which audiences first'),
+      item('STR-006', 'What you sell and how offers ladder'),
+      item('STR-009', 'Where you show up'),
+      opt('STR-013', 'Needed before the first results report'),
+      opt('STR-014', 'The one-page plan, once the pieces exist'),
       item('FND-019', 'Record decisions as they’re made, from day one'),
       opt('FND-018', 'Distill the decision log into rules of taste once there are a few'),
       opt('FND-020', 'Keep what didn’t make it, and why'),
@@ -183,8 +189,11 @@ export const KITS: Kit[] = [
       ...CORE,
       item('FND-008', 'Who the campaign is for'),
       item('FND-011', 'Which brand message it carries'),
-      item('FND-016', 'Where it will run'),
-      opt('FND-017', 'How you’ll know it worked'),
+      item('STR-004', 'Which audience this campaign is for, from the ranked list'),
+      item('STR-009', 'Where it will run'),
+      item('STR-011', 'Where this campaign sits in the year'),
+      item('STR-013', 'How you’ll know it worked'),
+      opt('STR-007', 'The proof points the campaign can use'),
       opt('FND-018', 'Pick the register before the first draft'),
       item('IDN-001'), item('CLR-010'), item('TYP-008'), item('LAY-001'),
     ],
@@ -212,7 +221,8 @@ export const KITS: Kit[] = [
     description: 'The always-on work between campaigns: social, founder posts, video, newsletter.',
     before: [
       ...CORE,
-      item('FND-016', 'Which channels, what each is for, cadence'),
+      item('STR-009', 'Which channels, what each is for, cadence'),
+      opt('STR-010', 'The themes posts keep returning to'),
       item('IDN-016'), item('CLR-010'), item('LAY-004'),
     ],
     produces: [
@@ -222,7 +232,7 @@ export const KITS: Kit[] = [
       item('SOC-006'), item('SOC-010'), opt('SOC-014'), opt('SOC-019'),
       opt('SOC-023', 'Video intro'), opt('SOC-024', 'Video outro'), opt('SOC-025'),
       opt('EDT-007'), opt('EDT-010'),
-      opt('FND-017', 'So the monthly look-back measures something'),
+      opt('STR-013', 'So the monthly look-back measures something'),
     ],
   },
   {
@@ -241,7 +251,7 @@ export const KITS: Kit[] = [
     name: 'Sales',
     scope: 'brand',
     description: 'What a prospect sees when they’re deciding: one-pagers, decks, proposals, pricing.',
-    before: [...CORE, item('FND-008'), item('LAY-001'), opt('SAL-008', 'Pricing has to be settled before proposals go out')],
+    before: [...CORE, item('FND-008'), opt('STR-006', 'The offers being sold'), opt('STR-007', 'What you can prove'), item('LAY-001'), opt('SAL-008', 'Pricing has to be settled before proposals go out')],
     produces: [
       item('SAL-001'), item('SAL-002'), item('SAL-004'), item('SAL-007'),
       opt('SAL-003'), opt('SAL-006'), opt('SAL-009'), opt('SAL-010'), opt('SAL-011'),

@@ -18,11 +18,11 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 
 | Kind of work | Ready | Drafted | Missing | Blocking |
 |---|---:|---:|---:|---|
-| Brand system | 3 | 19 | 11 | — |
-| Campaign | 1 | 19 | 11 | Primary logo (IDN-001), Master layout grid (LAY-001) |
-| Ongoing content | 1 | 12 | 10 | Social avatar (IDN-016), Social grid (LAY-004) |
+| Brand system | 3 | 23 | 11 | — |
+| Campaign | 1 | 22 | 11 | Primary logo (IDN-001), Master layout grid (LAY-001) |
+| Ongoing content | 1 | 12 | 11 | Social avatar (IDN-016), Social grid (LAY-004) |
 | Website | 1 | 6 | 12 | Favicon (IDN-014) |
-| Sales | 1 | 5 | 10 | Master layout grid (LAY-001) |
+| Sales | 1 | 7 | 10 | Master layout grid (LAY-001) |
 
 ### Blue Dot Technology · Brand system
 
@@ -38,8 +38,12 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Makes | ◧ Drafted | Audience profiles `FND-008` | Owner & strategy |  |
 | Makes | ◧ Drafted | Messaging hierarchy `FND-011` | Writer & editor |  |
 | Makes | ■ Ready | Tagline library `FND-013` | Writer & editor |  |
-| Makes | ◧ Drafted | Channel plan `FND-016` | Channels & ops |  |
-| Makes | ◧ Drafted | Measurement framework `FND-017` | Channels & ops | If needed. Needed before the first results report |
+| Makes | ◧ Drafted | Business objectives `STR-001` | Owner & strategy | What marketing has to deliver |
+| Makes | ◧ Drafted | Segment priorities `STR-004` | Owner & strategy | Which audiences first |
+| Makes | ◧ Drafted | Offer architecture `STR-006` | Owner & strategy | What you sell and how offers ladder |
+| Makes | ◧ Drafted | Channel plan `STR-009` | Channels & ops | Where you show up |
+| Makes | ◧ Drafted | Measurement framework `STR-013` | Channels & ops | If needed. Needed before the first results report |
+| Makes | ◧ Drafted | Annual marketing plan `STR-014` | Owner & strategy | If needed. The one-page plan, once the pieces exist |
 | Makes | ◧ Drafted | Design decision log `FND-019` | Owner & strategy | Record decisions as they’re made, from day one |
 | Makes | ◧ Drafted | Taste library `FND-018` | Creative lead | If needed. Distill the decision log into rules of taste once there are a few |
 | Makes | ◧ Drafted | Rejection archive `FND-020` | Creative lead | If needed. Keep what didn’t make it, and why |
@@ -76,8 +80,11 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Before | ◧ Drafted | Brand boundaries `FND-015` | Owner & strategy | What we can and can’t claim |
 | Before | ◧ Drafted | Audience profiles `FND-008` | Owner & strategy | Who the campaign is for |
 | Before | ◧ Drafted | Messaging hierarchy `FND-011` | Writer & editor | Which brand message it carries |
-| Before | ◧ Drafted | Channel plan `FND-016` | Channels & ops | Where it will run |
-| Before | ◧ Drafted | Measurement framework `FND-017` | Channels & ops | If needed. How you’ll know it worked |
+| Before | ◧ Drafted | Segment priorities `STR-004` | Owner & strategy | Which audience this campaign is for, from the ranked list |
+| Before | ◧ Drafted | Channel plan `STR-009` | Channels & ops | Where it will run |
+| Before | ◧ Drafted | Campaign roadmap `STR-011` | Owner & strategy | Where this campaign sits in the year |
+| Before | ◧ Drafted | Measurement framework `STR-013` | Channels & ops | How you’ll know it worked |
+| Before | ◧ Drafted | Proof library `STR-007` | Owner & strategy | If needed. The proof points the campaign can use |
 | Before | ◧ Drafted | Taste library `FND-018` | Creative lead | If needed. Pick the register before the first draft |
 | Before | □ Missing | Primary logo `IDN-001` | Creative lead |  |
 | Before | ◧ Drafted | Color tokens `CLR-010` | Creative lead |  |
@@ -112,7 +119,8 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Before | ◧ Drafted | Positioning statement `FND-005` | Owner & strategy | What we say we are |
 | Before | ■ Ready | Voice and tone guide `FND-012` | Owner & strategy | How it should sound |
 | Before | ◧ Drafted | Brand boundaries `FND-015` | Owner & strategy | What we can and can’t claim |
-| Before | ◧ Drafted | Channel plan `FND-016` | Channels & ops | Which channels, what each is for, cadence |
+| Before | ◧ Drafted | Channel plan `STR-009` | Channels & ops | Which channels, what each is for, cadence |
+| Before | □ Missing | Content pillars `STR-010` | Owner & strategy | If needed. The themes posts keep returning to |
 | Before | □ Missing | Social avatar `IDN-016` | Creative lead |  |
 | Before | ◧ Drafted | Color tokens `CLR-010` | Creative lead |  |
 | Before | □ Missing | Social grid `LAY-004` | Designer & producer |  |
@@ -130,7 +138,7 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Makes | □ Missing | Lower thirds `SOC-025` | Designer & producer | If needed. |
 | Makes | ◧ Drafted | Field notes template `EDT-007` | Writer & editor | If needed. |
 | Makes | □ Missing | Newsletter template `EDT-010` | Writer & editor | If needed. |
-| Makes | ◧ Drafted | Measurement framework `FND-017` | Channels & ops | If needed. So the monthly look-back measures something |
+| Makes | ◧ Drafted | Measurement framework `STR-013` | Channels & ops | If needed. So the monthly look-back measures something |
 
 ### Blue Dot Technology · Website
 
@@ -169,6 +177,8 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Before | ■ Ready | Voice and tone guide `FND-012` | Owner & strategy | How it should sound |
 | Before | ◧ Drafted | Brand boundaries `FND-015` | Owner & strategy | What we can and can’t claim |
 | Before | ◧ Drafted | Audience profiles `FND-008` | Owner & strategy |  |
+| Before | ◧ Drafted | Offer architecture `STR-006` | Owner & strategy | If needed. The offers being sold |
+| Before | ◧ Drafted | Proof library `STR-007` | Owner & strategy | If needed. What you can prove |
 | Before | □ Missing | Master layout grid `LAY-001` | Designer & producer |  |
 | Before | □ Missing | Pricing guide `SAL-008` | Owner & strategy | If needed. Pricing has to be settled before proposals go out |
 | Makes | □ Missing | Company overview `SAL-001` | Writer & editor |  |
@@ -185,11 +195,11 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 
 | Kind of work | Ready | Drafted | Missing | Blocking |
 |---|---:|---:|---:|---|
-| Brand system | 0 | 6 | 27 | — |
-| Campaign | 0 | 3 | 28 | Brand brief (FND-001), Brand boundaries (FND-015), Messaging hierarchy (FND-011), Channel plan (FND-016), Primary logo (IDN-001), Color tokens (CLR-010), Type scale (TYP-008), Master layout grid (LAY-001) |
-| Ongoing content | 0 | 2 | 21 | Brand brief (FND-001), Brand boundaries (FND-015), Channel plan (FND-016), Social avatar (IDN-016), Color tokens (CLR-010), Social grid (LAY-004) |
+| Brand system | 0 | 6 | 31 | — |
+| Campaign | 0 | 3 | 31 | Brand brief (FND-001), Brand boundaries (FND-015), Messaging hierarchy (FND-011), Segment priorities (STR-004), Channel plan (STR-009), Campaign roadmap (STR-011), Measurement framework (STR-013), Primary logo (IDN-001), Color tokens (CLR-010), Type scale (TYP-008), Master layout grid (LAY-001) |
+| Ongoing content | 0 | 2 | 22 | Brand brief (FND-001), Brand boundaries (FND-015), Channel plan (STR-009), Social avatar (IDN-016), Color tokens (CLR-010), Social grid (LAY-004) |
 | Website | 0 | 2 | 17 | Brand brief (FND-001), Brand boundaries (FND-015), Messaging hierarchy (FND-011), Favicon (IDN-014), Design tokens (DSN-001) |
-| Sales | 0 | 3 | 13 | Brand brief (FND-001), Brand boundaries (FND-015), Master layout grid (LAY-001) |
+| Sales | 0 | 3 | 15 | Brand brief (FND-001), Brand boundaries (FND-015), Master layout grid (LAY-001) |
 
 ### Local Hero · Brand system
 
@@ -205,8 +215,12 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Makes | ◧ Drafted | Audience profiles `FND-008` | Owner & strategy |  |
 | Makes | □ Missing | Messaging hierarchy `FND-011` | Writer & editor |  |
 | Makes | ◧ Drafted | Tagline library `FND-013` | Writer & editor |  |
-| Makes | □ Missing | Channel plan `FND-016` | Channels & ops |  |
-| Makes | □ Missing | Measurement framework `FND-017` | Channels & ops | If needed. Needed before the first results report |
+| Makes | □ Missing | Business objectives `STR-001` | Owner & strategy | What marketing has to deliver |
+| Makes | □ Missing | Segment priorities `STR-004` | Owner & strategy | Which audiences first |
+| Makes | □ Missing | Offer architecture `STR-006` | Owner & strategy | What you sell and how offers ladder |
+| Makes | □ Missing | Channel plan `STR-009` | Channels & ops | Where you show up |
+| Makes | □ Missing | Measurement framework `STR-013` | Channels & ops | If needed. Needed before the first results report |
+| Makes | □ Missing | Annual marketing plan `STR-014` | Owner & strategy | If needed. The one-page plan, once the pieces exist |
 | Makes | □ Missing | Design decision log `FND-019` | Owner & strategy | Record decisions as they’re made, from day one |
 | Makes | □ Missing | Taste library `FND-018` | Creative lead | If needed. Distill the decision log into rules of taste once there are a few |
 | Makes | □ Missing | Rejection archive `FND-020` | Creative lead | If needed. Keep what didn’t make it, and why |
@@ -243,8 +257,11 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Before | □ Missing | Brand boundaries `FND-015` | Owner & strategy | What we can and can’t claim |
 | Before | ◧ Drafted | Audience profiles `FND-008` | Owner & strategy | Who the campaign is for |
 | Before | □ Missing | Messaging hierarchy `FND-011` | Writer & editor | Which brand message it carries |
-| Before | □ Missing | Channel plan `FND-016` | Channels & ops | Where it will run |
-| Before | □ Missing | Measurement framework `FND-017` | Channels & ops | If needed. How you’ll know it worked |
+| Before | □ Missing | Segment priorities `STR-004` | Owner & strategy | Which audience this campaign is for, from the ranked list |
+| Before | □ Missing | Channel plan `STR-009` | Channels & ops | Where it will run |
+| Before | □ Missing | Campaign roadmap `STR-011` | Owner & strategy | Where this campaign sits in the year |
+| Before | □ Missing | Measurement framework `STR-013` | Channels & ops | How you’ll know it worked |
+| Before | □ Missing | Proof library `STR-007` | Owner & strategy | If needed. The proof points the campaign can use |
 | Before | □ Missing | Taste library `FND-018` | Creative lead | If needed. Pick the register before the first draft |
 | Before | □ Missing | Primary logo `IDN-001` | Creative lead |  |
 | Before | □ Missing | Color tokens `CLR-010` | Creative lead |  |
@@ -279,7 +296,8 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Before | ◧ Drafted | Positioning statement `FND-005` | Owner & strategy | What we say we are |
 | Before | ◧ Drafted | Voice and tone guide `FND-012` | Owner & strategy | How it should sound |
 | Before | □ Missing | Brand boundaries `FND-015` | Owner & strategy | What we can and can’t claim |
-| Before | □ Missing | Channel plan `FND-016` | Channels & ops | Which channels, what each is for, cadence |
+| Before | □ Missing | Channel plan `STR-009` | Channels & ops | Which channels, what each is for, cadence |
+| Before | □ Missing | Content pillars `STR-010` | Owner & strategy | If needed. The themes posts keep returning to |
 | Before | □ Missing | Social avatar `IDN-016` | Creative lead |  |
 | Before | □ Missing | Color tokens `CLR-010` | Creative lead |  |
 | Before | □ Missing | Social grid `LAY-004` | Designer & producer |  |
@@ -297,7 +315,7 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Makes | □ Missing | Lower thirds `SOC-025` | Designer & producer | If needed. |
 | Makes | □ Missing | Field notes template `EDT-007` | Writer & editor | If needed. |
 | Makes | □ Missing | Newsletter template `EDT-010` | Writer & editor | If needed. |
-| Makes | □ Missing | Measurement framework `FND-017` | Channels & ops | If needed. So the monthly look-back measures something |
+| Makes | □ Missing | Measurement framework `STR-013` | Channels & ops | If needed. So the monthly look-back measures something |
 
 ### Local Hero · Website
 
@@ -336,6 +354,8 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Before | ◧ Drafted | Voice and tone guide `FND-012` | Owner & strategy | How it should sound |
 | Before | □ Missing | Brand boundaries `FND-015` | Owner & strategy | What we can and can’t claim |
 | Before | ◧ Drafted | Audience profiles `FND-008` | Owner & strategy |  |
+| Before | □ Missing | Offer architecture `STR-006` | Owner & strategy | If needed. The offers being sold |
+| Before | □ Missing | Proof library `STR-007` | Owner & strategy | If needed. What you can prove |
 | Before | □ Missing | Master layout grid `LAY-001` | Designer & producer |  |
 | Before | □ Missing | Pricing guide `SAL-008` | Owner & strategy | If needed. Pricing has to be settled before proposals go out |
 | Makes | □ Missing | Company overview `SAL-001` | Writer & editor |  |
@@ -352,11 +372,11 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 
 | Kind of work | Ready | Drafted | Missing | Blocking |
 |---|---:|---:|---:|---|
-| Brand system | 0 | 5 | 28 | — |
-| Campaign | 0 | 4 | 27 | Positioning statement (FND-005), Brand boundaries (FND-015), Channel plan (FND-016), Primary logo (IDN-001), Color tokens (CLR-010), Type scale (TYP-008), Master layout grid (LAY-001) |
-| Ongoing content | 0 | 2 | 21 | Positioning statement (FND-005), Brand boundaries (FND-015), Channel plan (FND-016), Social avatar (IDN-016), Color tokens (CLR-010), Social grid (LAY-004) |
+| Brand system | 0 | 5 | 32 | — |
+| Campaign | 0 | 4 | 30 | Positioning statement (FND-005), Brand boundaries (FND-015), Segment priorities (STR-004), Channel plan (STR-009), Campaign roadmap (STR-011), Measurement framework (STR-013), Primary logo (IDN-001), Color tokens (CLR-010), Type scale (TYP-008), Master layout grid (LAY-001) |
+| Ongoing content | 0 | 2 | 22 | Positioning statement (FND-005), Brand boundaries (FND-015), Channel plan (STR-009), Social avatar (IDN-016), Color tokens (CLR-010), Social grid (LAY-004) |
 | Website | 0 | 3 | 16 | Positioning statement (FND-005), Brand boundaries (FND-015), Favicon (IDN-014), Design tokens (DSN-001) |
-| Sales | 0 | 3 | 13 | Positioning statement (FND-005), Brand boundaries (FND-015), Master layout grid (LAY-001) |
+| Sales | 0 | 3 | 15 | Positioning statement (FND-005), Brand boundaries (FND-015), Master layout grid (LAY-001) |
 
 ### Range & Material · Brand system
 
@@ -372,8 +392,12 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Makes | ◧ Drafted | Audience profiles `FND-008` | Owner & strategy |  |
 | Makes | ◧ Drafted | Messaging hierarchy `FND-011` | Writer & editor |  |
 | Makes | □ Missing | Tagline library `FND-013` | Writer & editor |  |
-| Makes | □ Missing | Channel plan `FND-016` | Channels & ops |  |
-| Makes | □ Missing | Measurement framework `FND-017` | Channels & ops | If needed. Needed before the first results report |
+| Makes | □ Missing | Business objectives `STR-001` | Owner & strategy | What marketing has to deliver |
+| Makes | □ Missing | Segment priorities `STR-004` | Owner & strategy | Which audiences first |
+| Makes | □ Missing | Offer architecture `STR-006` | Owner & strategy | What you sell and how offers ladder |
+| Makes | □ Missing | Channel plan `STR-009` | Channels & ops | Where you show up |
+| Makes | □ Missing | Measurement framework `STR-013` | Channels & ops | If needed. Needed before the first results report |
+| Makes | □ Missing | Annual marketing plan `STR-014` | Owner & strategy | If needed. The one-page plan, once the pieces exist |
 | Makes | □ Missing | Design decision log `FND-019` | Owner & strategy | Record decisions as they’re made, from day one |
 | Makes | □ Missing | Taste library `FND-018` | Creative lead | If needed. Distill the decision log into rules of taste once there are a few |
 | Makes | □ Missing | Rejection archive `FND-020` | Creative lead | If needed. Keep what didn’t make it, and why |
@@ -410,8 +434,11 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Before | □ Missing | Brand boundaries `FND-015` | Owner & strategy | What we can and can’t claim |
 | Before | ◧ Drafted | Audience profiles `FND-008` | Owner & strategy | Who the campaign is for |
 | Before | ◧ Drafted | Messaging hierarchy `FND-011` | Writer & editor | Which brand message it carries |
-| Before | □ Missing | Channel plan `FND-016` | Channels & ops | Where it will run |
-| Before | □ Missing | Measurement framework `FND-017` | Channels & ops | If needed. How you’ll know it worked |
+| Before | □ Missing | Segment priorities `STR-004` | Owner & strategy | Which audience this campaign is for, from the ranked list |
+| Before | □ Missing | Channel plan `STR-009` | Channels & ops | Where it will run |
+| Before | □ Missing | Campaign roadmap `STR-011` | Owner & strategy | Where this campaign sits in the year |
+| Before | □ Missing | Measurement framework `STR-013` | Channels & ops | How you’ll know it worked |
+| Before | □ Missing | Proof library `STR-007` | Owner & strategy | If needed. The proof points the campaign can use |
 | Before | □ Missing | Taste library `FND-018` | Creative lead | If needed. Pick the register before the first draft |
 | Before | □ Missing | Primary logo `IDN-001` | Creative lead |  |
 | Before | □ Missing | Color tokens `CLR-010` | Creative lead |  |
@@ -446,7 +473,8 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Before | □ Missing | Positioning statement `FND-005` | Owner & strategy | What we say we are |
 | Before | ◧ Drafted | Voice and tone guide `FND-012` | Owner & strategy | How it should sound |
 | Before | □ Missing | Brand boundaries `FND-015` | Owner & strategy | What we can and can’t claim |
-| Before | □ Missing | Channel plan `FND-016` | Channels & ops | Which channels, what each is for, cadence |
+| Before | □ Missing | Channel plan `STR-009` | Channels & ops | Which channels, what each is for, cadence |
+| Before | □ Missing | Content pillars `STR-010` | Owner & strategy | If needed. The themes posts keep returning to |
 | Before | □ Missing | Social avatar `IDN-016` | Creative lead |  |
 | Before | □ Missing | Color tokens `CLR-010` | Creative lead |  |
 | Before | □ Missing | Social grid `LAY-004` | Designer & producer |  |
@@ -464,7 +492,7 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Makes | □ Missing | Lower thirds `SOC-025` | Designer & producer | If needed. |
 | Makes | □ Missing | Field notes template `EDT-007` | Writer & editor | If needed. |
 | Makes | □ Missing | Newsletter template `EDT-010` | Writer & editor | If needed. |
-| Makes | □ Missing | Measurement framework `FND-017` | Channels & ops | If needed. So the monthly look-back measures something |
+| Makes | □ Missing | Measurement framework `STR-013` | Channels & ops | If needed. So the monthly look-back measures something |
 
 ### Range & Material · Website
 
@@ -503,6 +531,8 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Before | ◧ Drafted | Voice and tone guide `FND-012` | Owner & strategy | How it should sound |
 | Before | □ Missing | Brand boundaries `FND-015` | Owner & strategy | What we can and can’t claim |
 | Before | ◧ Drafted | Audience profiles `FND-008` | Owner & strategy |  |
+| Before | □ Missing | Offer architecture `STR-006` | Owner & strategy | If needed. The offers being sold |
+| Before | □ Missing | Proof library `STR-007` | Owner & strategy | If needed. What you can prove |
 | Before | □ Missing | Master layout grid `LAY-001` | Designer & producer |  |
 | Before | □ Missing | Pricing guide `SAL-008` | Owner & strategy | If needed. Pricing has to be settled before proposals go out |
 | Makes | □ Missing | Company overview `SAL-001` | Writer & editor |  |

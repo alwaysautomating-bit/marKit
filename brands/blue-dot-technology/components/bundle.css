@@ -24,3 +24,6 @@ body{background:var(--paper);color:var(--slate);font-family:var(--font-sans);-we
 .tx.solid{fill:var(--cobalt);stroke:none}
 .txdot{fill:var(--cobalt);stroke:var(--paper);stroke-width:2}
 .txdot.red{fill:var(--stamp-red)}
+/* LineStack: one sentence per line, never wrapped. Size is fitted by script (see components/LineStack). */
+.lines{margin:0}
+.lines>span{display:block;white-space:nowrap}

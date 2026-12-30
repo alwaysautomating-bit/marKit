@@ -38,6 +38,10 @@ Four registers. Each typeface has a job and a feeling; pick by the job the piece
 - **Use for:** interfaces, instructions, forms, reading in an app.
 - **Not for:** brand posters and campaign art. It doesn't need to appear in every brand asset.
 
+## Stacked sentences
+
+**One sentence per line.** When a headline is two to four short sentences ("Rooted in science. Designed for the human. Built for the work."), each sentence gets its own line and never wraps. The sentences have a deliberate rhetorical structure; they set a rhythm, and the type has to preserve it. Shrink the type until the longest line fits; if it gets too small to read, shorten the copy. Applies in every register. Component: [`LineStack`](../components/LineStack/README.md). Decided in [BD-TYPE-002](../decisions/BD-TYPE-002.md).
+
 ## Choosing
 
 1. Is this piece declaring something or telling a story? Declaring: declarative. Telling: editorial.
