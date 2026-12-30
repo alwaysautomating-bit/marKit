@@ -38,7 +38,7 @@ export const BLUE_DOT_CAMPAIGNS: Campaign[] = [
     },
     deliverables: [
       { code: 'SOC-035', status: 'drafting', note: 'Four carousels, 19 slides; source files not in the repo' },
-      { code: 'GFX-003', status: 'drafting', note: 'The Healed Millennial Mom and the Oil Barons; character bible not in the repo yet' },
+      { code: 'GFX-003', status: 'drafting', note: 'The Healed Millennial Mom and the Oil Barons; see campaigns/toxic-tech/character-bible.md' },
       { code: 'CMP-002', status: 'todo' },
       { code: 'SOC-038', status: 'todo', note: 'The monthly progression on the calendar' },
       { code: 'CMP-014', status: 'todo' },

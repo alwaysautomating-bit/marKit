@@ -19,8 +19,8 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Kind of work | Ready | Drafted | Missing | Blocking |
 |---|---:|---:|---:|---|
 | Brand system | 3 | 23 | 11 | — |
-| Campaign | 1 | 21 | 12 | Primary logo (IDN-001), Master layout grid (LAY-001) |
-| Ongoing content | 1 | 11 | 12 | Social avatar (IDN-016), Social grid (LAY-004) |
+| Campaign | 1 | 22 | 11 | Primary logo (IDN-001), Master layout grid (LAY-001) |
+| Ongoing content | 1 | 12 | 11 | Social avatar (IDN-016), Social grid (LAY-004) |
 | Website | 1 | 6 | 12 | Favicon (IDN-014) |
 | Sales | 1 | 7 | 10 | Master layout grid (LAY-001) |
 
@@ -97,7 +97,7 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Makes | □ Missing | Campaign palettes `CLR-005` | Creative lead | If needed. If the look departs from the brand palette |
 | Makes | □ Missing | Specialty typefaces `TYP-007` | Creative lead | If needed. If it needs a specialty face |
 | Makes | ◧ Drafted | Mascots `GFX-003` | Creative lead | If needed. If it has recurring characters |
-| Makes | □ Missing | Content calendar `SOC-038` | Channels & ops | The campaign’s slots on the calendar |
+| Makes | ◧ Drafted | Content calendar `SOC-038` | Channels & ops | The campaign’s slots on the calendar |
 | Makes | ◧ Drafted | LinkedIn document carousels `SOC-035` | Designer & producer | If needed. |
 | Makes | ◧ Drafted | Campaign poster `CMP-004` | Designer & producer | If needed. |
 | Makes | □ Missing | Digital advertisements `CMP-005` | Designer & producer | If needed. |
@@ -127,7 +127,7 @@ Ready = approved. Drafted = concept or in review. Missing = not started. **Block
 | Makes | □ Missing | Profile images `SOC-001` | Designer & producer |  |
 | Makes | □ Missing | Platform banners `SOC-002` | Designer & producer |  |
 | Makes | □ Missing | Profile bio `SOC-037` | Writer & editor |  |
-| Makes | □ Missing | Content calendar `SOC-038` | Channels & ops | What goes out when |
+| Makes | ◧ Drafted | Content calendar `SOC-038` | Channels & ops | What goes out when |
 | Makes | ◧ Drafted | Community management guide `SOC-039` | Channels & ops | How to handle replies |
 | Makes | □ Missing | Educational posts `SOC-006` | Writer & editor |  |
 | Makes | ◧ Drafted | Founder observations `SOC-010` | Writer & editor |  |
