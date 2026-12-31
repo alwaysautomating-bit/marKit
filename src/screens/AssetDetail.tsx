@@ -16,6 +16,7 @@ import { href } from '../org/router';
 import { DOCS_BY_PATH, IMAGES, resolvePath } from '../docs/library';
 import { baseRecords, type OverridePatch } from '../org/seed';
 import type { OrgProject } from '../org/types';
+import { PhotoStrip } from '../photos/PhotoStrip';
 import { Kicker, STATE_FILL, STATE_LABELS, StateChip } from './shared';
 
 const EDITABLE_STATES: ApprovalState[] = ['not_started', 'concept', 'in_review', 'approved', 'deprecated'];
@@ -255,6 +256,12 @@ export function AssetDetail({ project, record, records, docPaths, onClose, onOve
           </ul>
         </section>
       )}
+
+      <section className="mt-6 border-t border-ink/10 pt-6">
+        <Kicker>Photos</Kicker>
+        <p className="mt-1 text-[11px] text-ink/45">Stored in the cloud: they show on any device and in apps that read the registry.</p>
+        <div className="mt-3"><PhotoStrip project={project.id} tag={`asset/${record.definitionCode}`} label="Photos" /></div>
+      </section>
 
       <section className="mt-6 grid grid-cols-2 gap-4 border-t border-ink/10 pt-6 text-sm">
         <div>
