@@ -62,4 +62,16 @@ In a TypeScript app, copy `client.ts` into the project (for example `src/lib/mar
 
 | App | Reads | How |
 | --- | --- | --- |
-| MarkitABLE | `registry.json` | Asset Registry page (`src/services/registryService.ts`) |
+| MarkitABLE | `registry/v1/registry.json` (brand kits ready via `loadBrandKit`) | Shared client, copied to `src/lib/markit/client.ts`; update with `npm run markit:sync` |
+
+## Photos
+
+Photos and clips are stored in Vercel Blob (store `mar-kit-photos`), so they show on any device and in any app.
+
+- **In marKit:**
+  - Registry → open an asset → Photos
+  - Video → B-roll → the square on each clip
+- **Where they're stored:** `photos/<project>/asset/<code>/…` and `photos/<project>/broll/<clip id>/…`
+- **Reading from another app:** `GET https://mar-kit.vercel.app/api/photos?project=blue-dot-dallas&tag=asset/PHO-001`. Leave out `tag` to get every photo for the project. The response is `{ photos: [{ url, name, tag, size, uploadedAt }] }`, and any site can read it.
+- **Adding and deleting** need the photo passcode (the `PHOTO_UPLOAD_KEY` setting in Vercel). Each device asks for it once.
+- **Anyone with a photo's link can open it.** Links are long and random, and the list is public, so don't upload anything private.

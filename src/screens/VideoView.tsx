@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { ArrowLeft, Check as CheckIcon, Copy, Download, Film, Plus, Search, Trash2, X } from 'lucide-react';
 import { cn } from '../lib/utils';
+import { PhotoStrip } from '../photos/PhotoStrip';
 import { href, navigate } from '../org/router';
 import { campaignsOf } from '../org/seed';
 import type { Doc } from '../docs/library';
@@ -126,7 +127,7 @@ export function VideoView({ project, docs, sub, onUpdate }: Props) {
           }}
         />
       ) : (
-        <Library clips={clips} videos={videos} link={link} onChange={saveClips} />
+        <Library projectId={project.id} clips={clips} videos={videos} link={link} onChange={saveClips} />
       )}
     </div>
   );
@@ -410,7 +411,8 @@ function ExtraField({ spec, value, onSave }: { spec: { key: string; label: strin
   );
 }
 
-function Library({ clips, videos, link, onChange }: {
+function Library({ projectId, clips, videos, link, onChange }: {
+  projectId: string;
   clips: BrollClip[];
   videos: VideoDraft[];
   link: (s?: string) => string;
@@ -511,7 +513,7 @@ function Library({ clips, videos, link, onChange }: {
 
         <ul className="mt-4 divide-y divide-ink/10 border-y border-ink/10">
           {shown.map((c) => (
-            <ClipRow key={c.id} clip={c} used={usedIn.get(c.id) ?? []} link={link} onChange={(patch) => setOne(c.id, patch)} onDelete={() => onChange(clips.filter((x) => x.id !== c.id))} />
+            <ClipRow key={c.id} projectId={projectId} clip={c} used={usedIn.get(c.id) ?? []} link={link} onChange={(patch) => setOne(c.id, patch)} onDelete={() => onChange(clips.filter((x) => x.id !== c.id))} />
           ))}
           {shown.length === 0 && <li className="p-6 text-center italic text-ink/40">{clips.length ? 'Nothing matches.' : 'No clips yet. Add the starter kit above, or log a clip below.'}</li>}
         </ul>
@@ -521,7 +523,8 @@ function Library({ clips, videos, link, onChange }: {
   );
 }
 
-function ClipRow({ clip, used, link, onChange, onDelete }: {
+function ClipRow({ projectId, clip, used, link, onChange, onDelete }: {
+  projectId: string;
   clip: BrollClip;
   used: VideoDraft[];
   link: (s?: string) => string;
@@ -534,6 +537,10 @@ function ClipRow({ clip, used, link, onChange, onDelete }: {
         <span className="text-[9px] font-bold uppercase tracking-widest text-ink/40">{KIND_LABEL[clip.kind]}{clip.starter ? ` · starter ${clip.starter}` : ''}</span>
         <span className="block font-serif font-bold">{clip.title}</span>
         {clip.notes && <span className="block text-[11px] text-ink/45">{clip.notes}</span>}
+        <div className="mt-2">
+          <PhotoStrip project={projectId} tag={`broll/${clip.id}`} label="Clip" compact
+            onAdded={(url) => onChange({ status: 'have', ...(clip.file ? {} : { file: url }) })} />
+        </div>
         {used.length > 0 && (
           <span className="mt-1 block text-[11px] text-ink/50">In: {used.map((v, i) => <React.Fragment key={v.id}>{i > 0 && ', '}<a href={link(v.id)} className="underline hover:text-accent">{v.title}</a></React.Fragment>)}</span>
         )}
