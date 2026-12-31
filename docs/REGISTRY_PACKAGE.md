@@ -62,4 +62,4 @@ In a TypeScript app, copy `client.ts` into the project (for example `src/lib/mar
 
 | App | Reads | How |
 | --- | --- | --- |
-| MarkitABLE | `registry.json` | Asset Registry page (`src/services/registryService.ts`) |
+| MarkitABLE | `registry/v1/registry.json` (brand kits ready via `loadBrandKit`) | Shared client, copied to `src/lib/markit/client.ts`; update with `npm run markit:sync` |
