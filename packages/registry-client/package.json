@@ -1,0 +1,10 @@
+{
+  "name": "@markit/registry-client",
+  "version": "1.0.0",
+  "description": "Read the brand and marketing asset registry published by marKit. No dependencies.",
+  "type": "module",
+  "main": "index.ts",
+  "types": "index.ts",
+  "license": "UNLICENSED",
+  "private": true
+}
